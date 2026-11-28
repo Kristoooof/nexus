@@ -191359,5 +191359,422 @@
         "score": 7.8,
         "age_rating": "12+",
         "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_25793",
+        "title_hu": "Precious - A boldogság ára",
+        "title_en": "Precious: Based on the Novel 'Push' by Sapphire",
+        "type": "film",
+        "genres": [
+            "Drama"
+        ],
+        "description": "Claireece Precious Jones viszontagságos körülmények között nőtt fel Harlemben. Kamaszkorában anyja folyamatosan bántalmazta, apja megerőszakolta, ráadásul kövér, analfabéta és szerencsétlen, tele indulatokkal, gyakran észre sem veszik a létezését. Amikor lehetősége nyílik arra, hogy tanuljon, és ezzel kilépjen az árnyékból, Precious, egy új és szebb élet reményében, él ezzel a lehetőséggel.",
+        "image": "https://image.tmdb.org/t/p/w500/sz15jqjByAjLvO0bqJMxsCqKXPO.jpg",
+        "date": "2009-11-06",
+        "score": 7.303,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_787752",
+        "title_hu": "Friss",
+        "title_en": "Fresh",
+        "type": "film",
+        "genres": [
+            "Horror",
+            "Thriller",
+            "Comedy"
+        ],
+        "description": "Noa (Daisy Edgar-Jones) valahogy nem tudja megtalálni az igazit. A randiappok felszínes világa kiábrándítja, mígnem egy bevásárlás alkalmával találkozik a sármos Steve-vel (Sebastian Stan), akinek különc stílusa rögtön megtetszik a lánynak. Hamar összemelegednek és minden tökéletesnek tűnik, ám a férfinak igen sötét titkai vannak...",
+        "image": "https://image.tmdb.org/t/p/w500/kINWMst2vyIBPToF5ZVZMTR72wn.jpg",
+        "date": "2022-03-03",
+        "score": 6.937,
+        "age_rating": "16+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_323661",
+        "title_hu": "Münó, a holdbéli manó",
+        "title_en": "Mune: Guardian of the Moon",
+        "type": "film",
+        "genres": [
+            "Animation",
+            "Family",
+            "Adventure",
+            "Fantasy"
+        ],
+        "description": "Létezik egy távoli csodálatos világ, ahol a nappalokat és az éjszakákat legendás őrzők vigyázzák. A régiek ideje azonban lejárt: a Napnak és a Holdnak új őrzőt kell választania. A Nap választása Szolárra esik, ami nem okoz nagy meglepetést, hiszen a kissé öntelt és magamutogató figura egész életében erre a feladatra készült. Ám amikor a Hold Münót, az apró és kissé kétbalkezes teremtményt jelöli ki őrzőjéül, mindenki felbolydul. Maga Münó sem érti, miért ő lett a kiválasztott. Ám a felelősség alól nincs kibúvó. Egy este azonban bekövetkezik a baj: a tapasztalatlan Münó egy óvatlan pillanatban elveszíti a Holdat. A kegyvesztett, bosszúra éhes Nekrossz, a Nap egykori őrzője kapva kap az alkalmon, és miközben mindenki a Holdat keresi, ellopja a Napot, teljes sötétségbe borítva ezzel a bolygót. Münó, Szolár és a törékeny, ám talpraesett viaszlányka, Tündi felkerekednek, hogy együtt nézzenek szembe a gonosz alvilági figurával, és visszaszerezzék a Napot és a Holdat.",
+        "image": "https://image.tmdb.org/t/p/w500/gd12NXCgJuVOo1wlBvkM7R9Qq7Y.jpg",
+        "date": "2015-02-05",
+        "score": 7.313,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_802217",
+        "title_hu": "8 bites karácsony",
+        "title_en": "8-Bit Christmas",
+        "type": "film",
+        "genres": [
+            "Family",
+            "Comedy"
+        ],
+        "description": "A tízéves Jake Doyle az 1980-as évek végén, a chicagói kertvárosban herkulesi küzdelmet vív azért, hogy megszerezze karácsonyra a legújabb és legszuperebb videójátékot.",
+        "image": "https://image.tmdb.org/t/p/w500/i8RMYYlCREncOe9OsckirWvVmvE.jpg",
+        "date": "2021-11-24",
+        "score": 6.4,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_1045944",
+        "title_hu": "Bébi úr: Karácsonyi jutalom",
+        "title_en": "The Boss Baby: Christmas Bonus",
+        "type": "film",
+        "genres": [
+            "Animation",
+            "Family",
+            "Adventure"
+        ],
+        "description": "Hajmeresztő kalandok várnak karácsony este, amikor Bébi Úr véletlen helyet cserél a Mikulás egyik manójával, és az Északi-sarkon reked.",
+        "image": "https://image.tmdb.org/t/p/w500/oUn87bQ0Z3XLVsJsConDniHoEsd.jpg",
+        "date": "2022-12-06",
+        "score": 6.7,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_709631",
+        "title_hu": "A félelem fészke",
+        "title_en": "Cobweb",
+        "type": "film",
+        "genres": [
+            "Horror"
+        ],
+        "description": "A nyolcéves Petert folyamatos rémületben tartja a rejtélyes, állandó kopogás, amit a falak mögül hall szobájában. Szülei váltig állítják, az egész csak a képzelete műve. Ahogy a fiú félelme nőttön nő, kezdi úgy vélni, apja és anyja valami szörnyű és veszélyes titkot őriz. Egyre inkább érzi, nem bízhat meg bennük – s egy gyermek számára mi lehet ijesztőbb annál, ha a családi fészek a félelem fészkévé válik?",
+        "image": "https://image.tmdb.org/t/p/w500/i5xcehpHyj4BXAAb3cl1nHGT46g.jpg",
+        "date": "2023-07-19",
+        "score": 6.414,
+        "age_rating": "16+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_8266",
+        "title_hu": "Kémnők",
+        "title_en": "Au Hasard Balthazar",
+        "type": "film",
+        "genres": [
+            "War",
+            "History"
+        ],
+        "description": "1944 májusában egy ötfős, ejtőernyős női kommandóegység ereszkedik le a nácik által megszállt Franciaországban, hogy kihívásokkal és veszélyekkel teli küldetést hajtsanak végre: megóvják a normandiai partraszállás tervét őrző brit ügynököt és likvidálják a titkot veszélyeztető SS ezredest, Heindrich-et. Louise képzett orvlövész, a francia ellenállás egykori vezetőjének özvegye. Jeanne prostituált, aki nem habozik, ha ölni kell. Suzy kabarétáncosnő és Heindrich szeretője. Gaëlle robbantási szakértő, aki lázban ég, hogy végre akcióba léphessen. Maria olasz grófnő, aki beépül a francia ellenállásba. Öt nő, akikből hős lesz.",
+        "image": "https://image.tmdb.org/t/p/w500/5N6hVgkS775YBvN7hDQC0wYQEy5.jpg",
+        "date": "2008-02-08",
+        "score": 6.56,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_3529",
+        "title_hu": "A cingár férfi",
+        "title_en": "The Art of War II: Betrayal",
+        "type": "film",
+        "genres": [
+            "Comedy",
+            "Mystery",
+            "Crime"
+        ],
+        "description": "A fiatal Dorothy Wynant felkéri a kezdő nyomozót, Nick Charles-t, hogy tisztázza édesapját, akit egy gyilkossági ügy első számú gyanúsítottjának tartanak. Bár Dorothy nagyon aggódik, hogy az apja bűnös, mégis leplezni próbálja aggályait Nick előtt. Nora, Nick felesége próbálja meggyőzni férjét, hogy vállalja el az ügyet. Nick csak akkor mond igent, mikor látja, hogy Guild hadnagy rossz nyomon jár az ügyben. Nick, hogy kibogozza a kusza szálakat, meghívja Guild hadnagyot és a gyanúsítottakat vacsorázni...",
+        "image": "https://image.tmdb.org/t/p/w500/6cL89ok9t8xEKboOjOVga2W66jj.jpg",
+        "date": "1934-05-25",
+        "score": 7.529,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_300155",
+        "title_hu": "Hercegnők éjszakája",
+        "title_en": "The Wolf Man",
+        "type": "film",
+        "genres": [
+            "Comedy",
+            "Drama",
+            "Romance"
+        ],
+        "description": "1945 május 8-án egész London az utcán ünnepelte, hogy Európában véget ért a II. világháború. A brit trónörökös, az akkor 19 éves Erzsébet és húga, a 14 éves Margit kikönyörögte, hogy elvegyülhessen az ujjongó sokaságban, és táncolhasson egyet a Ritzben. A kékvérű lányok a valóságban közvetlenül éjfél után már vissza is tértek a Buckingham-palotába. A neves brit rendező, Julian Jarrold (Jane Austen magánélete, Utolsó látogatás) új filmje, a Hercegnők éjszakája azonban meghosszabbítja Erzsébet és Margit kimenőjét, és szeretetteljes történetben mesél a két hercegnő elképzelt kalandjairól azon a fergeteges éjszakán, amikor egész London egyként ünnepelt.",
+        "image": "https://image.tmdb.org/t/p/w500/fry2pKD1zV56lTmpVgyOaoaaoTE.jpg",
+        "date": "2015-05-14",
+        "score": 6.471,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_434775",
+        "title_hu": "A harmadik gyilkosság",
+        "title_en": "Whiskey Tango Foxtrot",
+        "type": "film",
+        "genres": [
+            "Drama",
+            "Mystery",
+            "Crime"
+        ],
+        "description": "Mikuma büntetett előéletű, viselt dolgai pedig újra előkerülnek, amikor egy szinte elfeledett lezáratlan ügy szintén újra előkerül.",
+        "image": "https://image.tmdb.org/t/p/w500/kGmM6wycAPgZTWXmI5EMsr4hKQR.jpg",
+        "date": "2017-09-09",
+        "score": 6.656,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_23452",
+        "title_hu": "劇場版 天元突破グレンラガン 螺巌篇",
+        "title_en": "Land",
+        "type": "film",
+        "genres": [
+            "Action",
+            "Science Fiction",
+            "Animation",
+            "Adventure"
+        ],
+        "description": "Edee, in the aftermath of an unfathomable event, finds herself unable to stay connected to the world she once knew and in the face of that uncertainty, retreats to the magnificent, but unforgiving, wilds of the Rockies. After a local hunter brings her back from the brink of death, she must find a way to live again.",
+        "image": "https://image.tmdb.org/t/p/w500/4e9J3vCy0uNPlHb4832ins7oaic.jpg",
+        "date": "2009-04-25",
+        "score": 7.9,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_347183",
+        "title_hu": "ハイキュー!! 終わりと始まり",
+        "title_en": "Cub@",
+        "type": "film",
+        "genres": [
+            "Animation",
+            "Drama"
+        ],
+        "description": "",
+        "image": "https://image.tmdb.org/t/p/w500/kWopdC6UbjcDGxCYwS2uIsoYl3b.jpg",
+        "date": "2015-07-03",
+        "score": 8.4,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_10885",
+        "title_hu": "Árnykép",
+        "title_en": "Crayon Shinchan the Movie: Crash! Scribble Kingdom and Almost Four Heroes",
+        "type": "film",
+        "genres": [
+            "Horror",
+            "Mystery",
+            "Thriller"
+        ],
+        "description": "Egy ígéretes állásajánlatot követően Japánba költözik a fotós Ben a feleségével, Jane-nel. A fiatal pár divatfotózásra indul, amikor egy erdei úton autóbaleset részesei lesznek, amelyben meghal egy helybéli lány. Később azonban, amikor visszatérnek a helyszínre, már nyoma sincs a holttestnek. Miután Ben előhívatja a képeket, elmosódott árnyalakot vesz észre rajtuk. Ettől kezdve a fotóin újra és újra felbukkan a titokzatos árny, mintegy előre jelezve valamilyen szörnyű esemény bekövetkezését. Ben és Jane szerint az elütött lány szelleme kísérti őket. Addig nem nyughat, amíg nem találják meg a holttestet.",
+        "image": "https://image.tmdb.org/t/p/w500/pt2EBhAFy3P6jI1vBQInpro16eG.jpg",
+        "date": "2008-03-21",
+        "score": 5.528,
+        "age_rating": "16+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_4599",
+        "title_hu": "Kisanyám - Avagy mostantól minden más",
+        "title_en": "Raising Helen",
+        "type": "film",
+        "genres": [
+            "Drama",
+            "Comedy",
+            "Romance"
+        ],
+        "description": "A csinos és fiatal Helen Harris olyan életet él, amilyenrõl minden lány álmodozik: Manhattan legmenõbb divatügynökségénél dolgozik, karrierje töretlen, napközben divatbemutatókon pózól fontos embereknek, éjszakáit pedig a város legfelkapottabb klubjaiban tölti. Egy váratlan telefonhívás azonban mindent megváltoztat. Helen döbbenten értesül arról, hogy nõvére és sógora egy balesetben meghaltak és három árvát hagytak maguk után. A 15 éves Audrey, a tízéves Kenny és az ötéves Sarah, ezek után Helen nénihez költözik. Az élettõl elkényeztetett nõnek vajon sikerül megállnia a helyét anyaként úgy, hogy a karrierjének se mondjon búcsút?",
+        "image": "https://image.tmdb.org/t/p/w500/5ilGuOuG3gMTP5hK2sO71DqGS41.jpg",
+        "date": "2004-05-27",
+        "score": 6.159,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_10344",
+        "title_hu": "A légy 2.",
+        "title_en": "The Fly II",
+        "type": "film",
+        "genres": [
+            "Horror",
+            "Science Fiction"
+        ],
+        "description": "Seth Brundle, a tudós különleges fia a genetikai hibának köszönhetõen csak részben ember. Már ötéves korában felnõttnek néz ki és gondolkodik, ám apjára ütött: az õ szervezetében is ott dolgoznak egy légy génjei. Sõt, még egy veszély leselkedik rá: bár a tudomány áldozata, most tudósok õrizetére bízzák, és azok, akiknek gondoskodniuk kellene róla, inkább a saját céljaikra szeretnék felhasználni õt.",
+        "image": "https://image.tmdb.org/t/p/w500/3Gb1DhnN61dsoh1IJC8dDsEq13T.jpg",
+        "date": "1989-02-10",
+        "score": 5.745,
+        "age_rating": "16+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_254302",
+        "title_hu": "High-Rise",
+        "title_en": "High-Rise",
+        "type": "film",
+        "genres": [
+            "Drama"
+        ],
+        "description": "Egy toronyház lakóinak élete egy váratlan esemény miatt kicsúszik az irányításuk alól.",
+        "image": "https://image.tmdb.org/t/p/w500/tNBHTOdIoeT5PMnt4TJpTm1nohG.jpg",
+        "date": "2015-11-22",
+        "score": 5.598,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_10891",
+        "title_hu": "Tremors 4. - A legenda elkezdődik",
+        "title_en": "Tremors 4: The Legend Begins",
+        "type": "film",
+        "genres": [
+            "Comedy",
+            "Horror",
+            "Science Fiction",
+            "Western"
+        ],
+        "description": "Amikor a nevadai Rejection nevű bányászvárosban a munkások egy láthatatlan ragadozónak esnek áldozatul, a bánya tulajdonosa, Hiram Gummer, a Tremors Burt Gummer-ének dédapja, felfogad egy zsoldost, hogy elpusztítsa a húsevõ lényeket, mielõtt azok elnyelnék a profitot. Ami ezután következik, az egy totális támadás, melyben a csata elõbb mélyen a föld alatt folyik, majd az izgalmas leszámolás Rejection utcáin csúcsosodik ki.",
+        "image": "https://image.tmdb.org/t/p/w500/vkakflkd1TZsFYm5Xmy592qdl8h.jpg",
+        "date": "2004-01-02",
+        "score": 5.731,
+        "age_rating": "16+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_376865",
+        "title_hu": "Csillagok határán",
+        "title_en": "High Life",
+        "type": "film",
+        "genres": [
+            "Science Fiction",
+            "Drama",
+            "Mystery"
+        ],
+        "description": "Montét halálra ítélték, de kivégzés helyett egy űrhajóra küldték több más elítélttel, hogy kísérletezzenek rajtuk. Az űrhajón született egy lánya is, Willow. Az űrben töltött hosszú évek alatt a lány kamasszá érett, a hajó személyzete és a többi rab pedig meghalt vagy eltűnt. Így már csak Monte utazik a lányával, nekik kell az űrhajó sötét titkait kideríteniük.",
+        "image": "https://image.tmdb.org/t/p/w500/yGQktgmSW88QM9x2UTnvaNwaegt.jpg",
+        "date": "2018-09-26",
+        "score": 5.722,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_35052",
+        "title_hu": "Merülések",
+        "title_en": "Cracks",
+        "type": "film",
+        "genres": [
+            "Drama",
+            "Mystery",
+            "Thriller"
+        ],
+        "description": "Miss G. egy angol bentlakásos lányiskolában tanít a múlt század harmincas éveiben. Sajátos nézeteivel teljesen elbűvöli az úszócsapat tagjait. A szabad szellemű tanárnő önálló gondolkodásra próbálja nevelni a lányokat, a testiséget és az erotikus vágyat ébresztgeti bennük. Egy napon új diák érkezik az iskolába. A spanyol lány érkezése megbontja a tanárnő és a lányok sajátos kapcsolatát, Miss G. ugyanis túlzott érdeklődést tanúsít Fiamma iránt. A lányok egyre féltékenyebbek a jövevényre, mígnem súlyos döntést hoznak.",
+        "image": "https://image.tmdb.org/t/p/w500/q5oL7wlJJMUPocfCnYR8fxppMQz.jpg",
+        "date": "2009-12-04",
+        "score": 6.613,
+        "age_rating": "16+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_9669",
+        "title_hu": "A kör 2. - A félelem",
+        "title_en": "Ring 2",
+        "type": "film",
+        "genres": [
+            "Horror",
+            "Mystery",
+            "Science Fiction"
+        ],
+        "description": "Mai Takano ki akarja deríteni, hogy mi okozta a barátja, Riudzsi halálát. Nyomozása során hall a videokazettáról, amelyen egy halott lány, Sadako szelleme kísért. Arról is hall, hogy aki megnézi a kazettát, az egy hét múlva meghal. Vizsgálódása során Mai eljut Riudzsi volt feleségéhez, Reikóhoz és annak fiához, Yoichi-hez. A kisfiú egyre furcsábban viselkedik, egyre nő a gyanú, hogy Yoichi-t hatalmába kerítette Sadako szelleme. Mai mindent megtesz azért, hogy megmentse magát és a kisfiút attól, hogy Sadako következő áldozataivá váljanak.",
+        "image": "https://image.tmdb.org/t/p/w500/fggEjzZdcY3V2P5wARt597SLiXf.jpg",
+        "date": "1999-01-23",
+        "score": 5.8,
+        "age_rating": "16+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_79224",
+        "title_hu": "Íjak háborúja",
+        "title_en": "War of the Arrows",
+        "type": "film",
+        "genres": [
+            "Drama",
+            "Action",
+            "History"
+        ],
+        "description": "A valós történelmi háttérrel rendelkező film cselekményszála nemesen egyszerű, nincs túl bonyolítva, mégsem kiszámítható eseményeket vonultat fel. Az 17. század eleji Koreában járunk, a második mandzsu inváziót megelőző időkben. A fiatal Nam-Yi egyik kezébe a húga, Ja-In (Chae-won Moon) kezét, a másikba apja mesteri íját fogja, s elmenekülnek az elől a véres megtorlás elől, amit a Joseon-dinasztia uralkodója, Injo király az árulónak kiáltott apjuk ellen indított. A szökevény testvérpár apjuk egyik megbízható barátjánál, Kim Moo-Sun (Kyeong-yeong Lee) házában talál menedéket, ahol inkognitóban, de a félelem folytonos árnyékában folytatják életüket. A látszólagos biztonság és nyugalom 13 évig tart, egészen a második mandzsu hódítás kezdetéig.",
+        "image": "https://image.tmdb.org/t/p/w500/9vdqyUIGx546EY8u74ogdAwIEnK.jpg",
+        "date": "2011-08-10",
+        "score": 7.2,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_47626",
+        "title_hu": "Így neveld csonttörő sárkányodat",
+        "title_en": "Legend of the BoneKnapper Dragon",
+        "type": "film",
+        "genres": [
+            "Animation",
+            "Fantasy",
+            "Family",
+            "Adventure",
+            "Comedy"
+        ],
+        "description": "Bélhangos eltökélten hiszi, hogy a titokzatos Csonttörő sárkány üldözi őt, ezért elindul, hogy felkutassa, mielőtt a szörnyeteg találja meg őt. Egyedül Hablaty és a barátai kísérik el útján.",
+        "image": "https://image.tmdb.org/t/p/w500/74OqO31AaubZGgreiHIomFyOXUx.jpg",
+        "date": "2010-10-14",
+        "score": 7.073,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_34102",
+        "title_hu": "Judas & Jesus",
+        "title_en": "Judas & Jesus",
+        "type": "film",
+        "genres": [
+            "Animation",
+            "Comedy"
+        ],
+        "description": "Judas is the hero and Jesus is the villain in this lewd retelling of the classic Bible story. Depicted through anthropomorphic animals, we see a unique alternative perspective. Judas (an unscrupulous black goat) has been at odds with Jesus (a self-righteous white sheep) ever since childhood. However, when an opportunity arises to sell Jesus out for the 30 Euros he needs to get into Maria Magdalena's sex show, things finally seem to start going Judas' way. But what will Jesus' adoring fans have to say about it?",
+        "image": "https://image.tmdb.org/t/p/w500/bnuQpUnmo2rvjLGYehcf9qnaGKE.jpg",
+        "date": "2008-06-09",
+        "score": 6.5,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_30596",
+        "title_hu": "Testőrök és gyilkosok",
+        "title_en": "Bodyguards and Assassins",
+        "type": "film",
+        "genres": [
+            "Drama",
+            "Action",
+            "History"
+        ],
+        "description": "1905-ben Viktoria városában – azaz a brit uralom alatt lévő Hong-Kongban – Dr. Sun Yat-Sen titkos találkozóra megy a Quing dinasztia ellenes mozgalom – bár inkább lázadó forradalmárok frontja – néhány tagjához, amikor is a városba érve a császár parancsára bérgyilkosok támadnak rá és megpróbálják megölni. Legnagyobb szerencséjére nyolc bátor hős testőrként védelmezi, míg eljut a céljához és biztonságosan elmenekül.",
+        "image": "https://image.tmdb.org/t/p/w500/ei4xtcFgcrCH3WZS4a7MJA2Xffi.jpg",
+        "date": "2009-12-18",
+        "score": 6.8,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_28176",
+        "title_hu": "Tucker, az autóbolond",
+        "title_en": "Tucker: The Man and His Dream",
+        "type": "film",
+        "genres": [
+            "Drama"
+        ],
+        "description": "A nagycsaládos Preston Tucker nagy álmodozó, aki sose nő fel. Egy nap fantasztikus tervvel áll elő: ultramodern autómodelljével akarja meghódítani a piacot. Az egyik legnépszerűbb magazinban egy cikket jelentet meg, amely hatalmas lavinát indít el az egész országban, mindenki látni akarja az új autócsodát, a Tuckert. Barátja, a befolyásos Abe Karatz  döbbenten követi Tuckert a hihetetlen vállalkozásba, aki pénz nélkül az Államok legnagyobb autógyárát készül elindítani. Ám nem ez a legrosszabb, hamarosan kiderül, hogy az álomautó csak papíron létezik.",
+        "image": "https://image.tmdb.org/t/p/w500/75vwPKAB0siBiaLIecQWND2CwgM.jpg",
+        "date": "1988-08-12",
+        "score": 6.753,
+        "age_rating": "12+",
+        "cover_nsfw": false
     }
 ]
