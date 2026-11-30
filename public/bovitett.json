@@ -161549,159 +161549,233 @@
     {
         "id": "tmdb_11178",
         "tags": [
-            "Comedy",
             "Drama",
-            "Romance"
+            "based on memoir or autobiography",
+            "Romance",
+            "drunkenness",
+            "subway",
+            "stranger",
+            "boyfriend girlfriend relationship",
+            "Comedy"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_403593",
         "tags": [
-            "Music",
+            "Romance",
             "Drama",
-            "Romance"
+            "Music"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_23330",
         "tags": [
+            "Western",
+            "stagecoach",
+            "prostitute",
+            "homeless person",
             "Action",
-            "Comedy",
-            "Western"
+            "way station",
+            "desert",
+            "prospector",
+            "reverend",
+            "Comedy"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_11234",
         "tags": [
+            "vaccine",
+            "Drama",
             "Action",
+            "post-apocalyptic future",
             "Thriller",
+            "based on novel or book",
             "Science Fiction",
-            "Drama"
+            "plague",
+            "last man on earth",
+            "survivalist",
+            "dystopia"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_25527",
         "tags": [
-            "Drama"
+            "teacher",
+            "enthusiastic",
+            "Drama",
+            "optimistic",
+            "biography",
+            "gentle",
+            "woman director"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_9267",
         "tags": [
-            "Comedy"
+            "lumberjack",
+            "blackmail",
+            "dead parrot",
+            "Comedy",
+            "sketch comedy",
+            "spoof",
+            "stupidity",
+            "compilation"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1002088",
         "tags": [
             "Action",
-            "Comedy"
+            "Comedy",
+            "detective",
+            "secret agent"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_42845",
         "tags": [
             "Action",
+            "wuxia",
             "Adventure"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_492104",
         "tags": [
-            "Drama",
-            "Romance"
+            "Romance",
+            "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_9815",
         "tags": [
+            "football (soccer)",
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_12524",
         "tags": [
+            "rome, italy",
+            "revenge",
+            "Drama",
+            "commander",
+            "repayment",
+            "ancient rome",
             "History",
-            "Drama"
+            "loss of loved one",
+            "battle for power"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1599184",
         "tags": [
             "Adventure",
+            "animation",
+            "based on fairy tale",
+            "adaptation",
             "Animation"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1022103",
         "tags": [
-            "Horror"
+            "mental health",
+            "Horror",
+            "hypnosis",
+            "sleep study"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1504635",
         "tags": [
+            "boat",
+            "shark",
             "Action",
+            "Horror",
             "Thriller",
-            "Horror"
+            "attack",
+            "water"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1596275",
         "tags": [
+            "racing",
+            "ulterior motive dating",
+            "Romance",
+            "debt",
             "Thriller",
-            "Romance"
+            "based on novel or book",
+            "mourning and healing",
+            "formula one (f1)",
+            "frankfurt, germany"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1384216",
         "tags": [
+            "colorado",
             "Action",
             "Thriller",
-            "Science Fiction"
+            "based on novel or book",
+            "Science Fiction",
+            "denver, colorado",
+            "pandemic",
+            "pilot",
+            "dystopia",
+            "grief"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_8068",
         "tags": [
+            "gunslinger",
+            "Crime",
             "Action",
+            "showdown",
             "Thriller",
-            "Crime"
+            "mexico",
+            "ambush",
+            "guitar",
+            "hitman",
+            "anti terror"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_863",
@@ -344031,70 +344105,70 @@
             "Female Harem",
             "Male Protagonist",
             "Romance",
-            "Comedy",
             "School",
-            "VTuber"
+            "VTuber",
+            "Comedy"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_30544",
         "tags": [
+            "Work",
             "Male Protagonist",
-            "Romance",
+            "Drama",
+            "Josei",
             "Medicine",
             "Female Protagonist",
-            "Philosophy",
-            "Work",
-            "Drama",
-            "Primarily Adult Cast",
-            "Episodic",
-            "Josei",
-            "Psychological",
             "Tragedy",
-            "Heterosexual"
+            "Romance",
+            "Primarily Adult Cast",
+            "Heterosexual",
+            "Psychological",
+            "Episodic",
+            "Philosophy"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_165668",
         "tags": [
-            "School Club",
-            "Snowscape",
-            "Male Protagonist",
-            "Comedy",
-            "Seinen",
-            "Slapstick",
-            "Drama",
-            "Ice Sports",
             "Primarily Teen Cast",
+            "Male Protagonist",
+            "Drama",
+            "Natural Disaster",
+            "Slapstick",
             "Ensemble Cast",
-            "Twins",
+            "Ice Sports",
             "Sports",
-            "Natural Disaster"
+            "School Club",
+            "Seinen",
+            "Comedy",
+            "Snowscape",
+            "Twins"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_102029",
         "tags": [
-            "Elderly Protagonist",
             "Male Protagonist",
-            "Primarily Adult Cast",
-            "Primarily Male Cast",
-            "Time Skip",
-            "Seinen",
             "Adventure",
             "Fantasy",
+            "Primarily Male Cast",
+            "Primarily Adult Cast",
             "Food",
             "Swordplay",
-            "Travel"
+            "Elderly Protagonist",
+            "Seinen",
+            "Travel",
+            "Time Skip"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_109861",
@@ -389171,158 +389245,238 @@
     {
         "id": "tmdb_13528",
         "tags": [
-            "Thriller",
             "Mystery",
+            "Drama",
+            "murder",
             "Crime",
-            "Drama"
+            "psychological thriller",
+            "Thriller",
+            "manipulation",
+            "psychological abuse",
+            "scotland yard",
+            "victorian england",
+            "nervous breakdown"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_13411",
         "tags": [
             "Comedy",
-            "Crime"
+            "los angeles, california",
+            "Crime",
+            "street gang"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_2185",
         "tags": [
+            "Crime",
+            "taunting",
+            "dubious",
+            "frustrated",
             "Comedy",
-            "Crime"
+            "gadfly"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_960704",
         "tags": [
-            "Action",
             "Adventure",
-            "Fantasy"
+            "Action",
+            "Fantasy",
+            "military",
+            "supernatural",
+            "sacrifice",
+            "affectation",
+            "based on manga",
+            "friendship",
+            "alchemy"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_800937",
         "tags": [
+            "duringcreditsstinger",
+            "cheerleader",
+            "prom",
+            "high school",
+            "coma",
+            "1990s",
+            "school",
             "Comedy"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1124127",
         "tags": [
+            "air force one",
+            "u.s. secret service agent",
             "Action",
-            "Thriller"
+            "Thriller",
+            "grand",
+            "usa president",
+            "rookie"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_401104",
         "tags": [
-            "Drama"
+            "Drama",
+            "arizona",
+            "los angeles, california",
+            "anorexia",
+            "smoking",
+            "artist",
+            "pregnant woman",
+            "restaurant"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_301372",
         "tags": [
-            "Drama",
-            "Thriller",
             "Mystery",
-            "Romance"
+            "sculptor",
+            "Drama",
+            "quarry",
+            "Romance",
+            "Thriller",
+            "father son relationship",
+            "playing piano",
+            "italy",
+            "old mansion",
+            "1950s"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_35170",
         "tags": [
+            "Drama",
+            "shaolin",
+            "kung fu",
             "Action",
-            "Drama"
+            "martial arts"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_12877",
         "tags": [
-            "Thriller",
+            "revenge",
+            "Drama",
             "Crime",
-            "Drama"
+            "bullying",
+            "Thriller",
+            "rage and hate",
+            "drug abuse",
+            "punishment",
+            "home movie footage",
+            "brother"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_591634",
         "tags": [
-            "Thriller",
             "Mystery",
-            "Horror"
+            "Horror",
+            "Thriller",
+            "pregnancy"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_24014",
         "tags": [
-            "Comedy",
-            "Romance"
+            "Romance",
+            "musical",
+            "Comedy"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_433627",
         "tags": [
-            "Thriller",
+            "Drama",
+            "airplane hijacking",
             "Crime",
-            "Drama"
+            "rescue mission",
+            "based on true story",
+            "Thriller",
+            "1970s",
+            "terrorism",
+            "uganda",
+            "israel"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1171462",
         "tags": [
-            "Action",
+            "historical",
+            "20th century",
             "Adventure",
+            "Action",
+            "based on manga",
+            "ainu",
+            "hokkaido, japan",
             "Comedy"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_27583",
         "tags": [
-            "Comedy",
+            "depression",
             "Drama",
-            "Romance"
+            "anger issues",
+            "Romance",
+            "los angeles, california",
+            "personal assistant",
+            "Comedy"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_13355",
         "tags": [
             "Mystery",
-            "Animation",
-            "Comedy",
-            "Family",
+            "mysterious",
+            "hypnotize",
             "Adventure",
-            "Fantasy"
+            "Family",
+            "Fantasy",
+            "pirate ship",
+            "Animation",
+            "mystery",
+            "costume party",
+            "pirate",
+            "Comedy"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_56123",
@@ -389330,112 +389484,134 @@
             "Comedy"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_961722",
         "tags": [
+            "actor",
+            "cinema history",
             "Documentary"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1628781",
         "tags": [],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_356085",
         "tags": [
-            "Horror"
+            "zombie",
+            "Horror",
+            "softcore"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_82657",
         "tags": [
-            "Thriller",
             "Mystery",
-            "Horror"
+            "death",
+            "Horror",
+            "Thriller",
+            "passenger",
+            "supernatural",
+            "flight",
+            "dead body",
+            "afterlife",
+            "airplane"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_449132",
         "tags": [
+            "teacher",
             "Drama",
-            "Romance"
+            "high school",
+            "Romance",
+            "based on novel or book",
+            "terminal illness",
+            "library",
+            "disease",
+            "classmate"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_163786",
         "tags": [
+            "child protagonist",
+            "anime",
+            "japan",
+            "japanese cuisine",
             "Animation"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_186743",
         "tags": [
             "Superhero",
-            "Primarily Female Cast",
             "Female Protagonist",
+            "Ensemble Cast",
             "Super Power",
-            "Urban Fantasy",
-            "Ensemble Cast"
+            "Primarily Female Cast",
+            "Urban Fantasy"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_134385",
         "tags": [
-            "Thriller",
             "Male Protagonist",
-            "Crime",
             "Drama",
+            "Crime",
+            "Thriller",
             "Primarily Adult Cast",
             "Full Color",
             "Rehabilitation",
             "Psychological"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_156583",
         "tags": [
-            "Time Manipulation",
+            "Drama",
             "Female Protagonist",
             "Romance",
-            "Drama",
             "Fantasy",
-            "Revenge",
             "Full Color",
+            "Heterosexual",
+            "Revenge",
             "Psychological",
-            "Heterosexual"
+            "Time Manipulation"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_208703",
         "tags": [
-            "Long Strip",
-            "Historical",
             "Female Protagonist",
+            "Historical",
+            "Long Strip",
             "Romance",
             "Full Color",
             "Heterosexual"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     }
 ]
