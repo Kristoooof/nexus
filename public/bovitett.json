@@ -162093,6 +162093,182 @@
         "done": true
     },
     {
+        "id": "tmdb_148636",
+        "tags": [
+            "Drama",
+            "Romance",
+            "TV Movie",
+            "hunchback"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_4985",
+        "tags": [
+            "american football",
+            "palm beach, florida",
+            "georgia",
+            "sports",
+            "Crime",
+            "Drama",
+            "quarterback",
+            "prison",
+            "Comedy"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_16958",
+        "tags": [
+            "on the run",
+            "black and white",
+            "film noir",
+            "based on novel or book",
+            "heist",
+            "Crime",
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_1389379",
+        "tags": [
+            "history of india",
+            "Drama",
+            "Action",
+            "19th century",
+            "History",
+            "british india",
+            "angry",
+            "indian history",
+            "based on real incidents"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "tmdb_527435",
+        "tags": [
+            "massachusetts",
+            "saving christmas",
+            "Fantasy",
+            "Family",
+            "santa claus",
+            "sister",
+            "brother",
+            "camera",
+            "Adventure",
+            "Comedy",
+            "holiday"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "tmdb_297021",
+        "tags": [
+            "unrequited love",
+            "stepbrother",
+            "Romance",
+            "Fantasy",
+            "forbidden love",
+            "family relationships",
+            "heaven",
+            "possession",
+            "Comedy",
+            "afterlife"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_77234",
+        "tags": [
+            "Thriller",
+            "Action"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "tmdb_8327",
+        "tags": [
+            "christianity",
+            "symbolism",
+            "satire",
+            "religion and supernatural",
+            "Drama",
+            "surreal",
+            "paraplegic",
+            "mexico"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_609242",
+        "tags": [
+            "bank robbery",
+            "heist",
+            "Crime",
+            "Thriller",
+            "Comedy",
+            "bank heist"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "tmdb_11457",
+        "tags": [
+            "parent child relationship",
+            "divorce",
+            "juvenile delinquent",
+            "Drama",
+            "cancer",
+            "drugs",
+            "house",
+            "california"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_695932",
+        "tags": [
+            "Romance",
+            "relationship problems",
+            "tokyo, japan",
+            "japan",
+            "love interest",
+            "Drama",
+            "slice of life",
+            "love",
+            "coming of age"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_12573",
+        "tags": [
+            "dark comedy",
+            "rabbi",
+            "bar mitzvah",
+            "professor",
+            "dreams",
+            "Drama",
+            "minnesota",
+            "midlife crisis",
+            "Comedy"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
         "id": "igdb_863",
         "tags": [
             "Simulator",
@@ -227431,6 +227607,18 @@
             "Simulator"
         ],
         "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "igdb_299774",
+        "tags": [
+            "cinematic",
+            "Indie",
+            "emotional",
+            "story rich",
+            "Adventure"
+        ],
+        "pacing": "Gyors",
         "done": true
     },
     {
@@ -389615,194 +389803,6 @@
         "done": true
     },
     {
-        "id": "tmdb_148636",
-        "tags": [
-            "Drama",
-            "Romance",
-            "TV Movie",
-            "hunchback"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_4985",
-        "tags": [
-            "american football",
-            "palm beach, florida",
-            "georgia",
-            "sports",
-            "Crime",
-            "Drama",
-            "quarterback",
-            "prison",
-            "Comedy"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_16958",
-        "tags": [
-            "on the run",
-            "black and white",
-            "film noir",
-            "based on novel or book",
-            "heist",
-            "Crime",
-            "Drama"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_1389379",
-        "tags": [
-            "history of india",
-            "Drama",
-            "Action",
-            "19th century",
-            "History",
-            "british india",
-            "angry",
-            "indian history",
-            "based on real incidents"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
-        "id": "tmdb_527435",
-        "tags": [
-            "massachusetts",
-            "saving christmas",
-            "Fantasy",
-            "Family",
-            "santa claus",
-            "sister",
-            "brother",
-            "camera",
-            "Adventure",
-            "Comedy",
-            "holiday"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
-        "id": "tmdb_297021",
-        "tags": [
-            "unrequited love",
-            "stepbrother",
-            "Romance",
-            "Fantasy",
-            "forbidden love",
-            "family relationships",
-            "heaven",
-            "possession",
-            "Comedy",
-            "afterlife"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_77234",
-        "tags": [
-            "Thriller",
-            "Action"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
-        "id": "tmdb_8327",
-        "tags": [
-            "christianity",
-            "symbolism",
-            "satire",
-            "religion and supernatural",
-            "Drama",
-            "surreal",
-            "paraplegic",
-            "mexico"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_609242",
-        "tags": [
-            "bank robbery",
-            "heist",
-            "Crime",
-            "Thriller",
-            "Comedy",
-            "bank heist"
-        ],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "tmdb_11457",
-        "tags": [
-            "parent child relationship",
-            "divorce",
-            "juvenile delinquent",
-            "Drama",
-            "cancer",
-            "drugs",
-            "house",
-            "california"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_695932",
-        "tags": [
-            "Romance",
-            "relationship problems",
-            "tokyo, japan",
-            "japan",
-            "love interest",
-            "Drama",
-            "slice of life",
-            "love",
-            "coming of age"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_12573",
-        "tags": [
-            "dark comedy",
-            "rabbi",
-            "bar mitzvah",
-            "professor",
-            "dreams",
-            "Drama",
-            "minnesota",
-            "midlife crisis",
-            "Comedy"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "igdb_299774",
-        "tags": [
-            "cinematic",
-            "Indie",
-            "emotional",
-            "story rich",
-            "Adventure"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
         "id": "anilist_216731",
         "tags": [
             "Demons",
@@ -389840,5 +389840,318 @@
         ],
         "pacing": "Lassú",
         "done": true
+    },
+    {
+        "id": "tmdb_284884",
+        "tags": [],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_194",
+        "tags": [
+            "Comedy",
+            "Romance"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_74725",
+        "tags": [
+            "Horror",
+            "Thriller",
+            "Crime"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_113947",
+        "tags": [
+            "Drama",
+            "Comedy",
+            "Romance"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_34297",
+        "tags": [
+            "Adventure",
+            "Animation",
+            "Fantasy"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_17047",
+        "tags": [
+            "Action",
+            "Adventure",
+            "Family",
+            "Comedy"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_42360",
+        "tags": [
+            "Action",
+            "Adventure",
+            "Animation",
+            "Fantasy"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "igdb_105877",
+        "tags": [
+            "Simulator"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "anilist_2158",
+        "tags": [
+            "Fugitive",
+            "Space",
+            "Philosophy",
+            "Artificial Intelligence",
+            "Space Opera",
+            "Memory Manipulation",
+            "Super Power",
+            "Action",
+            "Sci-Fi",
+            "Male Protagonist",
+            "Drama",
+            "Shounen",
+            "Disability"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "anilist_136344",
+        "tags": [
+            "Age Regression",
+            "Urban",
+            "Urban Fantasy",
+            "Magic",
+            "Photography",
+            "Curses",
+            "Teacher",
+            "Male Protagonist",
+            "Detective",
+            "Drama",
+            "Mystery",
+            "Foreign",
+            "Fantasy"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "anilist_207385",
+        "tags": [
+            "Mythology",
+            "Romance",
+            "Gods",
+            "Magic",
+            "Dungeon",
+            "Action",
+            "Comedy",
+            "Female Harem",
+            "Male Protagonist",
+            "Adventure",
+            "Fantasy",
+            "Medieval"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "anilist_99753",
+        "tags": [
+            "Food",
+            "Office Lady",
+            "Primarily Adult Cast",
+            "Office",
+            "Slice of Life",
+            "Primarily Female Cast",
+            "Comedy",
+            "Female Protagonist",
+            "Work",
+            "Educational",
+            "Cute Girls Doing Cute Things",
+            "Shounen"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "anilist_99148",
+        "tags": [
+            "Video Games",
+            "Supernatural",
+            "Isekai",
+            "Seinen",
+            "Action",
+            "Comedy",
+            "Male Protagonist",
+            "Fantasy"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "anilist_1091",
+        "tags": [
+            "Male Protagonist",
+            "War",
+            "Ensemble Cast",
+            "Space",
+            "Military",
+            "Super Robot",
+            "Space Opera",
+            "Real Robot",
+            "Action",
+            "Sci-Fi",
+            "Mecha",
+            "Drama",
+            "Tragedy",
+            "Coming of Age"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "anilist_196",
+        "tags": [
+            "Love Triangle",
+            "Cohabitation",
+            "Romance",
+            "Twins",
+            "Orphan",
+            "Primarily Female Cast",
+            "Comedy",
+            "Heterosexual",
+            "School",
+            "Female Harem",
+            "Rural",
+            "Drama",
+            "Coming of Age"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "anilist_21331",
+        "tags": [
+            "Ensemble Cast",
+            "Supernatural",
+            "Mystery",
+            "Urban Fantasy",
+            "Cosplay",
+            "Action",
+            "Rural",
+            "Dullahan",
+            "Shounen"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "anilist_12149",
+        "tags": [
+            "Coming of Age",
+            "Ensemble Cast",
+            "Space",
+            "Music",
+            "Primarily Teen Cast",
+            "Musical Theater",
+            "Real Robot",
+            "Primarily Female Cast",
+            "Sci-Fi",
+            "Otaku Culture",
+            "Female Protagonist",
+            "Drama",
+            "Idol"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "anilist_204650",
+        "tags": [
+            "Revenge",
+            "Supernatural",
+            "Urban Fantasy",
+            "CGI",
+            "Action",
+            "Demons",
+            "Male Protagonist",
+            "Mystery",
+            "Shounen",
+            "Guns"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "anilist_101206",
+        "tags": [
+            "School Club",
+            "Food",
+            "Seinen",
+            "Outdoor Activities",
+            "Slice of Life",
+            "Primarily Female Cast",
+            "Comedy",
+            "Camping",
+            "Female Protagonist",
+            "Cute Girls Doing Cute Things",
+            "Survival",
+            "Iyashikei"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "anilist_169904",
+        "tags": [
+            "Romance",
+            "Monster Girl",
+            "Supernatural",
+            "Werewolf",
+            "Primarily Teen Cast",
+            "Kemonomimi",
+            "Urban Fantasy",
+            "Comedy",
+            "School",
+            "Heterosexual",
+            "Anthropomorphism",
+            "Male Protagonist",
+            "Shounen"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "anilist_145854",
+        "tags": [
+            "Video Games",
+            "Full Color",
+            "Action",
+            "Male Protagonist",
+            "Fantasy"
+        ],
+        "pacing": "Gyors",
+        "done": false
     }
 ]
