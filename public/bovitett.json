@@ -389617,62 +389617,94 @@
     {
         "id": "tmdb_148636",
         "tags": [
-            "Romance",
             "Drama",
-            "TV Movie"
+            "Romance",
+            "TV Movie",
+            "hunchback"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_4985",
         "tags": [
+            "american football",
+            "palm beach, florida",
+            "georgia",
+            "sports",
             "Crime",
-            "Comedy",
-            "Drama"
+            "Drama",
+            "quarterback",
+            "prison",
+            "Comedy"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_16958",
         "tags": [
+            "on the run",
+            "black and white",
+            "film noir",
+            "based on novel or book",
+            "heist",
             "Crime",
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1389379",
         "tags": [
-            "History",
+            "history of india",
             "Drama",
-            "Action"
+            "Action",
+            "19th century",
+            "History",
+            "british india",
+            "angry",
+            "indian history",
+            "based on real incidents"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_527435",
         "tags": [
-            "Comedy",
+            "massachusetts",
+            "saving christmas",
             "Fantasy",
             "Family",
-            "Adventure"
+            "santa claus",
+            "sister",
+            "brother",
+            "camera",
+            "Adventure",
+            "Comedy",
+            "holiday"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_297021",
         "tags": [
+            "unrequited love",
+            "stepbrother",
             "Romance",
+            "Fantasy",
+            "forbidden love",
+            "family relationships",
+            "heaven",
+            "possession",
             "Comedy",
-            "Fantasy"
+            "afterlife"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_77234",
@@ -389681,98 +389713,132 @@
             "Action"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_8327",
         "tags": [
-            "Drama"
+            "christianity",
+            "symbolism",
+            "satire",
+            "religion and supernatural",
+            "Drama",
+            "surreal",
+            "paraplegic",
+            "mexico"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_609242",
         "tags": [
+            "bank robbery",
+            "heist",
             "Crime",
+            "Thriller",
             "Comedy",
-            "Thriller"
+            "bank heist"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_11457",
         "tags": [
-            "Drama"
+            "parent child relationship",
+            "divorce",
+            "juvenile delinquent",
+            "Drama",
+            "cancer",
+            "drugs",
+            "house",
+            "california"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_695932",
         "tags": [
             "Romance",
-            "Drama"
+            "relationship problems",
+            "tokyo, japan",
+            "japan",
+            "love interest",
+            "Drama",
+            "slice of life",
+            "love",
+            "coming of age"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_12573",
         "tags": [
-            "Comedy",
-            "Drama"
+            "dark comedy",
+            "rabbi",
+            "bar mitzvah",
+            "professor",
+            "dreams",
+            "Drama",
+            "minnesota",
+            "midlife crisis",
+            "Comedy"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_299774",
         "tags": [
-            "Adventure",
-            "Indie"
+            "cinematic",
+            "Indie",
+            "emotional",
+            "story rich",
+            "Adventure"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_216731",
         "tags": [
+            "Demons",
+            "Fantasy",
             "Full Color",
             "Long Strip",
-            "Demons",
-            "Action",
-            "Fantasy"
+            "Action"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_194966",
         "tags": [
+            "Martial Arts",
+            "Fantasy",
             "Full Color",
             "Long Strip",
-            "Wuxia",
             "Action",
             "Swordplay",
-            "Martial Arts",
-            "Fantasy"
+            "Wuxia"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_180252",
         "tags": [
-            "Drama",
-            "Full Color",
             "Age Regression",
             "Acting",
-            "Idol",
-            "Male Protagonist"
+            "Full Color",
+            "Drama",
+            "Male Protagonist",
+            "Idol"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     }
 ]
