@@ -389845,313 +389845,352 @@
         "id": "tmdb_284884",
         "tags": [],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_194",
         "tags": [
-            "Comedy",
-            "Romance"
+            "paris, france",
+            "love triangle",
+            "Romance",
+            "daughter",
+            "sex shop",
+            "shyness",
+            "photography",
+            "ghost train",
+            "Comedy"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_74725",
         "tags": [
-            "Horror",
+            "post-traumatic stress disorder (ptsd)",
+            "hotel",
             "Thriller",
-            "Crime"
+            "cult",
+            "forest",
+            "infection",
+            "Horror",
+            "Crime",
+            "hitman",
+            "husband wife relationship"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_113947",
         "tags": [
+            "wheelchair",
+            "narration",
+            "affectation",
+            "graduation",
+            "Romance",
+            "cat",
             "Drama",
-            "Comedy",
-            "Romance"
+            "virgin",
+            "based on true story",
+            "Comedy"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_34297",
         "tags": [
+            "shounen",
             "Adventure",
+            "anime",
+            "youkai",
             "Animation",
             "Fantasy"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_17047",
         "tags": [
-            "Action",
-            "Adventure",
             "Family",
+            "spy",
+            "martial arts",
+            "Adventure",
+            "central intelligence agency (cia)",
+            "undercover agent",
+            "secret agent",
+            "london, england",
+            "Action",
+            "nerd",
             "Comedy"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_42360",
         "tags": [
-            "Action",
+            "sword",
             "Adventure",
+            "time travel",
+            "adult animation",
+            "quest",
+            "youkai",
             "Animation",
-            "Fantasy"
+            "monster",
+            "demon",
+            "Fantasy",
+            "Action"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_105877",
         "tags": [
+            "trains",
             "Simulator"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_2158",
         "tags": [
-            "Fugitive",
-            "Space",
-            "Philosophy",
-            "Artificial Intelligence",
-            "Space Opera",
-            "Memory Manipulation",
-            "Super Power",
-            "Action",
-            "Sci-Fi",
-            "Male Protagonist",
-            "Drama",
             "Shounen",
-            "Disability"
+            "Memory Manipulation",
+            "Philosophy",
+            "Sci-Fi",
+            "Disability",
+            "Space",
+            "Male Protagonist",
+            "Artificial Intelligence",
+            "Super Power",
+            "Drama",
+            "Space Opera",
+            "Fugitive",
+            "Action"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_136344",
         "tags": [
-            "Age Regression",
-            "Urban",
-            "Urban Fantasy",
-            "Magic",
-            "Photography",
-            "Curses",
             "Teacher",
-            "Male Protagonist",
             "Detective",
-            "Drama",
-            "Mystery",
+            "Magic",
+            "Curses",
+            "Urban Fantasy",
+            "Urban",
+            "Age Regression",
             "Foreign",
+            "Male Protagonist",
+            "Mystery",
+            "Drama",
+            "Photography",
             "Fantasy"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_207385",
         "tags": [
-            "Mythology",
-            "Romance",
-            "Gods",
-            "Magic",
-            "Dungeon",
-            "Action",
             "Comedy",
-            "Female Harem",
-            "Male Protagonist",
+            "Magic",
             "Adventure",
+            "Romance",
+            "Mythology",
+            "Gods",
+            "Male Protagonist",
+            "Female Harem",
+            "Medieval",
             "Fantasy",
-            "Medieval"
+            "Action",
+            "Dungeon"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_99753",
         "tags": [
-            "Food",
-            "Office Lady",
-            "Primarily Adult Cast",
-            "Office",
-            "Slice of Life",
-            "Primarily Female Cast",
+            "Shounen",
             "Comedy",
+            "Primarily Adult Cast",
             "Female Protagonist",
+            "Office Lady",
             "Work",
             "Educational",
+            "Primarily Female Cast",
             "Cute Girls Doing Cute Things",
-            "Shounen"
+            "Food",
+            "Slice of Life",
+            "Office"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_99148",
         "tags": [
-            "Video Games",
-            "Supernatural",
             "Isekai",
-            "Seinen",
-            "Action",
-            "Comedy",
+            "Supernatural",
             "Male Protagonist",
-            "Fantasy"
+            "Video Games",
+            "Fantasy",
+            "Action",
+            "Seinen",
+            "Comedy"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_1091",
         "tags": [
-            "Male Protagonist",
-            "War",
-            "Ensemble Cast",
-            "Space",
-            "Military",
-            "Super Robot",
-            "Space Opera",
-            "Real Robot",
-            "Action",
+            "Coming of Age",
             "Sci-Fi",
             "Mecha",
-            "Drama",
+            "Military",
+            "Space",
+            "Super Robot",
+            "Male Protagonist",
+            "War",
             "Tragedy",
-            "Coming of Age"
+            "Drama",
+            "Space Opera",
+            "Ensemble Cast",
+            "Action",
+            "Real Robot"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_196",
         "tags": [
             "Love Triangle",
             "Cohabitation",
-            "Romance",
+            "Coming of Age",
+            "Rural",
             "Twins",
+            "Romance",
             "Orphan",
             "Primarily Female Cast",
-            "Comedy",
-            "Heterosexual",
             "School",
             "Female Harem",
-            "Rural",
+            "Heterosexual",
             "Drama",
-            "Coming of Age"
+            "Comedy"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_21331",
         "tags": [
-            "Ensemble Cast",
+            "Shounen",
             "Supernatural",
-            "Mystery",
             "Urban Fantasy",
-            "Cosplay",
-            "Action",
             "Rural",
+            "Cosplay",
             "Dullahan",
-            "Shounen"
+            "Mystery",
+            "Ensemble Cast",
+            "Action"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_12149",
         "tags": [
+            "Idol",
             "Coming of Age",
-            "Ensemble Cast",
-            "Space",
+            "Sci-Fi",
+            "Female Protagonist",
+            "Otaku Culture",
             "Music",
             "Primarily Teen Cast",
+            "Space",
             "Musical Theater",
-            "Real Robot",
             "Primarily Female Cast",
-            "Sci-Fi",
-            "Otaku Culture",
-            "Female Protagonist",
             "Drama",
-            "Idol"
+            "Ensemble Cast",
+            "Real Robot"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_204650",
         "tags": [
+            "Shounen",
+            "CGI",
             "Revenge",
             "Supernatural",
             "Urban Fantasy",
-            "CGI",
-            "Action",
             "Demons",
             "Male Protagonist",
             "Mystery",
-            "Shounen",
+            "Action",
             "Guns"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_101206",
         "tags": [
-            "School Club",
-            "Food",
-            "Seinen",
-            "Outdoor Activities",
-            "Slice of Life",
-            "Primarily Female Cast",
-            "Comedy",
             "Camping",
             "Female Protagonist",
-            "Cute Girls Doing Cute Things",
+            "Iyashikei",
             "Survival",
-            "Iyashikei"
+            "Primarily Female Cast",
+            "Cute Girls Doing Cute Things",
+            "Outdoor Activities",
+            "School Club",
+            "Food",
+            "Slice of Life",
+            "Seinen",
+            "Comedy"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_169904",
         "tags": [
-            "Romance",
-            "Monster Girl",
-            "Supernatural",
+            "Shounen",
             "Werewolf",
-            "Primarily Teen Cast",
-            "Kemonomimi",
+            "Supernatural",
             "Urban Fantasy",
-            "Comedy",
-            "School",
-            "Heterosexual",
-            "Anthropomorphism",
+            "Monster Girl",
+            "Kemonomimi",
+            "Primarily Teen Cast",
+            "Romance",
             "Male Protagonist",
-            "Shounen"
+            "School",
+            "Anthropomorphism",
+            "Heterosexual",
+            "Comedy"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_145854",
         "tags": [
-            "Video Games",
-            "Full Color",
-            "Action",
             "Male Protagonist",
-            "Fantasy"
+            "Video Games",
+            "Fantasy",
+            "Full Color",
+            "Action"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     }
 ]
