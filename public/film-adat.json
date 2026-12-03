@@ -192960,5 +192960,86 @@
         "score": 7.5,
         "age_rating": "12+",
         "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_760517",
+        "title_hu": "Szerelem pórázon",
+        "title_en": "Mickey's Magical Christmas: Snowed in at the House of Mouse",
+        "type": "film",
+        "genres": [
+            "Romance",
+            "Comedy"
+        ],
+        "description": "Egy nő munkatársával egyfajta versengős, romantikus kapcsolatot alakít ki, viszont véletlenül rájön a férfi titkára.",
+        "image": "https://image.tmdb.org/t/p/w500/xaBqo6OeIXozohgcFPgwcSu8VZD.jpg",
+        "date": "2022-02-11",
+        "score": 6.7,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_44603",
+        "title_hu": "Azután",
+        "title_en": "Shadow",
+        "type": "film",
+        "genres": [
+            "Drama",
+            "Fantasy"
+        ],
+        "description": "George amerikai munkás, akit gyerekkora óta különleges kapcsolat fűz a holtak világához. Marie francia újságíró, akinek egy halálközeli élmény alapjaiban változtatja meg a gondolkodását. Marcus londoni iskolás, aki a hozzá legközelebb álló személy elvesztése után kétségbeesetten keresi a válaszokat az őt gyötrő kérdésekre. Miközben mindhárman az igazságot kutatják, útjaik összefutnak, életüket pedig örökre megváltoztatja a meggyőződés: a halál nem a vég, létezik az \"azután\".",
+        "image": "https://image.tmdb.org/t/p/w500/p2YcXGhOz2t8Rstv5fDjpyUqzf2.jpg",
+        "date": "2010-10-22",
+        "score": 6.146,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_9606",
+        "title_hu": "Metropolisz",
+        "title_en": "Minari",
+        "type": "film",
+        "genres": [
+            "Animation",
+            "Science Fiction"
+        ],
+        "description": "Metropolis városában egymás mellett élnek a robotok és az emberek. Shunsaku Ban nyomozó a városba érkezik, hogy elfogjon egy bűnöző tudóst. Szemtanúja lesz a városban uralkodó zsarnokságnak: Metropolis első emberének beszédét megzavarja egy férfi, akit brutálisan kivégeznek emiatt. Találkozik a tudós androidjával is, akit a zsarnoki vezető halott lányáról mintáztak meg, emellett az önkényuralom ellen fellépő lázadói csoporttal is megismerkedik.",
+        "image": "https://image.tmdb.org/t/p/w500/tOehVz3MhBhzvpvizEnsC8Gylo1.jpg",
+        "date": "2001-05-26",
+        "score": 7.174,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_977871",
+        "title_hu": "今夜、世界からこの恋が消えても",
+        "title_en": "Il faut brûler maman",
+        "type": "film",
+        "genres": [
+            "Romance",
+            "Drama"
+        ],
+        "description": "In a family of undertakers, two sisters and a brother reunite for their mother’s funeral. Since the staff is on strike, they have to handle the funeral arrangements themselves. How will they agree on how to cremate Mom?",
+        "image": "https://image.tmdb.org/t/p/w500/juIi7mM9cYOPsUnGAFSagsVDsRD.jpg",
+        "date": "2022-07-29",
+        "score": 7.5,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "tmdb_522417",
+        "title_hu": "A skorpiókirály 5: A lélek könyve",
+        "title_en": "Miley Cyrus: Something Beautiful",
+        "type": "film",
+        "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy"
+        ],
+        "description": "A legendás Skorpiókirály visszatér egy epikus kalandra a franchise legújabb, 5.részében. Az ókori Egyiptomban a gonosz hadúr, Nebserek (Peter Mensah) felfedez egy átkozott kardot, ami erősebbé teszi. A Skorpiókirály (Zach McGowan), Tula (Pearl Thusi)núbiai hercegnő, valamint Amina, akinek mágikus és tragikus titka van; és a gólem védelmezője elindul, hogy megtalálja az egyetlen dolgot, amely legyőzi Nebsereket: a Lélek könyvét.",
+        "image": "https://image.tmdb.org/t/p/w500/kpJx1PgWocOm8WGKAn0X0cUUyF8.jpg",
+        "date": "2018-10-23",
+        "score": 5.871,
+        "age_rating": "12+",
+        "cover_nsfw": false
     }
 ]

@@ -82489,5 +82489,41 @@
         "score": 80.73047858942064,
         "age_rating": "12+",
         "cover_nsfw": false
+    },
+    {
+        "id": "igdb_108409",
+        "title_en": "Rising Hell",
+        "title_hu": "",
+        "type": "jatek",
+        "genres": [
+            "Platform",
+            "Role-playing (RPG)",
+            "Adventure",
+            "Indie"
+        ],
+        "description": "Rising Hell is a vertical-action roguelike with heavy-metal coursing through its veins. Rising Hell places you in the shackles of Arok, a sinner with a mysterious power to kill demons. Fight your way through the horde of Belial and escape hell as you unlock new characters and talents to create chaos in the randomly generated and ever-changing landscape of hell.",
+        "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2f3r.jpg",
+        "date": "2021-05-19",
+        "score": 89.54476328527542,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "igdb_424882",
+        "title_en": "Kritsana",
+        "title_hu": "",
+        "type": "jatek",
+        "genres": [
+            "Puzzle",
+            "Simulator",
+            "Indie",
+            "Visual Novel"
+        ],
+        "description": "A Thai anomaly-spotting horror game. In 1997, a man swore something was in his house. His psychiatrist said no. Now the case is yours. Go through his old CCTV tapes, report every anomaly, and figure out why this case never made sense.",
+        "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codg3h.jpg",
+        "date": "2026-10-27",
+        "score": 95.67567567567568,
+        "age_rating": "12+",
+        "cover_nsfw": false
     }
 ]
