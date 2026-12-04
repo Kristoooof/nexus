@@ -390313,189 +390313,286 @@
     {
         "id": "tmdb_618354",
         "tags": [
-            "Action",
             "Animation",
-            "Science Fiction"
+            "based on comic",
+            "super power",
+            "alien",
+            "superhero",
+            "Science Fiction",
+            "tomorrowverse (dc)",
+            "Action"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_64202",
         "tags": [
-            "Action",
+            "super villain",
             "Animation",
-            "Science Fiction"
+            "based on comic",
+            "compilation",
+            "super power",
+            "superhero",
+            "cyberpunk",
+            "cartoon",
+            "Science Fiction",
+            "Action"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_11296",
         "tags": [
+            "lunatic asylum",
             "Drama",
-            "War"
+            "War",
+            "vietnam war"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_10785",
         "tags": [
             "Drama",
+            "pilot",
+            "arctic polar circle region",
+            "survival",
+            "research station",
+            "Science Fiction",
             "Horror",
-            "Science Fiction"
+            "based on novel or book",
+            "flying saucer",
+            "base"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1357016",
         "tags": [
+            "freedom fighters",
+            "gaza strip",
+            "war crimes",
             "Documentary",
-            "War"
+            "palestinian-israeli conflict",
+            "armed conflict",
+            "War",
+            "amateur footage",
+            "palestine"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_550205",
         "tags": [
-            "Adventure",
-            "Fantasy",
-            "Romance",
             "Animation",
+            "Adventure",
+            "dragon",
+            "Fantasy",
+            "cheerful",
+            "wish",
             "Family",
+            "3d animation",
+            "Romance",
+            "nostalgic",
             "Comedy"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_424139",
         "tags": [
+            "knife",
+            "sequel",
+            "trauma",
+            "murder",
             "Thriller",
-            "Horror"
+            "illinois",
+            "Horror",
+            "halloween",
+            "post-traumatic stress disorder (ptsd)"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_169813",
         "tags": [
-            "Drama"
+            "parent child relationship",
+            "Drama",
+            "social worker",
+            "child abuse",
+            "incest",
+            "suicide attempt",
+            "pregnancy",
+            "parole"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_558582",
         "tags": [
             "Drama",
-            "History"
+            "oregon, usa",
+            "biscuits",
+            "buddy film",
+            "History",
+            "fur trapping",
+            "19th century",
+            "based on novel or book",
+            "immigrant"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_6471",
         "tags": [
-            "Comedy"
+            "sharecropper",
+            "blow",
+            "tennis court",
+            "neominstrelsy",
+            "Comedy",
+            "phone book"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_11902",
         "tags": [
+            "belgrade",
             "Drama",
+            "lie",
+            "resistance fighter",
+            "cellar",
+            "anarchic comedy",
             "Comedy",
-            "War"
+            "War",
+            "world war ii"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_17711",
         "tags": [
-            "Comedy",
+            "jail",
             "Animation",
             "Adventure",
-            "Family"
+            "helicopter",
+            "road trip",
+            "police",
+            "breaking the fourth wall",
+            "cartoon",
+            "Family",
+            "car crash",
+            "Comedy"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_129533",
         "tags": [
+            "Animation",
+            "female protagonist",
+            "based on toy",
+            "musical",
             "Family",
-            "Animation"
+            "female friendship",
+            "princess",
+            "pop star",
+            "magic"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_534780",
         "tags": [
-            "Mystery",
-            "Comedy",
+            "piano",
             "Crime",
-            "Thriller"
+            "excited",
+            "witness",
+            "pianist",
+            "Thriller",
+            "blind man",
+            "Comedy",
+            "Mystery"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_64678",
         "tags": [
             "Drama",
-            "Romance"
+            "mentor",
+            "friendship",
+            "artist",
+            "teen movie",
+            "philosophy",
+            "sketching",
+            "Romance",
+            "painting"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_145078",
         "tags": [
-            "Puzzle",
+            "Adventure",
             "Indie",
-            "Adventure"
+            "cozy",
+            "cute",
+            "Puzzle",
+            "3d",
+            "steam next fest june 2026"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_56972",
         "tags": [
-            "Turn-based strategy (TBS)",
-            "Simulator",
-            "Indie",
             "Adventure",
+            "Indie",
+            "Turn-based strategy (TBS)",
+            "Racing",
+            "post-apocalyptic",
             "Sport",
             "Point-and-click",
+            "Simulator",
+            "zombies",
             "Role-playing (RPG)",
-            "Strategy",
-            "Racing"
+            "Strategy"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_188215",
         "tags": [
-            "Anti-Hero",
-            "Revenge",
-            "Long Strip",
-            "Magic",
             "Full Color",
-            "Fantasy",
-            "Urban Fantasy",
             "Demons",
+            "Revenge",
+            "Urban Fantasy",
+            "Anti-Hero",
+            "Fantasy",
+            "Male Protagonist",
             "Action",
-            "Male Protagonist"
+            "Long Strip",
+            "Magic"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     }
 ]
