@@ -390197,79 +390197,117 @@
         "id": "tmdb_760517",
         "tags": [
             "Comedy",
-            "Romance"
+            "intimacy",
+            "Romance",
+            "based on comic",
+            "based on webcomic or webtoon",
+            "bdsm"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_44603",
         "tags": [
+            "afterlife",
+            "Drama",
             "Fantasy",
-            "Drama"
+            "journalist",
+            "tsunami"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_9606",
         "tags": [
+            "android",
+            "jealousy",
+            "based on comic",
+            "metropolis",
+            "Animation",
+            "control",
+            "future",
             "Science Fiction",
-            "Animation"
+            "son"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_977871",
         "tags": [
             "Drama",
-            "Romance"
+            "japanese high school",
+            "Romance",
+            "based on novel or book",
+            "high school student",
+            "young love",
+            "diary",
+            "romance",
+            "teenage romance"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_522417",
         "tags": [
+            "spin off",
             "Adventure",
+            "sequel",
+            "prequel",
+            "relic",
             "Action",
-            "Fantasy"
+            "Fantasy",
+            "sister",
+            "female warrior",
+            "warlord"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_108409",
         "tags": [
-            "Platform",
-            "Adventure",
+            "pixel art",
             "Indie",
-            "Role-playing (RPG)"
+            "Adventure",
+            "Role-playing (RPG)",
+            "heavy metal",
+            "Platform",
+            "roguelike"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_424882",
         "tags": [
-            "Visual Novel",
-            "Simulator",
             "Indie",
-            "Puzzle"
+            "ai-generated video",
+            "steam achievements",
+            "mouse only option",
+            "accessibility options",
+            "Simulator",
+            "Visual Novel",
+            "ai-generated artwork",
+            "Puzzle",
+            "ai-generated voices",
+            "adjustable difficulty"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_219287",
         "tags": [
-            "Full Color",
-            "Long Strip",
             "Action",
-            "Fantasy"
+            "Fantasy",
+            "Long Strip",
+            "Full Color"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     }
 ]
