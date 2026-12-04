@@ -162374,6 +162374,80 @@
         "done": true
     },
     {
+        "id": "tmdb_760517",
+        "tags": [
+            "Comedy",
+            "intimacy",
+            "Romance",
+            "based on comic",
+            "based on webcomic or webtoon",
+            "bdsm"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_44603",
+        "tags": [
+            "afterlife",
+            "Drama",
+            "Fantasy",
+            "journalist",
+            "tsunami"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_9606",
+        "tags": [
+            "android",
+            "jealousy",
+            "based on comic",
+            "metropolis",
+            "Animation",
+            "control",
+            "future",
+            "Science Fiction",
+            "son"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "tmdb_977871",
+        "tags": [
+            "Drama",
+            "japanese high school",
+            "Romance",
+            "based on novel or book",
+            "high school student",
+            "young love",
+            "diary",
+            "romance",
+            "teenage romance"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_522417",
+        "tags": [
+            "spin off",
+            "Adventure",
+            "sequel",
+            "prequel",
+            "relic",
+            "Action",
+            "Fantasy",
+            "sister",
+            "female warrior",
+            "warlord"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
         "id": "igdb_863",
         "tags": [
             "Simulator",
@@ -227731,6 +227805,38 @@
         "tags": [
             "trains",
             "Simulator"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "igdb_108409",
+        "tags": [
+            "pixel art",
+            "Indie",
+            "Adventure",
+            "Role-playing (RPG)",
+            "heavy metal",
+            "Platform",
+            "roguelike"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "igdb_424882",
+        "tags": [
+            "Indie",
+            "ai-generated video",
+            "steam achievements",
+            "mouse only option",
+            "accessibility options",
+            "Simulator",
+            "Visual Novel",
+            "ai-generated artwork",
+            "Puzzle",
+            "ai-generated voices",
+            "adjustable difficulty"
         ],
         "pacing": "Közepes",
         "done": true
@@ -390194,112 +390300,6 @@
         "done": true
     },
     {
-        "id": "tmdb_760517",
-        "tags": [
-            "Comedy",
-            "intimacy",
-            "Romance",
-            "based on comic",
-            "based on webcomic or webtoon",
-            "bdsm"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_44603",
-        "tags": [
-            "afterlife",
-            "Drama",
-            "Fantasy",
-            "journalist",
-            "tsunami"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_9606",
-        "tags": [
-            "android",
-            "jealousy",
-            "based on comic",
-            "metropolis",
-            "Animation",
-            "control",
-            "future",
-            "Science Fiction",
-            "son"
-        ],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "tmdb_977871",
-        "tags": [
-            "Drama",
-            "japanese high school",
-            "Romance",
-            "based on novel or book",
-            "high school student",
-            "young love",
-            "diary",
-            "romance",
-            "teenage romance"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_522417",
-        "tags": [
-            "spin off",
-            "Adventure",
-            "sequel",
-            "prequel",
-            "relic",
-            "Action",
-            "Fantasy",
-            "sister",
-            "female warrior",
-            "warlord"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
-        "id": "igdb_108409",
-        "tags": [
-            "pixel art",
-            "Indie",
-            "Adventure",
-            "Role-playing (RPG)",
-            "heavy metal",
-            "Platform",
-            "roguelike"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
-        "id": "igdb_424882",
-        "tags": [
-            "Indie",
-            "ai-generated video",
-            "steam achievements",
-            "mouse only option",
-            "accessibility options",
-            "Simulator",
-            "Visual Novel",
-            "ai-generated artwork",
-            "Puzzle",
-            "ai-generated voices",
-            "adjustable difficulty"
-        ],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
         "id": "anilist_219287",
         "tags": [
             "Action",
@@ -390309,5 +390309,193 @@
         ],
         "pacing": "Gyors",
         "done": true
+    },
+    {
+        "id": "tmdb_618354",
+        "tags": [
+            "Action",
+            "Animation",
+            "Science Fiction"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_64202",
+        "tags": [
+            "Action",
+            "Animation",
+            "Science Fiction"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_11296",
+        "tags": [
+            "Drama",
+            "War"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_10785",
+        "tags": [
+            "Drama",
+            "Horror",
+            "Science Fiction"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1357016",
+        "tags": [
+            "Documentary",
+            "War"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_550205",
+        "tags": [
+            "Adventure",
+            "Fantasy",
+            "Romance",
+            "Animation",
+            "Family",
+            "Comedy"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_424139",
+        "tags": [
+            "Thriller",
+            "Horror"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_169813",
+        "tags": [
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_558582",
+        "tags": [
+            "Drama",
+            "History"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_6471",
+        "tags": [
+            "Comedy"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_11902",
+        "tags": [
+            "Drama",
+            "Comedy",
+            "War"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_17711",
+        "tags": [
+            "Comedy",
+            "Animation",
+            "Adventure",
+            "Family"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_129533",
+        "tags": [
+            "Family",
+            "Animation"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_534780",
+        "tags": [
+            "Mystery",
+            "Comedy",
+            "Crime",
+            "Thriller"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_64678",
+        "tags": [
+            "Drama",
+            "Romance"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "igdb_145078",
+        "tags": [
+            "Puzzle",
+            "Indie",
+            "Adventure"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "igdb_56972",
+        "tags": [
+            "Turn-based strategy (TBS)",
+            "Simulator",
+            "Indie",
+            "Adventure",
+            "Sport",
+            "Point-and-click",
+            "Role-playing (RPG)",
+            "Strategy",
+            "Racing"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "anilist_188215",
+        "tags": [
+            "Anti-Hero",
+            "Revenge",
+            "Long Strip",
+            "Magic",
+            "Full Color",
+            "Fantasy",
+            "Urban Fantasy",
+            "Demons",
+            "Action",
+            "Male Protagonist"
+        ],
+        "pacing": "Gyors",
+        "done": false
     }
 ]

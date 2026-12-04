@@ -82525,5 +82525,45 @@
         "score": 95.67567567567568,
         "age_rating": "12+",
         "cover_nsfw": false
+    },
+    {
+        "id": "igdb_145078",
+        "title_en": "Woodo",
+        "title_hu": "",
+        "type": "jatek",
+        "genres": [
+            "Puzzle",
+            "Adventure",
+            "Indie"
+        ],
+        "description": "Woodo is a cozy diorama puzzle game where you assemble wooden scenes piece by piece. As you place objects in their correct spots, each scene slowly fills with color and comes to life, revealing charming animations and small surprises. Follow the story of Foxy and Ben the frog through a series of interconnected dioramas, each capturing a unique moment from their shared adventure.",
+        "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co80cc.jpg",
+        "date": "2026-09-16",
+        "score": 80.09259360655273,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "igdb_56972",
+        "title_en": "Sonny",
+        "title_hu": "",
+        "type": "jatek",
+        "genres": [
+            "Point-and-click",
+            "Racing",
+            "Role-playing (RPG)",
+            "Simulator",
+            "Sport",
+            "Strategy",
+            "Turn-based strategy (TBS)",
+            "Adventure",
+            "Indie"
+        ],
+        "description": "Rising from the dead with his mind intact but memories missing, Sonny embarks on a massive adventure to uncover the truth and save the world in this challenging turn-based post-apocalyptic RPG. Battling overzealous paramilitary forces, ravenous mutated techno-beasts, undead monstrosities and more, Sonny must master his ever-evolving combat skills to gain the upper hand.\n\nA reimagining of the cult-hit series played by millions, Sonny is a combat-focused RPG crafted for planning and strategy. While it starts simple, the gameplay quickly gains depth and complexity as Sonny and his team learn and evolve new skills and gameplay mechanics. You'll need creativity and cunning calculation to win, but nobody will make it through unscathed. Featuring stunning artwork by Jet Kimchrea and an engrossing original score by David Orr.",
+        "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co26yr.jpg",
+        "date": "2017-01-12",
+        "score": 80.06094055421408,
+        "age_rating": "12+",
+        "cover_nsfw": false
     }
 ]
