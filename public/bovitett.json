@@ -162684,6 +162684,88 @@
         "done": true
     },
     {
+        "id": "tmdb_675353",
+        "tags": [
+            "Family",
+            "Action",
+            "sequel",
+            "based on video game",
+            "hedgehog",
+            "Adventure",
+            "live action and animation",
+            "revenge",
+            "duringcreditsstinger",
+            "mad scientist",
+            "Comedy"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "tmdb_1378537",
+        "tags": [
+            "Action",
+            "Crime",
+            "Thriller"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "tmdb_5156",
+        "tags": [
+            "poster",
+            "rome, italy",
+            "thief",
+            "search",
+            "Drama",
+            "italian",
+            "society",
+            "riding a bicycle"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_10577",
+        "tags": [
+            "fight",
+            "martial arts",
+            "transformation",
+            "london, england",
+            "christianity",
+            "bite",
+            "vampire",
+            "Horror"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "tmdb_532677",
+        "tags": [
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_13004",
+        "tags": [
+            "Family",
+            "music",
+            "3d animation",
+            "magic",
+            "musical",
+            "female friendship",
+            "based on toy",
+            "Animation",
+            "female protagonist"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
         "id": "igdb_863",
         "tags": [
             "Simulator",
@@ -390596,85 +390678,140 @@
         "done": true
     },
     {
-        "id": "tmdb_675353",
+        "id": "tmdb_829402",
         "tags": [
-            "Family",
+            "Animation",
             "Action",
-            "sequel",
-            "based on video game",
-            "hedgehog",
-            "Adventure",
-            "live action and animation",
-            "revenge",
-            "duringcreditsstinger",
-            "mad scientist",
-            "Comedy"
+            "Family",
+            "Science Fiction"
         ],
         "pacing": "Gyors",
-        "done": true
+        "done": false
     },
     {
-        "id": "tmdb_1378537",
+        "id": "tmdb_10155",
         "tags": [
-            "Action",
             "Crime",
             "Thriller"
         ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
-        "id": "tmdb_5156",
-        "tags": [
-            "poster",
-            "rome, italy",
-            "thief",
-            "search",
-            "Drama",
-            "italian",
-            "society",
-            "riding a bicycle"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_10577",
-        "tags": [
-            "fight",
-            "martial arts",
-            "transformation",
-            "london, england",
-            "christianity",
-            "bite",
-            "vampire",
-            "Horror"
-        ],
         "pacing": "Közepes",
-        "done": true
+        "done": false
     },
     {
-        "id": "tmdb_532677",
+        "id": "tmdb_309",
         "tags": [
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": true
+        "done": false
     },
     {
-        "id": "tmdb_13004",
+        "id": "tmdb_1397201",
         "tags": [
-            "Family",
-            "music",
-            "3d animation",
-            "magic",
-            "musical",
-            "female friendship",
-            "based on toy",
-            "Animation",
-            "female protagonist"
+            "Action",
+            "Drama",
+            "History",
+            "Adventure"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_1593350",
+        "tags": [
+            "Comedy",
+            "Drama",
+            "Romance"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_58897",
+        "tags": [
+            "Drama",
+            "Crime"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_812037",
+        "tags": [
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1198984",
+        "tags": [
+            "Horror",
+            "Thriller"
         ],
         "pacing": "Közepes",
-        "done": true
+        "done": false
+    },
+    {
+        "id": "tmdb_1286656",
+        "tags": [
+            "Drama",
+            "History"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1128559",
+        "tags": [
+            "Documentary"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_1421967",
+        "tags": [
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_87499",
+        "tags": [
+            "Drama",
+            "Thriller"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1317276",
+        "tags": [
+            "Animation",
+            "Romance"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1418393",
+        "tags": [
+            "TV Movie",
+            "Action",
+            "Drama"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_611207",
+        "tags": [
+            "Romance",
+            "Comedy"
+        ],
+        "pacing": "Lassú",
+        "done": false
     }
 ]
