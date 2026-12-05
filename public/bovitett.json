@@ -390598,39 +390598,60 @@
     {
         "id": "tmdb_675353",
         "tags": [
-            "Action",
             "Family",
+            "Action",
+            "sequel",
+            "based on video game",
+            "hedgehog",
             "Adventure",
+            "live action and animation",
+            "revenge",
+            "duringcreditsstinger",
+            "mad scientist",
             "Comedy"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1378537",
         "tags": [
             "Action",
-            "Thriller",
-            "Crime"
+            "Crime",
+            "Thriller"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_5156",
         "tags": [
-            "Drama"
+            "poster",
+            "rome, italy",
+            "thief",
+            "search",
+            "Drama",
+            "italian",
+            "society",
+            "riding a bicycle"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_10577",
         "tags": [
+            "fight",
+            "martial arts",
+            "transformation",
+            "london, england",
+            "christianity",
+            "bite",
+            "vampire",
             "Horror"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_532677",
@@ -390638,15 +390659,22 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_13004",
         "tags": [
+            "Family",
+            "music",
+            "3d animation",
+            "magic",
+            "musical",
+            "female friendship",
+            "based on toy",
             "Animation",
-            "Family"
+            "female protagonist"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     }
 ]
