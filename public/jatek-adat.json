@@ -82582,5 +82582,39 @@
         "score": 90.26450310824443,
         "age_rating": "12+",
         "cover_nsfw": false
+    },
+    {
+        "id": "igdb_136299",
+        "title_en": "Forever Ago",
+        "title_hu": "",
+        "type": "jatek",
+        "genres": [
+            "Adventure",
+            "Indie"
+        ],
+        "description": "Following a tragic stroke of fate, Alfred embarks on a journey north in search of redemption. In this single-player road trip adventure, you'll travel to beautiful places, capture memories with your camera, meet interesting people, and even make some new friends.",
+        "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc78v.jpg",
+        "date": "2026-10-08",
+        "score": 80.24646884884018,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "igdb_276632",
+        "title_en": "Menace from the Deep",
+        "title_hu": "",
+        "type": "jatek",
+        "genres": [
+            "Simulator",
+            "Strategy",
+            "Adventure",
+            "Indie"
+        ],
+        "description": "Menace from the Deep is an enthralling Roguelike Deckbuilding card game that unfolds in a dark world, drawing inspiration from Howard Lovecraft and the Cthulhu Mythos.Set against the backdrop of 1920s USA, the narrative revolves around a clandestine occult society.",
+        "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7pva.jpg",
+        "date": "2024-11-11",
+        "score": 80.21379932238969,
+        "age_rating": "12+",
+        "cover_nsfw": false
     }
 ]
