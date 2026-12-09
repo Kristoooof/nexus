@@ -392265,108 +392265,156 @@
         "id": "tmdb_381284",
         "tags": [
             "Drama",
-            "History"
+            "nasa",
+            "mathematics",
+            "biography",
+            "racism",
+            "racial segregation",
+            "History",
+            "sexism",
+            "historical fiction"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1236045",
         "tags": [
-            "Crime",
+            "political thriller",
+            "mayoral candidate",
             "Drama",
-            "Action",
-            "Thriller"
+            "Thriller",
+            "Crime",
+            "kidnapping",
+            "los angeles, california",
+            "ransom demand",
+            "political candidate",
+            "child kidnapping",
+            "Action"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1700973",
         "tags": [
-            "Romance",
             "Drama",
-            "Action",
-            "Crime"
+            "Crime",
+            "spin off",
+            "Romance",
+            "Action"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_68737",
         "tags": [
             "Fantasy",
+            "witch hunt",
+            "evil witch",
+            "sword and sorcery",
+            "chosen one",
+            "based on novel or book",
+            "magic",
+            "dark fantasy",
             "Adventure"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1723884",
         "tags": [
-            "Comedy",
+            "tv special",
             "Animation",
+            "Comedy",
             "Family"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1187326",
         "tags": [
-            "Comedy",
             "Animation",
+            "Comedy",
             "Family"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1729",
         "tags": [
             "Fantasy",
+            "legend",
+            "villainess",
+            "martial arts",
+            "temple",
+            "time travel",
+            "based on novel or book",
+            "fistfight",
             "Action",
             "Adventure"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_9335",
         "tags": [
+            "miami, florida",
+            "workaholic",
+            "Thriller",
             "Crime",
-            "Action",
-            "Thriller"
+            "martial arts",
+            "kidnapping",
+            "chauffeur",
+            "conference",
+            "war on drugs",
+            "Action"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1654581",
         "tags": [
             "Fantasy",
             "Drama",
-            "Adventure",
-            "Comedy"
+            "Comedy",
+            "Adventure"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_4561",
         "tags": [
-            "Drama"
+            "bdsm",
+            "Drama",
+            "subjection",
+            "sadomasochism",
+            "bondage",
+            "based on novel or book",
+            "fashion photographer",
+            "eroticism"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_405451",
         "tags": [
-            "Sport"
+            "Sport",
+            "mii as playable character",
+            "motion controls",
+            "mii",
+            "mii support"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_172315",
@@ -392375,101 +392423,106 @@
             "Indie"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_18989",
         "tags": [
-            "Adventure",
+            "Role-playing (RPG)",
+            "pokemon",
+            "fangame",
             "Turn-based strategy (TBS)",
-            "Role-playing (RPG)"
+            "unofficial",
+            "fanmade",
+            "dark",
+            "Adventure"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_153788",
         "tags": [
-            "Romance",
-            "Female Protagonist",
             "Drama",
-            "Amnesia",
-            "Revenge",
-            "Full Color",
+            "Marriage",
             "Pregnancy",
             "Politics",
+            "Revenge",
             "Religion",
+            "Heterosexual",
+            "Romance",
+            "Female Protagonist",
             "Royal Affairs",
-            "Marriage",
-            "Heterosexual"
+            "Amnesia",
+            "Full Color"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_128591",
         "tags": [
-            "Romance",
             "Fantasy",
-            "Male Protagonist",
-            "Female Protagonist",
-            "Kuudere",
-            "Full Color",
             "Magic",
             "School",
-            "Heterosexual"
+            "Heterosexual",
+            "Romance",
+            "Kuudere",
+            "Female Protagonist",
+            "Male Protagonist",
+            "Full Color"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_154973",
         "tags": [
             "Fantasy",
-            "Male Protagonist",
-            "Martial Arts",
-            "Action",
-            "Swordplay",
-            "Full Color",
+            "Age Regression",
             "Politics",
-            "Age Regression"
+            "Full Color",
+            "Swordplay",
+            "Action",
+            "Male Protagonist",
+            "Martial Arts"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_111918",
         "tags": [
-            "Tragedy",
-            "Romance",
+            "Drama",
+            "Mystery",
+            "Politics",
+            "Conspiracy",
+            "Full Color",
             "Love Triangle",
             "Historical",
-            "Mystery",
-            "Drama",
+            "Tragedy",
+            "Romance",
             "Female Protagonist",
-            "Martial Arts",
-            "Full Color",
-            "Politics",
             "Royal Affairs",
-            "Conspiracy"
+            "Martial Arts"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_136969",
         "tags": [
-            "Delinquents",
-            "Male Protagonist",
             "Drama",
-            "Action",
-            "Full Color",
             "Gangs",
             "School",
+            "Delinquents",
             "Heterosexual",
-            "Comedy"
+            "Action",
+            "Male Protagonist",
+            "Comedy",
+            "Full Color"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     }
 ]
