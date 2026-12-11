@@ -6898,5 +6898,35 @@
         "score": 0,
         "age_rating": "Unknown",
         "cover_nsfw": false
+    },
+    {
+        "id": "ol_OL1095403W",
+        "title_en": "Villette, a novel",
+        "title_hu": "",
+        "type": "konyv",
+        "genres": [
+            "Romance"
+        ],
+        "author": "Charlotte Brontë",
+        "image": "https://covers.openlibrary.org/b/id/5737854-M.jpg",
+        "date": "1853",
+        "score": 0,
+        "age_rating": "Unknown",
+        "cover_nsfw": false
+    },
+    {
+        "id": "ol_OL470252W",
+        "title_en": "The Adventures of Pinocchio",
+        "title_hu": "",
+        "type": "konyv",
+        "genres": [
+            "Fantasy"
+        ],
+        "author": "Stephanie Spinner",
+        "image": "https://covers.openlibrary.org/b/id/6612758-M.jpg",
+        "date": "1883",
+        "score": 0,
+        "age_rating": "Unknown",
+        "cover_nsfw": false
     }
 ]
