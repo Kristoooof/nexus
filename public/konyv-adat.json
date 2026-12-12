@@ -6928,5 +6928,35 @@
         "score": 0,
         "age_rating": "Unknown",
         "cover_nsfw": false
+    },
+    {
+        "id": "ol_OL71058W",
+        "title_en": "The Horse and His Boy",
+        "title_hu": "",
+        "type": "konyv",
+        "genres": [
+            "Children"
+        ],
+        "author": "C. S. Lewis",
+        "image": "https://covers.openlibrary.org/b/id/9184792-M.jpg",
+        "date": "1954",
+        "score": 0,
+        "age_rating": "Unknown",
+        "cover_nsfw": false
+    },
+    {
+        "id": "ol_OL33463607W",
+        "title_en": "1990 census of population and housing",
+        "title_hu": "",
+        "type": "konyv",
+        "genres": [
+            "History"
+        ],
+        "author": "United States. Bureau of the Census",
+        "image": "",
+        "date": "1992",
+        "score": 0,
+        "age_rating": "Unknown",
+        "cover_nsfw": false
     }
 ]
