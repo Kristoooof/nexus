@@ -393983,98 +393983,128 @@
     {
         "id": "tmdb_1370939",
         "tags": [
-            "Crime",
-            "Action"
+            "Action",
+            "Crime"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_88005",
         "tags": [
+            "friendship",
             "Romance",
+            "woman director",
+            "asteroid",
+            "end of the world",
+            "Comedy",
             "Drama",
-            "Comedy"
+            "road trip",
+            "looking for friend",
+            "end"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1398486",
         "tags": [
             "Mystery",
-            "Drama",
-            "Crime"
+            "Crime",
+            "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_117251",
         "tags": [
-            "Thriller",
+            "usa president",
+            "explosion",
+            "the white house",
+            "betrayal",
             "Drama",
-            "Action"
+            "Action",
+            "Thriller",
+            "job interview",
+            "conspiracy",
+            "hostage situation"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_186306",
         "tags": [
-            "Strategy",
             "Indie",
+            "Strategy",
+            "roguelike",
+            "free dlc",
             "Card & Board Game"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "ol_OL71058W",
         "tags": [
-            "Children"
+            "Children",
+            "Frères et soeurs",
+            "Children's fiction",
+            "Aventures",
+            "Magie",
+            "Allegory",
+            "Roman pour la jeunesse",
+            "Fantasy"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "ol_OL33463607W",
         "tags": [
-            "History"
+            "History",
+            "Population",
+            "Census, 1990",
+            "Housing",
+            "Census districts",
+            "Election districts",
+            "Statistics",
+            "Demographic surveys"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_206401",
         "tags": [
-            "Slice of Life",
-            "Denpa",
-            "Economics",
-            "Primarily Female Cast",
-            "Female Protagonist",
-            "Primarily Adult Cast",
-            "Drama",
-            "Tragedy",
             "Seinen",
             "Gambling",
             "Educational",
-            "Suicide"
+            "Suicide",
+            "Slice of Life",
+            "Tragedy",
+            "Primarily Adult Cast",
+            "Denpa",
+            "Drama",
+            "Female Protagonist",
+            "Economics",
+            "Primarily Female Cast"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_219032",
         "tags": [
-            "Male Protagonist",
             "Long Strip",
             "Action",
+            "Male Protagonist",
             "Full Color",
             "Fantasy"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_134026",
@@ -394085,6 +394115,6 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     }
 ]
