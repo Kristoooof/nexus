@@ -394120,127 +394120,181 @@
     {
         "id": "tmdb_1327835",
         "tags": [
+            "Fantasy",
             "Drama",
-            "Comedy",
-            "Fantasy"
+            "Comedy"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_11915",
         "tags": [
+            "kidnapping",
+            "gendarmerie",
+            "prosecution",
+            "computer",
+            "transvestite",
+            "nun",
+            "traffic warden",
             "Comedy"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1104401",
         "tags": [
+            "cyborg",
+            "Science Fiction",
+            "artificial intelligence (a.i.)",
             "Action",
+            "cyberpunk",
+            "compilation",
+            "anime",
             "Animation",
-            "Science Fiction"
+            "edited from tv series",
+            "3d animation"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_324560",
         "tags": [
-            "Drama",
             "Western",
-            "Thriller"
+            "Thriller",
+            "gun",
+            "obsession",
+            "villain",
+            "Drama",
+            "mute",
+            "prostitute",
+            "rape",
+            "suicide"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_300803",
         "tags": [
-            "Fantasy"
+            "druid",
+            "medieval",
+            "wall",
+            "dragonheart",
+            "knight",
+            "magic",
+            "Fantasy",
+            "dragon"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_2274",
         "tags": [
-            "Adventure",
-            "Fantasy",
+            "based on novel or book",
             "Thriller",
+            "chosen one",
+            "Adventure",
             "Drama",
-            "Family"
+            "bad power",
+            "fight",
+            "earth",
+            "Family",
+            "Fantasy",
+            "dynasty",
+            "immortality"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_449801",
         "tags": [
-            "Documentary"
+            "Documentary",
+            "hiv",
+            "anniversary",
+            "medical research",
+            "frontline",
+            "aids"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1828693",
         "tags": [
+            "kingdom",
+            "sword",
+            "anti hero",
             "Action",
             "Adventure",
-            "Animation"
+            "Animation",
+            "magic",
+            "witch",
+            "rivalry",
+            "friendship"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1683",
         "tags": [
-            "Horror"
+            "river",
+            "missionary",
+            "miracle",
+            "bible",
+            "christianity",
+            "faith",
+            "Horror",
+            "small town"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_191320",
         "tags": [
-            "Full Color",
             "Romance",
-            "Fantasy",
-            "Long Strip",
             "Drama",
-            "Heterosexual"
+            "Heterosexual",
+            "Full Color",
+            "Long Strip",
+            "Fantasy"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_202382",
         "tags": [
-            "Full Color",
-            "Long Strip",
-            "Comedy",
             "Action",
-            "Male Protagonist"
+            "Full Color",
+            "Male Protagonist",
+            "Long Strip",
+            "Comedy"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_188466",
         "tags": [
+            "Love Triangle",
+            "School",
+            "Romance",
+            "Drama",
+            "Age Gap",
             "Full Color",
             "Unrequited Love",
-            "Teacher",
-            "Romance",
-            "Ballet",
-            "Love Triangle",
-            "Drama",
             "Female Protagonist",
-            "Age Gap",
-            "School"
+            "Ballet",
+            "Teacher"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     }
 ]
