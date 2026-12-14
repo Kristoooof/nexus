@@ -394300,57 +394300,88 @@
     {
         "id": "tmdb_10400",
         "tags": [
-            "Drama"
+            "Drama",
+            "new jersey",
+            "melancholy",
+            "boxing school",
+            "affectation",
+            "1970s",
+            "boxer",
+            "prison"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_477313",
         "tags": [
-            "Comedy"
+            "Comedy",
+            "stepfather",
+            "singer",
+            "marriage",
+            "family",
+            "lgbt",
+            "marriage crisis",
+            "police fake"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_80292",
         "tags": [
-            "Fantasy",
-            "Drama"
+            "Drama",
+            "erotic movie",
+            "Fantasy"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_424694",
         "tags": [
             "Drama",
-            "Music"
+            "musician",
+            "Music",
+            "based on true story",
+            "aids",
+            "biography",
+            "singer",
+            "1970s",
+            "london, england"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_9013",
         "tags": [
+            "Comedy",
+            "bail jumper",
+            "mafia accountant",
+            "stretch limousine",
+            "road trip",
+            "buddy",
             "Thriller",
+            "buddy comedy",
             "Crime",
-            "Comedy"
+            "crooked lawyer"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1313587",
         "tags": [
             "Drama",
-            "Action",
             "Animation",
-            "Science Fiction"
+            "anime",
+            "Action",
+            "Science Fiction",
+            "anthology"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1401334",
@@ -394358,16 +394389,23 @@
             "Romance"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_575774",
         "tags": [
             "Drama",
+            "ghost",
+            "refugee",
+            "drowning",
+            "trauma",
+            "folklore",
+            "supernatural",
+            "post-traumatic stress disorder (ptsd)",
             "Horror"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1823180",
@@ -394375,29 +394413,29 @@
             "Action"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_128360",
         "tags": [
-            "Fantasy",
-            "Politics",
-            "Long Strip",
-            "Female Protagonist",
-            "Horror",
-            "Romance",
-            "Tragedy",
-            "Supernatural",
             "Drama",
-            "Demons",
-            "Full Color",
-            "Historical",
-            "Shapeshifting",
             "Magic",
+            "Politics",
+            "Full Color",
             "Yandere",
+            "Long Strip",
+            "Demons",
+            "Supernatural",
+            "Fantasy",
+            "Female Protagonist",
+            "Tragedy",
+            "Romance",
+            "Historical",
+            "Horror",
+            "Shapeshifting",
             "Mystery"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     }
 ]
