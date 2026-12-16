@@ -165308,129 +165308,207 @@
     {
         "id": "tmdb_1280115",
         "tags": [
-            "Drama"
+            "Drama",
+            "based on novel or book",
+            "mentor",
+            "training",
+            "summer vacation",
+            "coming of age",
+            "high school",
+            "bullying"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_315635",
         "tags": [
-            "Adventure",
+            "superhero",
             "Action",
-            "Science Fiction"
+            "Adventure",
+            "new york city",
+            "Science Fiction",
+            "coming of age",
+            "based on comic",
+            "secret identity",
+            "washington dc, usa",
+            "high school"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1641520",
         "tags": [
-            "Crime",
-            "Comedy"
+            "dnk",
+            "donga naa koduku",
+            "Comedy",
+            "Crime"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_996064",
         "tags": [
+            "without dialogue",
             "Adventure",
             "Science Fiction",
+            "grieving",
+            "hiking",
+            "forest",
             "Thriller"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_68335",
         "tags": [
-            "Drama"
+            "Drama",
+            "poverty",
+            "sandinism",
+            "bank fraud",
+            "nicaragua",
+            "acceptance",
+            "menage a trois",
+            "socialism"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_19576",
         "tags": [
-            "Adventure",
-            "Fantasy",
-            "Animation",
+            "pirate",
             "Action",
-            "Comedy"
+            "Adventure",
+            "pirate gang",
+            "anime",
+            "shounen",
+            "Comedy",
+            "treasure hunt",
+            "Fantasy",
+            "Animation"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_8860",
         "tags": [
-            "Drama",
-            "Thriller",
             "Action",
+            "persuasion",
+            "revenge",
+            "sniper",
+            "Drama",
+            "liberation of hostage",
+            "Comedy",
+            "hostage-taking",
+            "san francisco, california",
             "Crime",
-            "Comedy"
+            "police",
+            "Thriller"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1561726",
         "tags": [
             "Action",
-            "Thriller"
+            "heist",
+            "parent child reunion",
+            "long lost sibling",
+            "Thriller",
+            "art heist"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_406",
         "tags": [
-            "Drama"
+            "ghetto",
+            "Drama",
+            "paris, france",
+            "police brutality",
+            "male friendship",
+            "socially deprived family",
+            "breakdance",
+            "hip-hop"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1554353",
         "tags": [
+            "animation",
+            "based on tv series",
             "Science Fiction",
+            "sequel",
+            "family",
+            "Comedy",
+            "dysfunctional family",
+            "social satire",
             "Animation",
-            "Comedy"
+            "cartoon"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1865",
         "tags": [
-            "Adventure",
             "Action",
-            "Fantasy"
+            "Adventure",
+            "ship",
+            "mutiny",
+            "sea",
+            "spain",
+            "prime minister",
+            "Fantasy",
+            "england",
+            "sword"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_812583",
         "tags": [
+            "sequel",
             "Mystery",
-            "Thriller",
-            "Comedy"
+            "dark comedy",
+            "Comedy",
+            "murder investigation",
+            "web of lies",
+            "upstate new york",
+            "murder mystery",
+            "whodunit",
+            "Thriller"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_335797",
         "tags": [
+            "flood",
             "Music",
-            "Animation",
+            "playful",
             "Family",
-            "Comedy"
+            "Comedy",
+            "singing competition",
+            "musical",
+            "singing",
+            "animals",
+            "Animation",
+            "anthropomorphism"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_863",
@@ -303239,15 +303317,15 @@
     {
         "id": "anilist_204579",
         "tags": [
-            "Slice of Life",
-            "Iyashikei",
-            "Heterosexual",
             "Romance",
+            "Iyashikei",
             "Comedy",
-            "Shounen"
+            "Slice of Life",
+            "Shounen",
+            "Heterosexual"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_111970",
@@ -349017,23 +349095,23 @@
     {
         "id": "anilist_126693",
         "tags": [
-            "Fantasy",
-            "Conspiracy",
-            "Henshin",
             "Urban Fantasy",
-            "Body Horror",
-            "Gore",
-            "Male Protagonist",
             "Superhero",
-            "Drama",
-            "Coming of Age",
-            "Psychological",
-            "Super Power",
             "Action",
-            "Seinen"
+            "Seinen",
+            "Drama",
+            "Henshin",
+            "Body Horror",
+            "Male Protagonist",
+            "Fantasy",
+            "Super Power",
+            "Psychological",
+            "Conspiracy",
+            "Coming of Age",
+            "Gore"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_109861",
@@ -394602,200 +394680,308 @@
     {
         "id": "tmdb_11305",
         "tags": [
-            "Comedy"
+            "episodic movie",
+            "cheap hotel",
+            "memphis, tennessee",
+            "Comedy",
+            "hotel room"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_581997",
         "tags": [
-            "Adventure",
-            "Science Fiction",
-            "Animation",
             "Action",
+            "Adventure",
+            "aftercreditsstinger",
+            "Science Fiction",
+            "Comedy",
+            "based on comic",
             "Crime",
-            "Comedy"
+            "Animation",
+            "cartoon"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_374052",
         "tags": [
+            "grave",
+            "painting",
+            "magic",
+            "love",
             "Comedy",
-            "Horror"
+            "poison",
+            "Horror",
+            "death",
+            "crying"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_11093",
         "tags": [
-            "Drama"
+            "intimidation",
+            "immigrant",
+            "Drama",
+            "house",
+            "bungalow",
+            "depression",
+            "tragedy",
+            "san francisco, california"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_9421",
         "tags": [
-            "Comedy"
+            "fool",
+            "comedy",
+            "Comedy",
+            "tax inspector"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1827061",
         "tags": [
+            "pain",
+            "homage",
             "Action",
+            "admiring",
             "Comedy",
+            "intense",
+            "awestruck",
+            "bewildered",
+            "diy",
             "Documentary"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_300693",
         "tags": [
-            "Drama"
+            "biography",
+            "usa president",
+            "Drama",
+            "tv reporter",
+            "based on novel or book",
+            "journalism",
+            "based on memoir or autobiography",
+            "presidential election"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_490189",
         "tags": [
+            "softcore",
             "Romance"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_34482",
         "tags": [
             "Drama",
+            "Comedy",
             "Family",
-            "Comedy"
+            "based on young adult novel",
+            "group of friends"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_18550",
         "tags": [
             "Action",
+            "fugitive",
+            "mafia",
+            "hitman",
             "Drama",
-            "Crime"
+            "police chase",
+            "hacker",
+            "undercover agent",
+            "Crime",
+            "chain gang"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1703017",
         "tags": [
-            "Drama",
-            "Thriller",
             "Action",
+            "Drama",
             "TV Movie",
-            "Crime"
+            "Crime",
+            "Thriller"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_21634",
         "tags": [
-            "Drama",
+            "christianity",
             "History",
-            "TV Movie"
+            "Drama",
+            "TV Movie",
+            "suicide",
+            "intolerance",
+            "based on novel or book",
+            "homophobia",
+            "coming out",
+            "parent child relationship"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1682",
         "tags": [
-            "Science Fiction",
             "Action",
-            "Drama"
+            "Drama",
+            "Science Fiction",
+            "sequel",
+            "dinosaur",
+            "giant monster",
+            "monster",
+            "giant insect",
+            "japan",
+            "moth"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_942199",
         "tags": [
+            "synth",
+            "malfunctioning android",
             "Science Fiction",
+            "android",
+            "human android relationship",
+            "synthetic human",
+            "artificial intelligence (a.i.)",
+            "woman director",
             "Thriller"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_140870",
         "tags": [
             "Adventure",
+            "picnic",
+            "fictional war",
+            "nature",
+            "Family",
+            "ladybug",
+            "ant",
             "Animation",
-            "Family"
+            "woman director"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1757174",
         "tags": [
             "Romance",
-            "Comedy"
+            "christmas",
+            "sisters",
+            "Comedy",
+            "lgbt",
+            "based on novel or book",
+            "stockholm, sweden"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1386315",
         "tags": [
+            "child kidnapping",
             "Action",
+            "london, england",
+            "mother",
+            "abduction",
+            "kidnapping",
+            "son",
+            "child rescue",
             "Thriller"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_4960",
         "tags": [
-            "Drama"
+            "surrealism",
+            "philosophy",
+            "Drama",
+            "surreal",
+            "man woman relationship",
+            "nihilism",
+            "depression",
+            "new york city"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_404378",
         "tags": [
+            "biography",
+            "addiction",
             "Drama",
-            "Family"
+            "Family",
+            "based on novel or book",
+            "human animal relationship",
+            "based on true story",
+            "cat",
+            "drug addiction"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1419019",
         "tags": [
-            "Adventure",
+            "Horror",
             "Action",
-            "Horror"
+            "Adventure"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_95610",
         "tags": [
-            "Drama",
+            "love triangle",
+            "london, england",
             "Romance",
-            "Comedy"
+            "Drama",
+            "ex-boyfriend",
+            "competition",
+            "Comedy",
+            "based on novel or book",
+            "baby",
+            "pregnancy"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1560664",
@@ -394805,6 +394991,6 @@
             "Thriller"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     }
 ]
