@@ -166749,6 +166749,252 @@
         "done": true
     },
     {
+        "id": "tmdb_1461490",
+        "tags": [
+            "Romance",
+            "biographical drama",
+            "chocolate",
+            "based on true story",
+            "History",
+            "family business ",
+            "chocolatier",
+            "Drama",
+            "hershey"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_1312187",
+        "tags": [
+            "gang leader",
+            "Crime",
+            "based on true story",
+            "knife fight",
+            "Thriller",
+            "rape",
+            "criminal underworld",
+            "jordan",
+            "Drama",
+            "arab"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_857898",
+        "tags": [],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "tmdb_568091",
+        "tags": [
+            "Thriller",
+            "doctor",
+            "accident",
+            "alcoholic",
+            "gas station",
+            "police officer",
+            "Drama",
+            "hospital"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_559581",
+        "tags": [
+            "Science Fiction",
+            "Thriller",
+            "philosophical",
+            "space",
+            "space adventure",
+            "space travel",
+            "Drama",
+            "astronaut"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_10619",
+        "tags": [
+            "china",
+            "colonisation",
+            "martial arts master",
+            "kung fu master",
+            "colonialism",
+            "Action",
+            "martial arts",
+            "kung fu"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "tmdb_1541131",
+        "tags": [
+            "Comedy"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "tmdb_15402",
+        "tags": [
+            "individuality",
+            "schoolgirl",
+            "bdsm",
+            "naive",
+            "fetishism",
+            "woman director",
+            "Drama",
+            "Comedy"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_451657",
+        "tags": [
+            "kids",
+            "Thriller",
+            "separation",
+            "parent child relationship",
+            "frightened boy",
+            "divorce",
+            "custody battle",
+            "Drama",
+            "abusive father"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_145316",
+        "tags": [
+            "talking car",
+            "showing",
+            "Animation",
+            "Family",
+            "flying",
+            "air show",
+            "short film"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "tmdb_1824734",
+        "tags": [],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "tmdb_107811",
+        "tags": [
+            "friends",
+            "alcohol",
+            "birthday",
+            "debauchery",
+            "Comedy"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "tmdb_1156621",
+        "tags": [
+            "anthropomorphic animal",
+            "Science Fiction",
+            "turtle",
+            "ninja",
+            "Animation",
+            "Family",
+            "sequel",
+            "based on comic",
+            "Action",
+            "Comedy"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "tmdb_21345",
+        "tags": [
+            "War",
+            "duringcreditsstinger",
+            "japanese army",
+            "war crimes",
+            "History",
+            "massacre",
+            "second sino-japanese war (1937-45)",
+            "war victim",
+            "Drama",
+            "mass murder"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_1086497",
+        "tags": [
+            "penguin",
+            "sarcasm",
+            "american football coach",
+            "based on true story",
+            "argentina",
+            "based on memoir or autobiography",
+            "1970s",
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_270938",
+        "tags": [
+            "fighting",
+            "Adventure",
+            "yakuza",
+            "Action",
+            "marine"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "tmdb_1590933",
+        "tags": [
+            "Romance",
+            "family relationships",
+            "based on novel or book",
+            "family problems",
+            "love story",
+            "coming of age",
+            "Drama",
+            "long term relationship",
+            "romance"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_33689",
+        "tags": [
+            "Romance",
+            "orphan",
+            "relationship sabotage",
+            "Family",
+            "matchmaking",
+            "identical twin",
+            "Comedy"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
         "id": "igdb_863",
         "tags": [
             "Simulator",
@@ -232312,6 +232558,34 @@
             "pve"
         ],
         "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "igdb_100553",
+        "tags": [
+            "Adventure"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "igdb_343444",
+        "tags": [
+            "Shooter",
+            "Role-playing (RPG)",
+            "Adventure"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "igdb_347123",
+        "tags": [
+            "Role-playing (RPG)",
+            "Hack and slash/Beat 'em up",
+            "Adventure"
+        ],
+        "pacing": "Gyors",
         "done": true
     },
     {
@@ -396153,280 +396427,6 @@
         "done": true
     },
     {
-        "id": "tmdb_1461490",
-        "tags": [
-            "Romance",
-            "biographical drama",
-            "chocolate",
-            "based on true story",
-            "History",
-            "family business ",
-            "chocolatier",
-            "Drama",
-            "hershey"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_1312187",
-        "tags": [
-            "gang leader",
-            "Crime",
-            "based on true story",
-            "knife fight",
-            "Thriller",
-            "rape",
-            "criminal underworld",
-            "jordan",
-            "Drama",
-            "arab"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_857898",
-        "tags": [],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "tmdb_568091",
-        "tags": [
-            "Thriller",
-            "doctor",
-            "accident",
-            "alcoholic",
-            "gas station",
-            "police officer",
-            "Drama",
-            "hospital"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_559581",
-        "tags": [
-            "Science Fiction",
-            "Thriller",
-            "philosophical",
-            "space",
-            "space adventure",
-            "space travel",
-            "Drama",
-            "astronaut"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_10619",
-        "tags": [
-            "china",
-            "colonisation",
-            "martial arts master",
-            "kung fu master",
-            "colonialism",
-            "Action",
-            "martial arts",
-            "kung fu"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
-        "id": "tmdb_1541131",
-        "tags": [
-            "Comedy"
-        ],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "tmdb_15402",
-        "tags": [
-            "individuality",
-            "schoolgirl",
-            "bdsm",
-            "naive",
-            "fetishism",
-            "woman director",
-            "Drama",
-            "Comedy"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_451657",
-        "tags": [
-            "kids",
-            "Thriller",
-            "separation",
-            "parent child relationship",
-            "frightened boy",
-            "divorce",
-            "custody battle",
-            "Drama",
-            "abusive father"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_145316",
-        "tags": [
-            "talking car",
-            "showing",
-            "Animation",
-            "Family",
-            "flying",
-            "air show",
-            "short film"
-        ],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "tmdb_1824734",
-        "tags": [],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "tmdb_107811",
-        "tags": [
-            "friends",
-            "alcohol",
-            "birthday",
-            "debauchery",
-            "Comedy"
-        ],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "tmdb_1156621",
-        "tags": [
-            "anthropomorphic animal",
-            "Science Fiction",
-            "turtle",
-            "ninja",
-            "Animation",
-            "Family",
-            "sequel",
-            "based on comic",
-            "Action",
-            "Comedy"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
-        "id": "tmdb_21345",
-        "tags": [
-            "War",
-            "duringcreditsstinger",
-            "japanese army",
-            "war crimes",
-            "History",
-            "massacre",
-            "second sino-japanese war (1937-45)",
-            "war victim",
-            "Drama",
-            "mass murder"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_1086497",
-        "tags": [
-            "penguin",
-            "sarcasm",
-            "american football coach",
-            "based on true story",
-            "argentina",
-            "based on memoir or autobiography",
-            "1970s",
-            "Drama"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_270938",
-        "tags": [
-            "fighting",
-            "Adventure",
-            "yakuza",
-            "Action",
-            "marine"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
-        "id": "tmdb_1590933",
-        "tags": [
-            "Romance",
-            "family relationships",
-            "based on novel or book",
-            "family problems",
-            "love story",
-            "coming of age",
-            "Drama",
-            "long term relationship",
-            "romance"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_33689",
-        "tags": [
-            "Romance",
-            "orphan",
-            "relationship sabotage",
-            "Family",
-            "matchmaking",
-            "identical twin",
-            "Comedy"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "igdb_100553",
-        "tags": [
-            "Adventure"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
-        "id": "igdb_343444",
-        "tags": [
-            "Shooter",
-            "Role-playing (RPG)",
-            "Adventure"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
-        "id": "igdb_347123",
-        "tags": [
-            "Role-playing (RPG)",
-            "Hack and slash/Beat 'em up",
-            "Adventure"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
         "id": "anilist_136640",
         "tags": [
             "Romance",
@@ -396506,5 +396506,300 @@
         ],
         "pacing": "Lassú",
         "done": true
+    },
+    {
+        "id": "tmdb_1826761",
+        "tags": [
+            "Documentary"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_1264805",
+        "tags": [
+            "Drama",
+            "Romance"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_218778",
+        "tags": [
+            "Family",
+            "Comedy"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_1092060",
+        "tags": [
+            "Drama",
+            "Action",
+            "Science Fiction"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_1657503",
+        "tags": [
+            "Drama",
+            "Crime",
+            "Thriller"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1803730",
+        "tags": [
+            "Documentary"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_760987",
+        "tags": [
+            "Drama",
+            "TV Movie",
+            "Comedy"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1589010",
+        "tags": [
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_33454",
+        "tags": [
+            "Adventure",
+            "Romance"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_550087",
+        "tags": [
+            "Animation",
+            "Action",
+            "Fantasy"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_128699",
+        "tags": [
+            "Drama",
+            "Crime"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_103620",
+        "tags": [
+            "Thriller",
+            "Horror"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_1412166",
+        "tags": [
+            "Music"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_1529109",
+        "tags": [
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_111972",
+        "tags": [
+            "Drama",
+            "Romance"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_374671",
+        "tags": [
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1384844",
+        "tags": [],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_1295386",
+        "tags": [
+            "Drama",
+            "Thriller"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1705847",
+        "tags": [],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_154068",
+        "tags": [
+            "TV Movie",
+            "Western"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_1856912",
+        "tags": [
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_545725",
+        "tags": [
+            "Drama",
+            "Comedy"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1356785",
+        "tags": [],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_324534",
+        "tags": [
+            "Drama",
+            "History"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_13401",
+        "tags": [
+            "Comedy",
+            "Romance"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1374762",
+        "tags": [
+            "Documentary"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_1665374",
+        "tags": [
+            "Family",
+            "Comedy"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_285812",
+        "tags": [
+            "Fantasy",
+            "Family",
+            "Comedy",
+            "Animation",
+            "Adventure",
+            "Science Fiction"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_1368881",
+        "tags": [
+            "Comedy",
+            "Fantasy"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_206930",
+        "tags": [
+            "Drama",
+            "Comedy"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1859808",
+        "tags": [],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_1639450",
+        "tags": [],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_1627871",
+        "tags": [
+            "Action"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "anilist_217515",
+        "tags": [
+            "Full Color",
+            "Romance",
+            "Fantasy",
+            "Heterosexual",
+            "Yandere",
+            "Dragons",
+            "Long Strip"
+        ],
+        "pacing": "Lassú",
+        "done": false
     }
 ]
