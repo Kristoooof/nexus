@@ -397197,7 +397197,7 @@
         "id": "tmdb_1036563",
         "tags": [],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_56969",
@@ -397207,26 +397207,40 @@
             "Thriller"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_10134",
         "tags": [
-            "Action",
             "Science Fiction",
+            "post-apocalyptic future",
+            "future",
+            "new york city",
+            "martial arts",
+            "cyborg",
+            "mercenary",
+            "cyberpunk",
             "Adventure",
+            "Action",
             "Thriller"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_2609",
         "tags": [
-            "Comedy"
+            "flight",
+            "train",
+            "thanksgiving",
+            "holiday",
+            "new york city",
+            "Comedy",
+            "chicago, illinois",
+            "road trip"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1519356",
@@ -397234,89 +397248,125 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_642332",
         "tags": [
-            "Documentary"
+            "Documentary",
+            "cuba",
+            "documentary short"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1719238",
         "tags": [
+            "Documentary",
+            "south pole",
+            "australian history",
+            "antarctica",
+            "polar region",
             "Adventure",
-            "Documentary"
+            "antarctic exploration"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1389172",
         "tags": [
             "Crime",
+            "hindi",
             "Thriller"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1116466",
         "tags": [
-            "Horror",
-            "Thriller"
+            "Thriller",
+            "Horror"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1290912",
         "tags": [
-            "Action",
             "Crime",
+            "Action",
+            "spin off",
             "Thriller"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_11983",
         "tags": [
-            "Action",
+            "liberation army",
             "Drama",
+            "american abroad",
+            "engineer",
+            "based on novel or book",
+            "hostage",
+            "Action",
+            "south america",
+            "kidnapping",
             "Thriller"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_957",
         "tags": [
+            "Science Fiction",
+            "android",
+            "swordplay",
             "Comedy",
-            "Science Fiction"
+            "laser gun",
+            "temple",
+            "galaxy",
+            "space battle",
+            "space marine"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_260346",
         "tags": [
+            "escape",
+            "gas station",
+            "detective",
+            "bodyguard",
+            "suspicion of murder",
+            "california",
             "Action",
+            "funeral",
             "Thriller"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_6684",
         "tags": [
+            "shoot 'em up",
+            "flight",
+            "Arcade",
+            "oddly-shaped cartridge",
             "Shooter",
-            "Arcade"
+            "spaceship",
+            "stereoscopic 3d",
+            "side-scrolling"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_344680",
@@ -397324,75 +397374,87 @@
             "Strategy"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_431479",
         "tags": [
-            "Card & Board Game"
+            "collecting card game - ccg",
+            "minecraft inspired",
+            "Card & Board Game",
+            "minecraft",
+            "minecraft fangame",
+            "trading card game"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_430178",
         "tags": [
-            "Adventure",
+            "collectible card game",
             "Role-playing (RPG)",
-            "Card & Board Game",
+            "twitch chat",
             "Indie",
-            "Strategy"
+            "browser game",
+            "twitch extension",
+            "Strategy",
+            "Card & Board Game",
+            "Adventure",
+            "pixel art",
+            "twitch integration",
+            "free-to-play"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_216019",
         "tags": [
+            "Heterosexual",
             "Full Color",
             "Long Strip",
-            "Comedy",
-            "Romance",
             "Slice of Life",
-            "Heterosexual",
-            "School",
-            "Primarily Teen Cast"
+            "Comedy",
+            "Primarily Teen Cast",
+            "Romance",
+            "School"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_117339",
         "tags": [
-            "Full Color",
-            "Ojou-sama",
-            "Arranged Marriage",
-            "Royal Affairs",
-            "Magic",
-            "Romance",
-            "Fantasy",
             "Heterosexual",
-            "Revenge"
+            "Full Color",
+            "Revenge",
+            "Ojou-sama",
+            "Romance",
+            "Arranged Marriage",
+            "Fantasy",
+            "Royal Affairs",
+            "Magic"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_109252",
         "tags": [
-            "Long Strip",
-            "Full Color",
-            "Drama",
-            "Royal Affairs",
+            "Heterosexual",
+            "Female Protagonist",
             "Isekai",
+            "Full Color",
+            "Long Strip",
+            "Reincarnation",
+            "Drama",
+            "Revenge",
             "Romance",
             "Fantasy",
-            "Heterosexual",
-            "Revenge",
-            "Reincarnation",
-            "Female Protagonist"
+            "Royal Affairs"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     }
 ]
