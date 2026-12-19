@@ -82813,5 +82813,70 @@
         "score": 83.36252189141857,
         "age_rating": "12+",
         "cover_nsfw": false
+    },
+    {
+        "id": "igdb_6684",
+        "title_en": "Fantasy Zone",
+        "title_hu": "",
+        "type": "jatek",
+        "genres": [
+            "Shooter",
+            "Arcade"
+        ],
+        "description": "The Fantasy Zone is a solar system consisting of eight brightly colored, fantastic planets. The evil Menons are trying to take over all of the planets in the Fantasy Zone by using misappropriated foreign currency to build their forces. It is the player's job to recover all of the coins and save the solar system!\n\nFantasy Zone is an arcade style shooter for one or two players. The goal is to destroy all of the creatures on each planet and collect as many of the lost coins as possible. At the end of each level is a large enemy that will have to be defeated before moving on to the next world. At various points in the game, the player will be able to find a parts shop, which allows purchasing improvements for his spaceship, including better weapons and faster engines.",
+        "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co56bw.jpg",
+        "date": "1986-03-20",
+        "score": 88.87988845227844,
+        "age_rating": "16+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "igdb_344680",
+        "title_en": "Warhammer 40,000: Dawn of War - Definitive Edition",
+        "title_hu": "",
+        "type": "jatek",
+        "genres": [
+            "Strategy"
+        ],
+        "description": "Warhammer 40,000: Dawn of War - Definitive Edition is the ultimate Dawn of War experience, featuring the original Dawn of War and all its expansions, along with enhanced visuals, an improved camera, and 64-bit platform support.",
+        "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ue6.jpg",
+        "date": "2025-08-14",
+        "score": 88.7770863238878,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "igdb_431479",
+        "title_en": "MineCards",
+        "title_hu": "",
+        "type": "jatek",
+        "genres": [
+            "Card & Board Game"
+        ],
+        "description": "MineCards is a free browser-based collectible card game inspired by the Minecraft universe. Three free boosters a day are opened one card at a time, and the 222 cards of the Genesis Blocks expansion are spread across five rarities in classic or Full Art printings, with duplicates sold for Sparks to buy the cards still missing. Between openings, players break daily blocks in the Mine for resources, deal with the Wandering Trader, swap cards with friends, earn experience and trophies, and customise a profile card. No sign-up or external server is needed: the collection, resources and statistics stay in the browser, and saves can be exported and imported at any time.",
+        "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgfj.jpg",
+        "date": "2026-10-30",
+        "score": 94.0,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "igdb_430178",
+        "title_en": "GhoulxCards",
+        "title_hu": "",
+        "type": "jatek",
+        "genres": [
+            "Role-playing (RPG)",
+            "Strategy",
+            "Adventure",
+            "Indie",
+            "Card & Board Game"
+        ],
+        "description": "GhoulxCards is a free card game made for Twitch communities. Viewers earn card packs from the streamers they watch: by checking in with channel points every stream, beating bosses, and raiding together with chat. Every streamer has their own set of cards, with custom art and names. Build a deck and take it through Adventure maps, harder Hell Mode and El Diablo runs, the Endless Gullet, a two-player co-op map, and Story mode. When a streamer goes live, their whole chat can fight a raid boss together, and everyone who wins takes home packs. Streamers get a dashboard, their own custom cards, stream alerts and a Tavern shop of their own. The GhoulxCards Twitch extension adds a panel under the stream where viewers send Bits sound alerts, earn loyalty on the channel and show off their character.",
+        "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codeb5.jpg",
+        "date": "2026-10-23",
+        "score": 94.0,
+        "age_rating": "12+",
+        "cover_nsfw": false
     }
 ]
