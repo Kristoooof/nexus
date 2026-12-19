@@ -396887,10 +396887,12 @@
     {
         "id": "tmdb_615982",
         "tags": [
-            "Horror"
+            "Horror",
+            "supernatural horror",
+            "sequel"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1683977",
@@ -396899,34 +396901,36 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1288692",
         "tags": [],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_310670",
         "tags": [],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1141756",
         "tags": [
             "Animation",
-            "Documentary"
+            "short film",
+            "Documentary",
+            "asperger's syndrome"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1680660",
         "tags": [],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1652831",
@@ -396934,65 +396938,92 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_597922",
         "tags": [
-            "War",
+            "war correspondent",
+            "based on true story",
+            "based on novel or book",
+            "Drama",
             "Comedy",
-            "Drama"
+            "1960s",
+            "aftercreditsstinger",
+            "vietnam war",
+            "War",
+            "beer"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1823224",
         "tags": [],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1646088",
         "tags": [
+            "yakuza",
             "Crime",
-            "Romance",
-            "Drama"
+            "Drama",
+            "romance",
+            "taxi driver",
+            "Romance"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_8416",
         "tags": [
-            "Drama"
+            "paris, france",
+            "Drama",
+            "political assassination",
+            "italy",
+            "hitman",
+            "benito mussolini",
+            "fascism",
+            "childhood trauma"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_569982",
         "tags": [
-            "TV Movie",
-            "Romance"
+            "christmas",
+            "television producer",
+            "Romance",
+            "based on novel or book",
+            "TV Movie"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1819852",
         "tags": [],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_18781",
         "tags": [
+            "mortuary",
+            "haunting",
+            "funeral home",
+            "based on true story",
+            "occult",
+            "crematorium",
+            "Thriller",
             "Horror",
-            "Thriller"
+            "hallucination"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1106395",
@@ -397000,17 +397031,24 @@
             "Comedy"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_37645",
         "tags": [
+            "investigation",
+            "chase",
             "Crime",
+            "cemetery",
+            "based on true story",
+            "Drama",
             "Thriller",
-            "Drama"
+            "kidnapping",
+            "based on novel or book",
+            "revenge"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1547765",
@@ -397018,7 +397056,7 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1526792",
@@ -397027,111 +397065,132 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_17494",
         "tags": [
+            "stalking",
+            "los angeles, california",
+            "Thriller",
+            "protection",
+            "police officer",
             "Mystery",
-            "Thriller"
+            "break in",
+            "married couple",
+            "invasion of privacy"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_616587",
         "tags": [
-            "Mystery",
+            "sibling rivalry",
+            "supernatural",
+            "Thriller",
             "Horror",
-            "Thriller"
+            "ghost",
+            "cain & abel",
+            "Mystery"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_258943",
         "tags": [
             "Simulator",
+            "nudity",
             "Role-playing (RPG)",
+            "anime",
+            "Adventure",
+            "sexual content",
             "Strategy",
-            "Indie",
-            "Adventure"
+            "Indie"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "ol_OL1913974W",
         "tags": [
-            "Romance"
+            "Upper class",
+            "History",
+            "Great Britain in fiction",
+            "Upper classes",
+            "Upper class in fiction",
+            "Romance",
+            "Fiction",
+            "Upper classes in fiction"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_165445",
         "tags": [
-            "Food",
-            "Travel",
-            "Trains",
-            "Iyashikei",
-            "Primarily Female Cast",
-            "Comedy",
-            "Female Protagonist",
-            "Slice of Life",
-            "Drama",
-            "Primarily Adult Cast",
-            "Seinen",
             "Adventure",
+            "Trains",
+            "Female Protagonist",
+            "Travel",
+            "Seinen",
+            "Drama",
             "Drawing",
+            "Primarily Adult Cast",
+            "Slice of Life",
+            "Food",
+            "Comedy",
+            "Primarily Female Cast",
+            "Iyashikei",
             "Cute Girls Doing Cute Things"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_108353",
         "tags": [
             "Sci-Fi",
-            "CGI",
-            "Gore",
-            "Action",
-            "Foreign",
-            "Post-Apocalyptic",
             "Shounen",
+            "Military",
+            "Post-Apocalyptic",
             "Lost Civilization",
-            "Episodic",
+            "Gore",
+            "Foreign",
             "Adventure",
-            "Military"
+            "CGI",
+            "Episodic",
+            "Action"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_196903",
         "tags": [
-            "Male Protagonist",
             "Sports",
             "Age Regression",
             "Long Strip",
             "Full Color",
-            "Football"
+            "Football",
+            "Male Protagonist"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_200876",
         "tags": [
-            "Romance",
-            "Fantasy",
             "Female Protagonist",
-            "Full Color",
+            "Fantasy",
+            "Heterosexual",
             "Drama",
             "Long Strip",
-            "Heterosexual"
+            "Full Color",
+            "Romance"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     }
 ]
