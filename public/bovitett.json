@@ -397890,26 +397890,35 @@
         "id": "tmdb_1536578",
         "tags": [],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1389764",
         "tags": [
+            "Action",
+            "based on comic",
             "Adventure",
-            "Animation",
-            "Action"
+            "sequel",
+            "Animation"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_16",
         "tags": [
+            "factory worker",
+            "eye operation",
+            "small town",
+            "blindness and impaired vision",
+            "individual",
+            "immigrant",
+            "dancing",
             "Crime",
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1655720",
@@ -397917,7 +397926,7 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1766586",
@@ -397926,101 +397935,126 @@
             "Science Fiction"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1655286",
         "tags": [
+            "supernatural",
+            "demonic spirit",
+            "Thriller",
             "Horror",
-            "Thriller"
+            "cosmic horror",
+            "supernatural horror"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_9671",
         "tags": [
+            "hotel",
+            "journalist",
+            "subway",
+            "prostitute",
+            "crocodile",
             "Adventure",
-            "Comedy"
+            "new york city",
+            "Comedy",
+            "culture clash"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1732479",
         "tags": [
+            "companion piece",
+            "reconstruction era",
+            "constitution",
+            "citizenship",
+            "equal rights amendment",
+            "supreme court",
             "History",
-            "Documentary"
+            "Documentary",
+            "19th century"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_877269",
         "tags": [
             "Family",
-            "Fantasy",
+            "Science Fiction",
+            "explorer",
+            "monster",
+            "alternative world",
+            "lgbt teen",
             "Adventure",
+            "Fantasy",
+            "farmer",
             "Animation",
-            "Science Fiction"
+            "coming of age",
+            "harmony"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_183423",
         "tags": [
-            "Drama",
             "Action",
-            "Comedy",
-            "Revenge",
             "Super Power",
-            "Fantasy",
-            "Tragedy",
-            "Adventure",
+            "Revenge",
+            "Pirates",
             "Slavery",
             "Class Struggle",
             "Ships",
             "Ensemble Cast",
+            "Comedy",
+            "Fantasy",
+            "Adventure",
             "Politics",
-            "Mermaid",
-            "Pirates"
+            "Drama",
+            "Tragedy",
+            "Mermaid"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_55057",
         "tags": [
-            "Time Skip",
-            "Anthology",
             "Heterosexual",
-            "Office Lady",
+            "Age Gap",
             "Romance",
+            "Office Lady",
+            "Time Skip",
             "Slice of Life",
-            "Age Gap"
+            "Anthology"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_184660",
         "tags": [
-            "Cosmic Horror",
-            "Drama",
-            "Philosophy",
-            "Male Protagonist",
             "Action",
-            "Female Protagonist",
             "Revenge",
             "Urban Fantasy",
-            "Tragedy",
+            "Female Protagonist",
             "Seinen",
+            "Male Protagonist",
             "Supernatural",
+            "Cosmic Horror",
+            "Philosophy",
+            "Exorcism",
             "Swordplay",
-            "Exorcism"
+            "Drama",
+            "Tragedy"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     }
 ]
