@@ -167571,6 +167571,166 @@
         "done": true
     },
     {
+        "id": "tmdb_1036563",
+        "tags": [],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "tmdb_56969",
+        "tags": [
+            "Drama",
+            "Romance",
+            "Thriller"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_10134",
+        "tags": [
+            "Science Fiction",
+            "post-apocalyptic future",
+            "future",
+            "new york city",
+            "martial arts",
+            "cyborg",
+            "mercenary",
+            "cyberpunk",
+            "Adventure",
+            "Action",
+            "Thriller"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "tmdb_2609",
+        "tags": [
+            "flight",
+            "train",
+            "thanksgiving",
+            "holiday",
+            "new york city",
+            "Comedy",
+            "chicago, illinois",
+            "road trip"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "tmdb_1519356",
+        "tags": [
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_642332",
+        "tags": [
+            "Documentary",
+            "cuba",
+            "documentary short"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "tmdb_1719238",
+        "tags": [
+            "Documentary",
+            "south pole",
+            "australian history",
+            "antarctica",
+            "polar region",
+            "Adventure",
+            "antarctic exploration"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "tmdb_1389172",
+        "tags": [
+            "Crime",
+            "hindi",
+            "Thriller"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "tmdb_1116466",
+        "tags": [
+            "Thriller",
+            "Horror"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "tmdb_1290912",
+        "tags": [
+            "Crime",
+            "Action",
+            "spin off",
+            "Thriller"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "tmdb_11983",
+        "tags": [
+            "liberation army",
+            "Drama",
+            "american abroad",
+            "engineer",
+            "based on novel or book",
+            "hostage",
+            "Action",
+            "south america",
+            "kidnapping",
+            "Thriller"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "tmdb_957",
+        "tags": [
+            "Science Fiction",
+            "android",
+            "swordplay",
+            "Comedy",
+            "laser gun",
+            "temple",
+            "galaxy",
+            "space battle",
+            "space marine"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "tmdb_260346",
+        "tags": [
+            "escape",
+            "gas station",
+            "detective",
+            "bodyguard",
+            "suspicion of murder",
+            "california",
+            "Action",
+            "funeral",
+            "Thriller"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
         "id": "igdb_863",
         "tags": [
             "Simulator",
@@ -233175,6 +233335,61 @@
             "sexual content",
             "Strategy",
             "Indie"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "igdb_6684",
+        "tags": [
+            "shoot 'em up",
+            "flight",
+            "Arcade",
+            "oddly-shaped cartridge",
+            "Shooter",
+            "spaceship",
+            "stereoscopic 3d",
+            "side-scrolling"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "igdb_344680",
+        "tags": [
+            "Strategy"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "igdb_431479",
+        "tags": [
+            "collecting card game - ccg",
+            "minecraft inspired",
+            "Card & Board Game",
+            "minecraft",
+            "minecraft fangame",
+            "trading card game"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "igdb_430178",
+        "tags": [
+            "collectible card game",
+            "Role-playing (RPG)",
+            "twitch chat",
+            "Indie",
+            "browser game",
+            "twitch extension",
+            "Strategy",
+            "Card & Board Game",
+            "Adventure",
+            "pixel art",
+            "twitch integration",
+            "free-to-play"
         ],
         "pacing": "Gyors",
         "done": true
@@ -397194,221 +397409,6 @@
         "done": true
     },
     {
-        "id": "tmdb_1036563",
-        "tags": [],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "tmdb_56969",
-        "tags": [
-            "Drama",
-            "Romance",
-            "Thriller"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_10134",
-        "tags": [
-            "Science Fiction",
-            "post-apocalyptic future",
-            "future",
-            "new york city",
-            "martial arts",
-            "cyborg",
-            "mercenary",
-            "cyberpunk",
-            "Adventure",
-            "Action",
-            "Thriller"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
-        "id": "tmdb_2609",
-        "tags": [
-            "flight",
-            "train",
-            "thanksgiving",
-            "holiday",
-            "new york city",
-            "Comedy",
-            "chicago, illinois",
-            "road trip"
-        ],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "tmdb_1519356",
-        "tags": [
-            "Drama"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_642332",
-        "tags": [
-            "Documentary",
-            "cuba",
-            "documentary short"
-        ],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "tmdb_1719238",
-        "tags": [
-            "Documentary",
-            "south pole",
-            "australian history",
-            "antarctica",
-            "polar region",
-            "Adventure",
-            "antarctic exploration"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
-        "id": "tmdb_1389172",
-        "tags": [
-            "Crime",
-            "hindi",
-            "Thriller"
-        ],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "tmdb_1116466",
-        "tags": [
-            "Thriller",
-            "Horror"
-        ],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "tmdb_1290912",
-        "tags": [
-            "Crime",
-            "Action",
-            "spin off",
-            "Thriller"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
-        "id": "tmdb_11983",
-        "tags": [
-            "liberation army",
-            "Drama",
-            "american abroad",
-            "engineer",
-            "based on novel or book",
-            "hostage",
-            "Action",
-            "south america",
-            "kidnapping",
-            "Thriller"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
-        "id": "tmdb_957",
-        "tags": [
-            "Science Fiction",
-            "android",
-            "swordplay",
-            "Comedy",
-            "laser gun",
-            "temple",
-            "galaxy",
-            "space battle",
-            "space marine"
-        ],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "tmdb_260346",
-        "tags": [
-            "escape",
-            "gas station",
-            "detective",
-            "bodyguard",
-            "suspicion of murder",
-            "california",
-            "Action",
-            "funeral",
-            "Thriller"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
-        "id": "igdb_6684",
-        "tags": [
-            "shoot 'em up",
-            "flight",
-            "Arcade",
-            "oddly-shaped cartridge",
-            "Shooter",
-            "spaceship",
-            "stereoscopic 3d",
-            "side-scrolling"
-        ],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "igdb_344680",
-        "tags": [
-            "Strategy"
-        ],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "igdb_431479",
-        "tags": [
-            "collecting card game - ccg",
-            "minecraft inspired",
-            "Card & Board Game",
-            "minecraft",
-            "minecraft fangame",
-            "trading card game"
-        ],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "igdb_430178",
-        "tags": [
-            "collectible card game",
-            "Role-playing (RPG)",
-            "twitch chat",
-            "Indie",
-            "browser game",
-            "twitch extension",
-            "Strategy",
-            "Card & Board Game",
-            "Adventure",
-            "pixel art",
-            "twitch integration",
-            "free-to-play"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
         "id": "anilist_216019",
         "tags": [
             "Heterosexual",
@@ -397456,5 +397456,352 @@
         ],
         "pacing": "Lassú",
         "done": true
+    },
+    {
+        "id": "tmdb_1243963",
+        "tags": [
+            "Romance",
+            "Comedy",
+            "Music"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1029492",
+        "tags": [
+            "Drama",
+            "Comedy"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1857973",
+        "tags": [],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_1699292",
+        "tags": [],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_8198",
+        "tags": [
+            "Romance",
+            "War",
+            "Drama",
+            "Thriller"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1424501",
+        "tags": [],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_971606",
+        "tags": [
+            "Drama",
+            "Family"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_9683",
+        "tags": [
+            "Romance",
+            "Adventure",
+            "Comedy"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_699308",
+        "tags": [
+            "Documentary"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_377264",
+        "tags": [
+            "Horror",
+            "Thriller",
+            "Science Fiction"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_931944",
+        "tags": [
+            "Drama",
+            "Mystery",
+            "History",
+            "Horror"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_609197",
+        "tags": [
+            "Animation",
+            "Action",
+            "Comedy"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_97787",
+        "tags": [
+            "Animation",
+            "Action",
+            "Fantasy",
+            "Family",
+            "Adventure"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_1709795",
+        "tags": [],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_355839",
+        "tags": [
+            "Music"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_242454",
+        "tags": [
+            "Thriller",
+            "Action"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_275048",
+        "tags": [
+            "Comedy"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_1723980",
+        "tags": [
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1079091",
+        "tags": [
+            "Drama",
+            "Romance"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_432561",
+        "tags": [
+            "Romance",
+            "Music",
+            "Comedy"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_398",
+        "tags": [
+            "Drama",
+            "Crime"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1741951",
+        "tags": [
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_401963",
+        "tags": [],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_241257",
+        "tags": [
+            "Horror",
+            "Mystery",
+            "Thriller"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_1514962",
+        "tags": [
+            "Documentary",
+            "Horror",
+            "Fantasy"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_39206",
+        "tags": [
+            "Animation",
+            "Adventure"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_1436250",
+        "tags": [
+            "Comedy"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_1814090",
+        "tags": [
+            "Animation",
+            "War",
+            "Drama",
+            "Science Fiction"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_72784",
+        "tags": [
+            "Thriller",
+            "Mystery"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_635910",
+        "tags": [
+            "Horror",
+            "Fantasy"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "anilist_66199",
+        "tags": [
+            "Seinen",
+            "Mystery",
+            "Drama",
+            "Supernatural",
+            "School",
+            "Horror",
+            "Psychological"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "anilist_43361",
+        "tags": [
+            "Mystery",
+            "Historical",
+            "Drama",
+            "Torture",
+            "Demons",
+            "Classic Literature",
+            "Supernatural",
+            "Gore",
+            "Body Horror",
+            "Religion",
+            "Angels",
+            "Afterlife",
+            "Philosophy"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "anilist_132854",
+        "tags": [
+            "Romance",
+            "Comedy",
+            "Shapeshifting",
+            "Male Protagonist",
+            "Heterosexual",
+            "Monster Girl",
+            "Fantasy",
+            "Post-Apocalyptic",
+            "Female Harem",
+            "Kemonomimi",
+            "Action",
+            "Monster Boy",
+            "Kaiju"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "anilist_104664",
+        "tags": [
+            "Adventure",
+            "Comedy",
+            "Ships",
+            "Male Protagonist",
+            "Fantasy",
+            "Pirates",
+            "Coastal",
+            "Action"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "anilist_85817",
+        "tags": [
+            "Romance",
+            "Seinen",
+            "Comedy",
+            "Slice of Life",
+            "Anthology",
+            "Ensemble Cast"
+        ],
+        "pacing": "Lassú",
+        "done": false
     }
 ]
