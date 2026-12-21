@@ -168078,6 +168078,121 @@
         "done": true
     },
     {
+        "id": "tmdb_1536578",
+        "tags": [],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "tmdb_1389764",
+        "tags": [
+            "Action",
+            "based on comic",
+            "Adventure",
+            "sequel",
+            "Animation"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "tmdb_16",
+        "tags": [
+            "factory worker",
+            "eye operation",
+            "small town",
+            "blindness and impaired vision",
+            "individual",
+            "immigrant",
+            "dancing",
+            "Crime",
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_1655720",
+        "tags": [
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_1766586",
+        "tags": [
+            "Adventure",
+            "Science Fiction"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "tmdb_1655286",
+        "tags": [
+            "supernatural",
+            "demonic spirit",
+            "Thriller",
+            "Horror",
+            "cosmic horror",
+            "supernatural horror"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "tmdb_9671",
+        "tags": [
+            "hotel",
+            "journalist",
+            "subway",
+            "prostitute",
+            "crocodile",
+            "Adventure",
+            "new york city",
+            "Comedy",
+            "culture clash"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "tmdb_1732479",
+        "tags": [
+            "companion piece",
+            "reconstruction era",
+            "constitution",
+            "citizenship",
+            "equal rights amendment",
+            "supreme court",
+            "History",
+            "Documentary",
+            "19th century"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "tmdb_877269",
+        "tags": [
+            "Family",
+            "Science Fiction",
+            "explorer",
+            "monster",
+            "alternative world",
+            "lgbt teen",
+            "Adventure",
+            "Fantasy",
+            "farmer",
+            "Animation",
+            "coming of age",
+            "harmony"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
         "id": "igdb_863",
         "tags": [
             "Simulator",
@@ -306072,6 +306187,28 @@
         "done": true
     },
     {
+        "id": "anilist_183423",
+        "tags": [
+            "Action",
+            "Super Power",
+            "Revenge",
+            "Pirates",
+            "Slavery",
+            "Class Struggle",
+            "Ships",
+            "Ensemble Cast",
+            "Comedy",
+            "Fantasy",
+            "Adventure",
+            "Politics",
+            "Drama",
+            "Tragedy",
+            "Mermaid"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
         "id": "anilist_111970",
         "tags": [
             "Romance",
@@ -352093,6 +352230,40 @@
         "done": true
     },
     {
+        "id": "anilist_55057",
+        "tags": [
+            "Heterosexual",
+            "Age Gap",
+            "Romance",
+            "Office Lady",
+            "Time Skip",
+            "Slice of Life",
+            "Anthology"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "anilist_184660",
+        "tags": [
+            "Action",
+            "Revenge",
+            "Urban Fantasy",
+            "Female Protagonist",
+            "Seinen",
+            "Male Protagonist",
+            "Supernatural",
+            "Cosmic Horror",
+            "Philosophy",
+            "Exorcism",
+            "Swordplay",
+            "Drama",
+            "Tragedy"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
         "id": "anilist_109861",
         "tags": [
             "Comedy",
@@ -397887,174 +398058,336 @@
         "done": true
     },
     {
-        "id": "tmdb_1536578",
-        "tags": [],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "tmdb_1389764",
+        "id": "tmdb_1659696",
         "tags": [
-            "Action",
-            "based on comic",
-            "Adventure",
-            "sequel",
-            "Animation"
+            "Science Fiction",
+            "Action"
         ],
         "pacing": "Gyors",
-        "done": true
+        "done": false
     },
     {
-        "id": "tmdb_16",
-        "tags": [
-            "factory worker",
-            "eye operation",
-            "small town",
-            "blindness and impaired vision",
-            "individual",
-            "immigrant",
-            "dancing",
-            "Crime",
-            "Drama"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_1655720",
+        "id": "tmdb_1669799",
         "tags": [
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": true
+        "done": false
     },
     {
-        "id": "tmdb_1766586",
+        "id": "tmdb_1634869",
         "tags": [
+            "Thriller",
+            "Action"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_416234",
+        "tags": [
+            "Thriller",
+            "Horror"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_517448",
+        "tags": [
+            "Comedy"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_84332",
+        "tags": [
+            "Science Fiction",
+            "Comedy",
+            "Romance"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1742185",
+        "tags": [
+            "Drama",
+            "Thriller"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_23685",
+        "tags": [
+            "Comedy",
             "Adventure",
+            "Fantasy",
+            "Animation",
             "Science Fiction"
         ],
         "pacing": "Gyors",
-        "done": true
+        "done": false
     },
     {
-        "id": "tmdb_1655286",
+        "id": "tmdb_687081",
         "tags": [
-            "supernatural",
-            "demonic spirit",
-            "Thriller",
-            "Horror",
-            "cosmic horror",
-            "supernatural horror"
-        ],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "tmdb_9671",
-        "tags": [
-            "hotel",
-            "journalist",
-            "subway",
-            "prostitute",
-            "crocodile",
-            "Adventure",
-            "new york city",
-            "Comedy",
-            "culture clash"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
-        "id": "tmdb_1732479",
-        "tags": [
-            "companion piece",
-            "reconstruction era",
-            "constitution",
-            "citizenship",
-            "equal rights amendment",
-            "supreme court",
-            "History",
-            "Documentary",
-            "19th century"
-        ],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "tmdb_877269",
-        "tags": [
-            "Family",
-            "Science Fiction",
-            "explorer",
-            "monster",
-            "alternative world",
-            "lgbt teen",
-            "Adventure",
-            "Fantasy",
-            "farmer",
-            "Animation",
-            "coming of age",
-            "harmony"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
-        "id": "anilist_183423",
-        "tags": [
-            "Action",
-            "Super Power",
-            "Revenge",
-            "Pirates",
-            "Slavery",
-            "Class Struggle",
-            "Ships",
-            "Ensemble Cast",
-            "Comedy",
-            "Fantasy",
-            "Adventure",
-            "Politics",
-            "Drama",
-            "Tragedy",
-            "Mermaid"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
-        "id": "anilist_55057",
-        "tags": [
-            "Heterosexual",
-            "Age Gap",
-            "Romance",
-            "Office Lady",
-            "Time Skip",
-            "Slice of Life",
-            "Anthology"
+            "Drama"
         ],
         "pacing": "Lassú",
-        "done": true
+        "done": false
     },
     {
-        "id": "anilist_184660",
+        "id": "tmdb_1806478",
         "tags": [
-            "Action",
-            "Revenge",
-            "Urban Fantasy",
-            "Female Protagonist",
-            "Seinen",
-            "Male Protagonist",
-            "Supernatural",
-            "Cosmic Horror",
-            "Philosophy",
-            "Exorcism",
-            "Swordplay",
+            "Documentary"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_1728307",
+        "tags": [
+            "Horror"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_268473",
+        "tags": [
             "Drama",
-            "Tragedy"
+            "Documentary"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_11024",
+        "tags": [
+            "Mystery",
+            "Comedy",
+            "Adventure"
         ],
         "pacing": "Gyors",
-        "done": true
+        "done": false
+    },
+    {
+        "id": "tmdb_423789",
+        "tags": [
+            "Horror"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_1750444",
+        "tags": [],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_333381",
+        "tags": [
+            "Thriller",
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1197662",
+        "tags": [
+            "Family",
+            "Comedy"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_447541",
+        "tags": [
+            "History"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_1735172",
+        "tags": [
+            "Family",
+            "Adventure"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_1539162",
+        "tags": [
+            "Comedy",
+            "Romance",
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_522062",
+        "tags": [
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1366376",
+        "tags": [
+            "Animation",
+            "Adventure"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_176241",
+        "tags": [
+            "Thriller",
+            "Drama",
+            "Action"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_1580229",
+        "tags": [
+            "Fantasy",
+            "Comedy",
+            "Science Fiction",
+            "Action"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_239513",
+        "tags": [
+            "TV Movie",
+            "Thriller",
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_984720",
+        "tags": [
+            "TV Movie",
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1218762",
+        "tags": [
+            "Crime",
+            "Comedy",
+            "Romance"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_927875",
+        "tags": [
+            "Music"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_778162",
+        "tags": [],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_1460312",
+        "tags": [
+            "Comedy",
+            "Family"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_470196",
+        "tags": [
+            "Documentary"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "ol_OL2779754W",
+        "tags": [
+            "Science Fiction"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "anilist_167177",
+        "tags": [
+            "Long Strip",
+            "Fantasy",
+            "Full Color",
+            "Heterosexual",
+            "Romance"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "anilist_199705",
+        "tags": [
+            "Long Strip",
+            "Comedy",
+            "Fantasy",
+            "Full Color",
+            "Heterosexual",
+            "Female Protagonist",
+            "Romance"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "anilist_138954",
+        "tags": [
+            "Adventure",
+            "Fantasy",
+            "Full Color",
+            "Video Games",
+            "Male Protagonist"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "anilist_172062",
+        "tags": [
+            "Magic",
+            "Fantasy",
+            "Dragons",
+            "Full Color",
+            "Female Protagonist",
+            "Romance"
+        ],
+        "pacing": "Lassú",
+        "done": false
     }
 ]
