@@ -398485,10 +398485,17 @@
     {
         "id": "tmdb_9718",
         "tags": [
-            "Comedy"
+            "family dinner",
+            "Comedy",
+            "race car driver",
+            "betrayal",
+            "car race",
+            "best friend",
+            "prayer",
+            "north carolina"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1400746",
@@ -398496,87 +398503,138 @@
             "Horror"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_855688",
         "tags": [],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_12435",
         "tags": [
             "Comedy",
+            "woman director",
+            "Romance",
+            "nanny",
+            "cruel",
             "Drama",
-            "Romance"
+            "little boy",
+            "snob"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_522212",
         "tags": [
-            "History",
+            "based on true story",
+            "electric chair",
+            "innocence",
+            "Crime",
             "Drama",
-            "Crime"
+            "racism",
+            "death penalty",
+            "lawyer",
+            "History",
+            "judge"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1826154",
         "tags": [
-            "Documentary"
+            "travelogue",
+            "black and white",
+            "Documentary",
+            "silent film",
+            "usa cinema",
+            "silent cinema",
+            "1920s",
+            "1900s"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_532652",
         "tags": [
-            "Drama"
+            "resurrection",
+            "christian film",
+            "bible",
+            "sequel",
+            "religious film",
+            "Drama",
+            "christianity",
+            "jesus christ"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1585248",
         "tags": [
-            "Drama"
+            "family",
+            "early adulthood",
+            "failure",
+            "Drama",
+            "relationship problems",
+            "anxiety"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_112205",
         "tags": [
             "Comedy",
             "Action",
-            "Crime"
+            "high school",
+            "culture clash",
+            "italian american",
+            "Crime",
+            "based on novel or book",
+            "hitman",
+            "france",
+            "sadistic"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_300673",
         "tags": [
-            "Drama",
-            "History",
+            "based on true story",
+            "1950s",
             "Action",
-            "Thriller"
+            "rescue mission",
+            "Thriller",
+            "sinking ship",
+            "Drama",
+            "survival",
+            "storm at sea",
+            "History",
+            "coast guard"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1086712",
         "tags": [
+            "Fantasy",
+            "experimental surrealism",
             "Horror",
-            "Fantasy"
+            "experimental narrative",
+            "experimental cinema",
+            "lgbt teen",
+            "experimental film",
+            "lgbt"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1841144",
@@ -398584,50 +398642,70 @@
             "Documentary"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_727143",
         "tags": [],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_739997",
         "tags": [
-            "Drama"
+            "hiv/aids epidemic",
+            "adult filmmaking",
+            "gay theme",
+            "gay pornography",
+            "gay sex",
+            "Drama",
+            "lgbt",
+            "1970s"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1648357",
         "tags": [
             "Horror",
-            "Science Fiction"
+            "liminal horror",
+            "Science Fiction",
+            "short film",
+            "workplace horror",
+            "cosmic horror",
+            "micro short"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_632571",
         "tags": [
+            "guilty conscience",
+            "traumatized woman",
+            "lesbian relationship",
+            "Science Fiction",
             "Animation",
+            "space station",
             "Drama",
-            "Science Fiction"
+            "lgbt",
+            "woman director",
+            "deep space"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_549017",
         "tags": [
+            "based on novel or book",
             "Mystery",
-            "Drama",
-            "Crime"
+            "Crime",
+            "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1727948",
@@ -398635,7 +398713,7 @@
             "Music"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_895766",
@@ -398643,16 +398721,17 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_940818",
         "tags": [
+            "lost film",
             "Comedy",
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_582110",
@@ -398661,43 +398740,56 @@
             "Animation"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_307860",
         "tags": [
-            "Comedy",
-            "Action"
+            "Action",
+            "Comedy"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_79777",
         "tags": [
-            "Drama",
+            "bosnian war (1992-95)",
+            "sibling relationship",
+            "Romance",
             "War",
-            "Romance"
+            "united nations",
+            "Drama",
+            "woman director",
+            "muslim"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_966818",
         "tags": [
+            "Documentary",
             "TV Movie",
-            "Documentary"
+            "shipbuilding"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1211087",
         "tags": [
-            "Documentary"
+            "animal abuse",
+            "Documentary",
+            "religion",
+            "exploitation",
+            "animals",
+            "animal killing",
+            "food industry",
+            "human animal relationship"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1039372",
@@ -398705,52 +398797,71 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1602653",
         "tags": [
-            "TV Movie",
             "Fantasy",
-            "Romance"
+            "christmas",
+            "19th century",
+            "Romance",
+            "hourglass",
+            "sequel",
+            "TV Movie",
+            "1910s",
+            "time travel",
+            "christmas romance"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_42888",
         "tags": [
             "Comedy",
-            "Drama",
-            "Romance"
+            "Romance",
+            "love triangle",
+            "aftercreditsstinger",
+            "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_11381",
         "tags": [
-            "Comedy"
+            "buddy",
+            "inheritance",
+            "family business ",
+            "Comedy",
+            "unlikely friendship",
+            "salesman",
+            "road trip",
+            "loss of loved one"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_435948",
         "tags": [
+            "Crime",
             "Drama",
-            "Crime"
+            "crime does not pay"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1158986",
         "tags": [
-            "Drama"
+            "revenge tragedy",
+            "Drama",
+            "death of son"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1715819",
@@ -398758,7 +398869,7 @@
             "Comedy"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_23735",
@@ -398766,22 +398877,28 @@
             "Comedy"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_433012",
         "tags": [],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_398588",
         "tags": [
+            "blackmail victim",
+            "bitter",
             "Horror",
-            "Thriller"
+            "Thriller",
+            "high school teacher",
+            "sadistic psychopath",
+            "cold blooded killer",
+            "narcissist"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_392975",
@@ -398789,16 +398906,16 @@
             "Documentary"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1024758",
         "tags": [
-            "Drama",
-            "Thriller"
+            "Thriller",
+            "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1545041",
@@ -398806,89 +398923,121 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_936836",
         "tags": [
+            "based on play or musical",
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1709834",
         "tags": [
-            "Music"
+            "&team",
+            "music show",
+            "bts",
+            "survival show",
+            "competition",
+            "Music",
+            "reality show",
+            "singing"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1531742",
         "tags": [
+            "edited from tv series",
             "Mystery",
+            "Romance",
             "Animation",
+            "based on visual novel",
             "Drama",
-            "Romance"
+            "anime"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1661594",
         "tags": [
-            "Drama",
-            "Thriller"
+            "Thriller",
+            "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_736526",
         "tags": [
-            "Adventure",
             "Fantasy",
-            "Action"
+            "Action",
+            "mythical creature",
+            "mountain",
+            "norwegian folklore",
+            "oslo, norway",
+            "creature",
+            "Adventure",
+            "monster movie"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_10951",
         "tags": [
+            "streetfighting",
             "Comedy",
-            "Adventure",
+            "combat",
+            "showdown",
             "Action",
-            "Romance"
+            "Romance",
+            "illegal fistfight",
+            "martial arts",
+            "parkour",
+            "redemption",
+            "Adventure"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1007859",
         "tags": [],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_852401",
         "tags": [
-            "Drama",
-            "Romance"
+            "Romance",
+            "softcore",
+            "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_71883",
         "tags": [
-            "Animation",
+            "crying",
+            "daredevil",
             "Action",
-            "Science Fiction"
+            "race",
+            "Science Fiction",
+            "Animation",
+            "creature",
+            "mafia",
+            "fight",
+            "tournament"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1172288",
@@ -398896,73 +399045,80 @@
             "Horror"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1227996",
         "tags": [],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_643",
         "tags": [
-            "History",
+            "sailor",
+            "massacre",
+            "cossack",
+            "slaughter",
+            "War",
+            "rage",
+            "baby carriage",
+            "panic",
             "Drama",
-            "War"
+            "History"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_196737",
         "tags": [
-            "School",
-            "Long Strip",
-            "Drama",
-            "Heterosexual",
             "Fantasy",
             "Full Color",
-            "Romance"
+            "Romance",
+            "Long Strip",
+            "Drama",
+            "School",
+            "Heterosexual"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_217992",
         "tags": [
-            "Long Strip",
-            "Male Protagonist",
-            "Comedy",
             "Fantasy",
+            "Comedy",
             "Full Color",
-            "Action"
+            "Male Protagonist",
+            "Action",
+            "Long Strip"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_220132",
         "tags": [
-            "Long Strip",
-            "Male Protagonist",
             "Fantasy",
             "Full Color",
-            "Action"
+            "Male Protagonist",
+            "Action",
+            "Long Strip"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_219190",
         "tags": [
-            "Long Strip",
-            "Male Protagonist",
             "Fantasy",
             "Full Color",
-            "Action"
+            "Male Protagonist",
+            "Action",
+            "Long Strip"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     }
 ]
