@@ -399968,7 +399968,7 @@
             "Comedy"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1488237",
@@ -399976,60 +399976,90 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_321258",
         "tags": [
-            "Horror",
+            "loss of loved one",
+            "suicide",
             "Mystery",
-            "Thriller"
+            "mask",
+            "england",
+            "Horror",
+            "country house",
+            "Thriller",
+            "fire",
+            "shower"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1655419",
         "tags": [
-            "Drama"
+            "tragedy",
+            "surrealism",
+            "grief",
+            "forgiveness",
+            "rave",
+            "vacation",
+            "Drama",
+            "berlin, germany"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_980515",
-        "tags": [],
+        "tags": [
+            "stage show"
+        ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_9679",
         "tags": [
+            "detective",
+            "car thief",
+            "blackmail",
             "Action",
-            "Crime",
-            "Thriller"
+            "car race",
+            "brother",
+            "sibling relationship",
+            "Thriller",
+            "california",
+            "Crime"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1419806",
         "tags": [
-            "Horror",
+            "women and society",
+            "witch",
             "Mystery",
-            "Comedy"
+            "Comedy",
+            "Horror",
+            "mysterious",
+            "indie horror",
+            "spiritual retreat",
+            "photoshoot",
+            "scissors"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1852352",
         "tags": [
-            "History",
-            "Drama"
+            "Drama",
+            "History"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_262881",
@@ -400037,7 +400067,7 @@
             "History"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1737371",
@@ -400045,25 +400075,32 @@
             "Comedy"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1511747",
         "tags": [
-            "Action",
-            "Thriller"
+            "Thriller",
+            "Action"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_974950",
         "tags": [
-            "Thriller",
-            "Drama"
+            "based on novel or book",
+            "musical",
+            "drug lord",
+            "lawyer",
+            "questioning",
+            "crime lord",
+            "based on opera",
+            "Drama",
+            "Thriller"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_298073",
@@ -400071,34 +400108,46 @@
             "War"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1787554",
         "tags": [
-            "Action"
+            "henshin heroes",
+            "anniversary",
+            "Action",
+            "tokusatsu"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_220641",
         "tags": [
+            "concert film",
             "Music",
+            "entertainer",
             "Comedy"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_722427",
         "tags": [
-            "Animation",
+            "gnome",
+            "student film",
+            "rural setting",
+            "surrealism",
+            "countryside",
+            "Comedy",
+            "no dialogue",
             "Fantasy",
-            "Comedy"
+            "sunbathing",
+            "Animation"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1453957",
@@ -400106,7 +400155,7 @@
             "Documentary"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1770234",
@@ -400114,7 +400163,7 @@
             "Music"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_961421",
@@ -400123,52 +400172,69 @@
             "TV Movie"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_239563",
         "tags": [
-            "Comedy"
+            "Comedy",
+            "child of divorce",
+            "babysitter",
+            "divorce",
+            "friendship",
+            "neighbor"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_747117",
         "tags": [
-            "Horror",
-            "Documentary"
+            "Documentary",
+            "Horror"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_581852",
         "tags": [
+            "eroticism",
             "Romance",
             "Comedy"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_29912",
         "tags": [
+            "roman empire",
+            "christianity",
             "History",
-            "Drama"
+            "palestine",
+            "crucifixion",
+            "slave auction",
+            "Drama",
+            "bible",
+            "ancient rome"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_243440",
         "tags": [
-            "Arcade",
             "Indie",
-            "Role-playing (RPG)"
+            "auto battler",
+            "Arcade",
+            "bullet hell",
+            "Role-playing (RPG)",
+            "increasing difficulty",
+            "roguelite"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_360141",
@@ -400178,33 +400244,40 @@
             "Role-playing (RPG)"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "ol_OL3468594W",
         "tags": [
-            "Children"
+            "Children",
+            "Children: Grades 4-6",
+            "Children's fiction",
+            "Fiction, general",
+            "New england, fiction",
+            "Older women",
+            "Social life and customs",
+            "Aunts"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_113005",
         "tags": [
             "Villainess",
-            "Male Harem",
-            "Romance",
-            "Female Protagonist",
-            "Reincarnation",
-            "Josei",
-            "School",
-            "Fantasy",
-            "Comedy",
             "Isekai",
+            "Comedy",
+            "Josei",
+            "Female Protagonist",
+            "Male Harem",
+            "Royal Affairs",
+            "Romance",
             "Alternate Universe",
-            "Royal Affairs"
+            "Fantasy",
+            "School",
+            "Reincarnation"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     }
 ]
