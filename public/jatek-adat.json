@@ -82893,5 +82893,39 @@
         "score": 89.81261290458247,
         "age_rating": "12+",
         "cover_nsfw": false
+    },
+    {
+        "id": "igdb_243440",
+        "title_en": "Vampire Survivors: Tides of the Foscari",
+        "title_hu": "",
+        "type": "jatek",
+        "genres": [
+            "Role-playing (RPG)",
+            "Indie",
+            "Arcade"
+        ],
+        "description": "Tides of the Foscari will be the second DLC expansion for Vampire Survivors, introducing another huge stage as well as a slate of new characters, monsters and weapons to play with. And of course, secrets may be lurking in the shadowed canopies of the deep forest… But as always we can neither confirm nor deny the presence of vampires.",
+        "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6dtb.jpg",
+        "date": "2023-04-13",
+        "score": 80.16924180271174,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "igdb_360141",
+        "title_en": "Heretic + Hexen",
+        "title_hu": "",
+        "type": "jatek",
+        "genres": [
+            "Shooter",
+            "Role-playing (RPG)",
+            "Adventure"
+        ],
+        "description": "Heretic + Hexen is a remastered version of the games Heretic: Shadow of the Serpent Riders, Hexen: Beyond Heretic and Deathkings of the Dark Citadel. It includes quality of life improvements (native widescreen, engine fixes, interface tweaks...), reworked local and online multiplayer, as well as new episodes - Heretic: Faith Renewed and Hexen: Vestiges of Grandeur.",
+        "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa91h.jpg",
+        "date": "2025-08-07",
+        "score": 80.13626996643308,
+        "age_rating": "16+",
+        "cover_nsfw": false
     }
 ]
