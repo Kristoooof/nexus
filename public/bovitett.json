@@ -400286,13 +400286,13 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1388638",
         "tags": [],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_241193",
@@ -400300,55 +400300,73 @@
             "Documentary"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1603722",
         "tags": [],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1487852",
         "tags": [
-            "Documentary"
+            "Documentary",
+            "nature",
+            "jaguar",
+            "nature documentary",
+            "pantanal"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1865242",
         "tags": [],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1266839",
         "tags": [
-            "Fantasy",
             "Drama",
+            "Fantasy",
             "Action"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1775016",
         "tags": [
-            "Documentary"
+            "Documentary",
+            "lake",
+            "hat",
+            "hotel",
+            "gun",
+            "airplane",
+            "mountain lake",
+            "river"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_74997",
         "tags": [
-            "Crime",
+            "rape",
+            "suffering",
             "Drama",
-            "Horror"
+            "Crime",
+            "baby",
+            "child abuse",
+            "sadism",
+            "insect",
+            "Horror",
+            "sexual obsession"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_744685",
@@ -400356,53 +400374,64 @@
             "Documentary"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1727549",
         "tags": [
             "Thriller",
+            "mmff",
             "Horror"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_89871",
         "tags": [
+            "TV Movie",
             "Thriller",
             "Crime",
-            "TV Movie",
             "Mystery"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_417158",
         "tags": [
-            "Documentary"
+            "germany",
+            "Documentary",
+            "airport",
+            "china"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_507041",
         "tags": [
+            "hedgehog",
+            "short film",
             "Animation"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_9413",
         "tags": [
-            "Romance",
+            "hero",
+            "photography",
+            "lie",
+            "Drama",
+            "career woman",
+            "fire",
             "Comedy",
-            "Drama"
+            "Romance"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_994986",
@@ -400410,16 +400439,16 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1656489",
         "tags": [
-            "Music",
-            "Drama"
+            "Drama",
+            "Music"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_629492",
@@ -400427,50 +400456,79 @@
             "Comedy"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_13550",
         "tags": [
+            "medium",
+            "séance",
+            "composer",
+            "isolated house",
+            "historical society",
+            "seattle, washington",
+            "music professor",
             "Horror"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_168429",
         "tags": [
-            "Drama"
+            "paris, france",
+            "hamburg, germany",
+            "surgical operation",
+            "congenital heart defect",
+            "sister sister relationship",
+            "Drama",
+            "journey",
+            "sisters"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1785070",
         "tags": [
-            "Documentary"
+            "Documentary",
+            "cliff",
+            "europe",
+            "austria",
+            "mountaineer",
+            "rope",
+            "tyrol",
+            "mountain"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_8836",
         "tags": [
-            "Thriller",
+            "priest",
+            "alien",
+            "duringcreditsstinger",
             "Science Fiction",
-            "Mystery"
+            "Thriller",
+            "Mystery",
+            "fbi",
+            "based on tv series",
+            "hospital",
+            "extraterrestrial technology"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_961801",
         "tags": [
-            "Comedy",
-            "Drama"
+            "Drama",
+            "romcom",
+            "Comedy"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_135913",
@@ -400480,73 +400538,73 @@
             "Action"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_30442",
         "tags": [
-            "Male Protagonist",
-            "Primarily Child Cast",
             "Supernatural",
-            "Denpa",
-            "Psychological",
-            "Drama",
-            "Action",
-            "Philosophy",
-            "Urban",
-            "Yakuza",
-            "Orphan",
-            "Coming of Age",
             "Gangs",
-            "Seinen"
+            "Seinen",
+            "Male Protagonist",
+            "Coming of Age",
+            "Yakuza",
+            "Action",
+            "Denpa",
+            "Drama",
+            "Philosophy",
+            "Orphan",
+            "Primarily Child Cast",
+            "Psychological",
+            "Urban"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_126361",
         "tags": [
-            "Romance",
+            "Slice of Life",
+            "School",
+            "Seinen",
             "Isekai",
             "Fantasy",
-            "Politics",
+            "Reincarnation",
             "Butler",
-            "School",
             "Ojou-sama",
             "Magic",
-            "Slice of Life",
-            "Comedy",
+            "Romance",
+            "Politics",
             "Villainess",
-            "Reincarnation",
-            "Seinen"
+            "Comedy"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_112836",
         "tags": [
-            "Romance",
-            "Male Protagonist",
-            "Psychological",
             "Slice of Life",
+            "Male Protagonist",
+            "Full Color",
             "Drama",
             "Comedy",
-            "Full Color"
+            "Romance",
+            "Psychological"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_164592",
         "tags": [
-            "Romance",
             "Long Strip",
-            "Fantasy",
             "Full Color",
-            "Female Protagonist"
+            "Fantasy",
+            "Female Protagonist",
+            "Romance"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     }
 ]
