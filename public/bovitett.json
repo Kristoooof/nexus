@@ -400610,27 +400610,35 @@
     {
         "id": "tmdb_14181",
         "tags": [
-            "Crime",
             "Thriller",
-            "Drama"
+            "Drama",
+            "long island, new york",
+            "investment banker",
+            "finances",
+            "investment firm",
+            "admiring",
+            "candid",
+            "stockbroker",
+            "Crime"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_57784",
         "tags": [
             "Thriller",
-            "Drama"
+            "Drama",
+            "psychological thriller"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1845420",
         "tags": [],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_837389",
@@ -400640,33 +400648,42 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_641386",
         "tags": [
+            "adult animation",
             "Comedy",
             "Animation"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_953233",
         "tags": [
+            "man woman relationship",
+            "friendship",
+            "love",
+            "Comedy",
             "Romance",
-            "Comedy"
+            "mountain",
+            "female friendship",
+            "strong woman",
+            "highlander"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1644316",
         "tags": [
-            "Music"
+            "Music",
+            "bang dream 10th anniversary"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1596087",
@@ -400674,7 +400691,7 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1520972",
@@ -400682,25 +400699,34 @@
             "Comedy"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_254268",
         "tags": [
+            "grotesque",
+            "surrealism",
+            "stop motion",
+            "surreal",
             "Fantasy",
+            "Animation",
+            "european animation",
             "Horror",
-            "Animation"
+            "europe",
+            "mannequin"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1568607",
         "tags": [
-            "Drama"
+            "vilnius, lithuania",
+            "Drama",
+            "lithuanian"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_786455",
@@ -400708,34 +400734,45 @@
             "Documentary"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_13376",
         "tags": [
+            "hanukkah",
+            "drugs",
             "Comedy",
-            "Animation"
+            "Animation",
+            "holiday",
+            "beer",
+            "musical",
+            "basketball",
+            "whiskey"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_565330",
         "tags": [
+            "Thriller",
+            "speed",
             "Action",
-            "Thriller"
+            "short film",
+            "robot as menace",
+            "noise"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1493572",
         "tags": [
-            "Romance",
-            "Comedy"
+            "Comedy",
+            "Romance"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_265571",
@@ -400743,54 +400780,72 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1167199",
         "tags": [
+            "short film",
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_559064",
         "tags": [
-            "Thriller",
-            "Horror"
+            "Horror",
+            "Thriller"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_11395",
         "tags": [
+            "Drama",
+            "elves",
+            "chicago, illinois",
+            "Comedy",
             "Fantasy",
             "Family",
-            "Comedy",
-            "Drama"
+            "holiday",
+            "winter",
+            "santa claus",
+            "child custody",
+            "christmas tree"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_454626",
         "tags": [
-            "Action",
+            "duringcreditsstinger",
+            "san francisco, california",
+            "road trip",
+            "friendship",
+            "based on video game",
             "Comedy",
             "Science Fiction",
-            "Family"
+            "Family",
+            "Action",
+            "video game",
+            "cop"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_353842",
         "tags": [
-            "Documentary"
+            "salvador de bahia, brazil",
+            "racial issues",
+            "Documentary",
+            "woman director"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_502367",
@@ -400798,41 +400853,44 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_525668",
         "tags": [
-            "Romance",
+            "Drama",
             "Comedy",
-            "Drama"
+            "Romance"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1443435",
         "tags": [
-            "Crime",
+            "Drama",
             "Comedy",
-            "Drama"
+            "Crime",
+            "independent film"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_369506",
         "tags": [
-            "Drama"
+            "friendship",
+            "Drama",
+            "woman director"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_711544",
         "tags": [],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1580123",
@@ -400840,103 +400898,113 @@
             "Music"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1679755",
         "tags": [
-            "Action",
-            "Comedy"
+            "feature",
+            "Comedy",
+            "Action"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_119675",
         "tags": [
+            "Drama",
+            "celebrity",
+            "lgbt",
+            "in the closet",
+            "las vegas",
+            "based on novel or book",
             "Romance",
-            "Drama"
+            "based on memoir or autobiography",
+            "based on true story"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_278349",
         "tags": [
-            "Animation"
+            "super strength",
+            "Animation",
+            "gorilla"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_191509",
         "tags": [
             "Primarily Teen Cast",
-            "Male Protagonist",
-            "Ensemble Cast",
-            "Volleyball",
             "Revenge",
             "Drama",
+            "Volleyball",
             "School",
+            "Primarily Male Cast",
             "School Club",
+            "Male Protagonist",
             "Seinen",
             "Sports",
-            "Primarily Male Cast"
+            "Ensemble Cast"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_106775",
         "tags": [
-            "Fantasy",
-            "Female Protagonist",
-            "Foreign",
-            "Supernatural",
-            "Josei",
             "Drama",
-            "Urban Fantasy",
-            "Age Gap",
+            "Magic",
+            "Foreign",
             "School",
             "Witch",
-            "Magic"
+            "Supernatural",
+            "Fantasy",
+            "Josei",
+            "Female Protagonist",
+            "Urban Fantasy",
+            "Age Gap"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_108427",
         "tags": [
-            "Primarily Adult Cast",
-            "Demons",
-            "Male Protagonist",
-            "Foreign",
-            "Supernatural",
-            "Action",
             "Drama",
-            "Anti-Hero",
+            "Foreign",
             "Primarily Male Cast",
-            "Horror"
+            "Supernatural",
+            "Anti-Hero",
+            "Horror",
+            "Male Protagonist",
+            "Primarily Adult Cast",
+            "Action",
+            "Demons"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_86641",
         "tags": [
-            "Primarily Adult Cast",
+            "Politics",
+            "Gore",
+            "Drama",
             "War",
             "Female Protagonist",
             "Tanks",
-            "Action",
             "Military",
-            "Gore",
-            "Drama",
             "Seinen",
-            "Politics",
+            "Primarily Adult Cast",
+            "Action",
             "Guns"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     }
 ]
