@@ -402642,56 +402642,77 @@
     {
         "id": "tmdb_516729",
         "tags": [
-            "Comedy",
+            "aunt nephew relationship",
+            "bear",
+            "rescue",
+            "united kingdom",
             "Family",
-            "Adventure"
+            "Comedy",
+            "sequel",
+            "Adventure",
+            "based on children's book",
+            "peru"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_568320",
         "tags": [
+            "velocidade",
+            "police",
+            "south korea",
+            "action",
             "Crime",
-            "Action"
+            "Action",
+            "carros"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_758891",
         "tags": [
             "Drama",
-            "Comedy",
-            "Fantasy"
+            "Fantasy",
+            "time travel",
+            "family",
+            "Comedy"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_21210",
         "tags": [
+            "terrorist bombing",
             "Drama",
+            "love at first sight",
+            "terrorist attack",
+            "love",
+            "sexuality",
+            "bomb",
+            "terrorism",
             "Romance"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1798736",
         "tags": [],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_96664",
         "tags": [
+            "Crime",
             "Thriller",
-            "Mystery",
-            "Crime"
+            "Mystery"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1876513",
@@ -402699,26 +402720,34 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_40037",
         "tags": [
             "Thriller",
-            "Horror"
+            "conjoined twins",
+            "snuff",
+            "talk show",
+            "plot twist",
+            "rape",
+            "Horror",
+            "japanese slasher",
+            "japan"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_72490",
         "tags": [
             "Drama",
             "Thriller",
-            "Mystery"
+            "Mystery",
+            "detective"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_13125",
@@ -402727,95 +402756,129 @@
             "Action"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_729552",
         "tags": [],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1538497",
         "tags": [
-            "Adventure",
-            "Fantasy",
-            "Comedy",
+            "teenage girl",
+            "mother daughter relationship",
+            "magic",
+            "coming of age",
             "Family",
-            "Animation"
+            "Comedy",
+            "Fantasy",
+            "Animation",
+            "wonder",
+            "Adventure",
+            "witch",
+            "3d animation"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1101383",
         "tags": [
-            "Thriller",
             "Mystery",
-            "Science Fiction"
+            "wormhole",
+            "Thriller",
+            "family relationships",
+            "giant snake",
+            "survival",
+            "time travel",
+            "Science Fiction",
+            "teleportation",
+            "suburbia"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_10288",
         "tags": [
-            "Comedy",
+            "spoof",
+            "dark comedy",
+            "satire",
+            "black humor",
             "Drama",
+            "Comedy",
+            "zombie",
+            "gore",
+            "decapitation",
             "Romance",
             "Horror"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_31347",
         "tags": [
-            "Romance",
+            "sixth grader",
+            "elementary school",
+            "magic",
+            "Fantasy",
             "Animation",
             "Adventure",
-            "Fantasy"
+            "romance",
+            "Romance",
+            "shoujo",
+            "card",
+            "japan"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_623135",
         "tags": [
+            "south korea",
+            "seoul, south korea",
+            "father son relationship",
+            "Drama",
+            "home",
             "Comedy",
-            "Drama"
+            "disaster"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_219887",
         "tags": [
-            "Adventure",
             "Science Fiction",
+            "Adventure",
             "Action"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1770836",
         "tags": [
             "Drama",
-            "Romance",
-            "Crime"
+            "Crime",
+            "Romance"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_151512",
         "tags": [
             "Drama",
-            "Romance"
+            "Romance",
+            "thai"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1531435",
@@ -402823,7 +402886,7 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_87375",
@@ -402832,25 +402895,33 @@
             "Simulator"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_1347",
         "tags": [
-            "Shooter"
+            "Shooter",
+            "comics"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_423053",
         "tags": [
             "Indie",
-            "Adventure",
+            "accessibility options",
+            "ai-generated translations",
             "Strategy",
+            "steam achievements",
+            "custom volume controls",
+            "Adventure",
+            "playable without timed input",
+            "save anytime",
+            "stereo sound",
             "Simulator"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     }
 ]
