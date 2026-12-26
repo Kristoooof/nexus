@@ -171817,6 +171817,232 @@
         "done": true
     },
     {
+        "id": "tmdb_1619903",
+        "tags": [
+            "unicorn",
+            "Animation",
+            "Fantasy",
+            "based on children's book",
+            "Family"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "tmdb_38015",
+        "tags": [
+            "based on comic",
+            "based on manhwa",
+            "gambler",
+            "gambling",
+            "Crime",
+            "Comedy"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "tmdb_1481651",
+        "tags": [
+            "female friendship",
+            "small community",
+            "based on novel or book",
+            "motherhood",
+            "melodrama",
+            "sexual assault",
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_604512",
+        "tags": [
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_1725128",
+        "tags": [
+            "Comedy",
+            "Family"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "tmdb_1539818",
+        "tags": [],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "tmdb_1439881",
+        "tags": [
+            "cave",
+            "missing",
+            "Science Fiction",
+            "missing son",
+            "Horror",
+            "Thriller",
+            "couple",
+            "Drama",
+            "mysterious disappearance"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_16138",
+        "tags": [
+            "vietnam war",
+            "vietnam",
+            "History",
+            "korean army",
+            "tombstone",
+            "Horror",
+            "soldier",
+            "Action"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "tmdb_10283",
+        "tags": [
+            "boat",
+            "new jersey",
+            "new york city",
+            "mask",
+            "psychopath",
+            "sadism",
+            "Horror",
+            "high school"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "tmdb_1828753",
+        "tags": [
+            "isolation",
+            "society",
+            "berlin, germany",
+            "TV Movie",
+            "Documentary",
+            "technology",
+            "germany",
+            "france",
+            "london, england"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "tmdb_24786",
+        "tags": [
+            "Romance",
+            "1940s",
+            "post world war ii",
+            "prisoner of war",
+            "War",
+            "soviet union",
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_1812274",
+        "tags": [
+            "italian",
+            "hand grenade",
+            "Adventure",
+            "italy",
+            "world war i",
+            "sports",
+            "Documentary",
+            "mountain",
+            "Drama",
+            "grenade"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "tmdb_38684",
+        "tags": [
+            "love",
+            "rural area",
+            "friendship",
+            "Romance",
+            "painting",
+            "man woman relationship",
+            "prayer",
+            "Drama",
+            "smoking"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_1789293",
+        "tags": [
+            "crowdfunding party",
+            "feature documentary",
+            "student film",
+            "Documentary",
+            "crowdfunded film",
+            "Comedy"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "tmdb_951752",
+        "tags": [
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": true
+    },
+    {
+        "id": "tmdb_2487",
+        "tags": [
+            "japan",
+            "rape and revenge",
+            "meiji period",
+            "revenge",
+            "assassin",
+            "based on manga",
+            "blood bath",
+            "Crime",
+            "Drama",
+            "Action"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "tmdb_64688",
+        "tags": [
+            "investigation",
+            "parody",
+            "nerd",
+            "jock",
+            "male friendship",
+            "drug dealer",
+            "Crime",
+            "Comedy",
+            "high school",
+            "Action"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
         "id": "igdb_863",
         "tags": [
             "Simulator",
@@ -237536,6 +237762,29 @@
             "gacha system",
             "Tactical",
             "Strategy"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "igdb_24938",
+        "tags": [
+            "misrepresentative box art",
+            "Strategy",
+            "tactical turn-based combat",
+            "Turn-based strategy (TBS)",
+            "turn-based"
+        ],
+        "pacing": "Közepes",
+        "done": true
+    },
+    {
+        "id": "igdb_307145",
+        "tags": [
+            "Puzzle",
+            "Visual Novel",
+            "Adventure",
+            "Point-and-click"
         ],
         "pacing": "Gyors",
         "done": true
@@ -310065,6 +310314,40 @@
             "Demons",
             "Tragedy",
             "Elf"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "anilist_206874",
+        "tags": [
+            "Isekai",
+            "Amnesia",
+            "Supernatural",
+            "Foreign",
+            "Male Protagonist",
+            "Fantasy",
+            "Mystery",
+            "Primarily Adult Cast",
+            "Thriller",
+            "Drama",
+            "Action"
+        ],
+        "pacing": "Gyors",
+        "done": true
+    },
+    {
+        "id": "anilist_208766",
+        "tags": [
+            "Coming of Age",
+            "Fashion",
+            "Female Protagonist",
+            "Male Protagonist",
+            "Makeup",
+            "Shounen",
+            "Modeling",
+            "Slice of Life",
+            "Heterosexual"
         ],
         "pacing": "Gyors",
         "done": true
@@ -402357,286 +402640,217 @@
         "done": true
     },
     {
-        "id": "tmdb_1619903",
-        "tags": [
-            "unicorn",
-            "Animation",
-            "Fantasy",
-            "based on children's book",
-            "Family"
-        ],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "tmdb_38015",
-        "tags": [
-            "based on comic",
-            "based on manhwa",
-            "gambler",
-            "gambling",
-            "Crime",
-            "Comedy"
-        ],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "tmdb_1481651",
-        "tags": [
-            "female friendship",
-            "small community",
-            "based on novel or book",
-            "motherhood",
-            "melodrama",
-            "sexual assault",
-            "Drama"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_604512",
-        "tags": [
-            "Drama"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_1725128",
+        "id": "tmdb_516729",
         "tags": [
             "Comedy",
-            "Family"
+            "Family",
+            "Adventure"
         ],
-        "pacing": "Közepes",
-        "done": true
+        "pacing": "Gyors",
+        "done": false
     },
     {
-        "id": "tmdb_1539818",
+        "id": "tmdb_568320",
+        "tags": [
+            "Crime",
+            "Action"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_758891",
+        "tags": [
+            "Drama",
+            "Comedy",
+            "Fantasy"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_21210",
+        "tags": [
+            "Drama",
+            "Romance"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1798736",
         "tags": [],
         "pacing": "Közepes",
-        "done": true
+        "done": false
     },
     {
-        "id": "tmdb_1439881",
+        "id": "tmdb_96664",
         "tags": [
-            "cave",
-            "missing",
-            "Science Fiction",
-            "missing son",
-            "Horror",
             "Thriller",
-            "couple",
-            "Drama",
-            "mysterious disappearance"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_16138",
-        "tags": [
-            "vietnam war",
-            "vietnam",
-            "History",
-            "korean army",
-            "tombstone",
-            "Horror",
-            "soldier",
-            "Action"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
-        "id": "tmdb_10283",
-        "tags": [
-            "boat",
-            "new jersey",
-            "new york city",
-            "mask",
-            "psychopath",
-            "sadism",
-            "Horror",
-            "high school"
-        ],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "tmdb_1828753",
-        "tags": [
-            "isolation",
-            "society",
-            "berlin, germany",
-            "TV Movie",
-            "Documentary",
-            "technology",
-            "germany",
-            "france",
-            "london, england"
-        ],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "tmdb_24786",
-        "tags": [
-            "Romance",
-            "1940s",
-            "post world war ii",
-            "prisoner of war",
-            "War",
-            "soviet union",
-            "Drama"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_1812274",
-        "tags": [
-            "italian",
-            "hand grenade",
-            "Adventure",
-            "italy",
-            "world war i",
-            "sports",
-            "Documentary",
-            "mountain",
-            "Drama",
-            "grenade"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
-        "id": "tmdb_38684",
-        "tags": [
-            "love",
-            "rural area",
-            "friendship",
-            "Romance",
-            "painting",
-            "man woman relationship",
-            "prayer",
-            "Drama",
-            "smoking"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_1789293",
-        "tags": [
-            "crowdfunding party",
-            "feature documentary",
-            "student film",
-            "Documentary",
-            "crowdfunded film",
-            "Comedy"
-        ],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "tmdb_951752",
-        "tags": [
-            "Drama"
-        ],
-        "pacing": "Lassú",
-        "done": true
-    },
-    {
-        "id": "tmdb_2487",
-        "tags": [
-            "japan",
-            "rape and revenge",
-            "meiji period",
-            "revenge",
-            "assassin",
-            "based on manga",
-            "blood bath",
-            "Crime",
-            "Drama",
-            "Action"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
-        "id": "tmdb_64688",
-        "tags": [
-            "investigation",
-            "parody",
-            "nerd",
-            "jock",
-            "male friendship",
-            "drug dealer",
-            "Crime",
-            "Comedy",
-            "high school",
-            "Action"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
-        "id": "igdb_24938",
-        "tags": [
-            "misrepresentative box art",
-            "Strategy",
-            "tactical turn-based combat",
-            "Turn-based strategy (TBS)",
-            "turn-based"
-        ],
-        "pacing": "Közepes",
-        "done": true
-    },
-    {
-        "id": "igdb_307145",
-        "tags": [
-            "Puzzle",
-            "Visual Novel",
-            "Adventure",
-            "Point-and-click"
-        ],
-        "pacing": "Gyors",
-        "done": true
-    },
-    {
-        "id": "anilist_206874",
-        "tags": [
-            "Isekai",
-            "Amnesia",
-            "Supernatural",
-            "Foreign",
-            "Male Protagonist",
-            "Fantasy",
             "Mystery",
-            "Primarily Adult Cast",
+            "Crime"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_1876513",
+        "tags": [
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_40037",
+        "tags": [
             "Thriller",
+            "Horror"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_72490",
+        "tags": [
+            "Drama",
+            "Thriller",
+            "Mystery"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_13125",
+        "tags": [
             "Drama",
             "Action"
         ],
         "pacing": "Gyors",
-        "done": true
+        "done": false
     },
     {
-        "id": "anilist_208766",
+        "id": "tmdb_729552",
+        "tags": [],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_1538497",
         "tags": [
-            "Coming of Age",
-            "Fashion",
-            "Female Protagonist",
-            "Male Protagonist",
-            "Makeup",
-            "Shounen",
-            "Modeling",
-            "Slice of Life",
-            "Heterosexual"
+            "Adventure",
+            "Fantasy",
+            "Comedy",
+            "Family",
+            "Animation"
         ],
         "pacing": "Gyors",
-        "done": true
+        "done": false
+    },
+    {
+        "id": "tmdb_1101383",
+        "tags": [
+            "Thriller",
+            "Mystery",
+            "Science Fiction"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_10288",
+        "tags": [
+            "Comedy",
+            "Drama",
+            "Romance",
+            "Horror"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_31347",
+        "tags": [
+            "Romance",
+            "Animation",
+            "Adventure",
+            "Fantasy"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_623135",
+        "tags": [
+            "Comedy",
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_219887",
+        "tags": [
+            "Adventure",
+            "Science Fiction",
+            "Action"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_1770836",
+        "tags": [
+            "Drama",
+            "Romance",
+            "Crime"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_151512",
+        "tags": [
+            "Drama",
+            "Romance"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1531435",
+        "tags": [
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "igdb_87375",
+        "tags": [
+            "Role-playing (RPG)",
+            "Simulator"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "igdb_1347",
+        "tags": [
+            "Shooter"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "igdb_423053",
+        "tags": [
+            "Indie",
+            "Adventure",
+            "Strategy",
+            "Simulator"
+        ],
+        "pacing": "Gyors",
+        "done": false
     }
 ]
