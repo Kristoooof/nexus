@@ -82961,5 +82961,39 @@
         "score": 80.42990116111697,
         "age_rating": "12+",
         "cover_nsfw": false
+    },
+    {
+        "id": "igdb_24938",
+        "title_en": "Worms: Reinforcements",
+        "title_hu": "",
+        "type": "jatek",
+        "genres": [
+            "Strategy",
+            "Turn-based strategy (TBS)"
+        ],
+        "description": "Worms: Reinforcements is an expansion for the DOS version of Worms released in 1995.\n\nIt includes some modifications to the gameplay, such as the ability to choose the worm the player wants to use each turn, as well as additional levels and multiplayer support. It also allows the creation and the use of custom levels and speech packs.",
+        "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xqq.jpg",
+        "date": "1995-12-31",
+        "score": 81.61290322580646,
+        "age_rating": "12+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "igdb_307145",
+        "title_en": "Ace Attorney Investigations 2: Prosecutor's Gambit",
+        "title_hu": "",
+        "type": "jatek",
+        "genres": [
+            "Point-and-click",
+            "Puzzle",
+            "Adventure",
+            "Visual Novel"
+        ],
+        "description": "Prosecutor's Gambit is the second of Edgeworth's solo outings. Featuring new characters and the new \"Mind Chess\" gameplay mechanic, this title also expands on the crime scene re-creation gameplay mechanic introduced in the first entry. With his right to investigate crimes stripped from him, Edgeworth is left wondering if he should continue to pursue the truth as a prosecutor or as a defense attorney. Just what will his ultimate answer be...?",
+        "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob7ub.jpg",
+        "date": "2024-09-06",
+        "score": 94.9201385010611,
+        "age_rating": "12+",
+        "cover_nsfw": false
     }
 ]
