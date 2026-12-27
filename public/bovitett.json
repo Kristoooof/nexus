@@ -403288,36 +403288,57 @@
             "Comedy"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_45035",
         "tags": [
-            "Thriller",
             "History",
-            "Drama"
+            "palace",
+            "friendship",
+            "Thriller",
+            "clown",
+            "Drama",
+            "gambling",
+            "jealousy",
+            "based on play or musical",
+            "suicide attempt"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_399019",
         "tags": [
-            "Drama"
+            "virginia",
+            "period drama",
+            "american civil war",
+            "based on novel or book",
+            "union soldier",
+            "sexual tension",
+            "Drama",
+            "remake"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_13285",
         "tags": [
+            "female protagonist",
             "Animation",
-            "Adventure",
+            "Fantasy",
+            "magic",
+            "based on toy",
+            "fairy",
+            "3d animation",
+            "mermaid",
+            "magic land",
             "Family",
-            "Fantasy"
+            "Adventure"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1645761",
@@ -403325,57 +403346,79 @@
             "Animation"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_25649",
         "tags": [
+            "eroticism",
+            "prostitution",
+            "brothel",
+            "two-way mirror",
             "Thriller",
-            "Romance",
-            "Drama"
+            "Drama",
+            "Romance"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_362102",
         "tags": [
             "Animation",
-            "Fantasy"
+            "Fantasy",
+            "cult propaganda"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1663937",
         "tags": [
+            "female protagonist",
+            "time travel",
             "Animation",
+            "hero",
+            "Comedy",
+            "superhero",
+            "fairy",
             "Action",
-            "Adventure",
+            "detective",
             "Family",
-            "Comedy"
+            "villain",
+            "Adventure"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_938008",
         "tags": [
-            "Thriller",
             "Action",
+            "based on novel or book",
+            "Thriller",
+            "kidnapping",
+            "assassin",
             "Crime"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_378",
         "tags": [
+            "family relationships",
             "Comedy",
+            "robbery",
+            "supermarket",
+            "pregnancy",
+            "satire",
+            "arizona",
+            "baby",
             "Crime"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_39195",
@@ -403384,69 +403427,108 @@
             "Horror"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1492317",
-        "tags": [],
+        "tags": [
+            "girlhood"
+        ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_2977",
         "tags": [
+            "judge",
+            "future",
+            "country life",
+            "new love",
+            "england",
+            "Drama",
+            "empowerment",
             "Romance",
-            "Drama"
+            "letter"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_73861",
         "tags": [
-            "Thriller",
+            "suicide",
             "Horror",
+            "pedophilia",
+            "Thriller",
+            "sexual abuse",
+            "pornography",
+            "rape",
+            "mask",
+            "sadism",
             "Crime"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_498934",
         "tags": [
+            "revenge",
+            "Horror",
+            "bullying",
+            "fire",
+            "conflagration",
             "Thriller",
+            "girl",
+            "blood revenge",
             "Drama",
-            "Horror"
+            "based on manga"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_29452",
         "tags": [
+            "japan",
+            "dual identity",
+            "japanese new wave",
+            "based on novel or book",
             "Science Fiction",
-            "Drama"
+            "Drama",
+            "identity crisis",
+            "black and white",
+            "mask"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_205330",
         "tags": [
+            "Science Fiction",
+            "anime",
             "Animation",
-            "Science Fiction"
+            "mecha"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1829",
         "tags": [
+            "one-sided love",
             "History",
-            "Drama"
+            "women's sexual identity",
+            "insanity",
+            "based on novel or book",
+            "Drama",
+            "lovesickness",
+            "hypnosis",
+            "love letter"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1817753",
@@ -403454,27 +403536,38 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_10653",
         "tags": [
+            "subway",
+            "adultery",
+            "Comedy",
+            "married couple",
+            "neighbor",
+            "marriage contract",
+            "writer",
             "Romance",
-            "Comedy"
+            "husband wife relationship"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_134126",
         "tags": [
-            "Thriller",
+            "revenge",
+            "singer",
+            "organized crime",
             "Action",
+            "Thriller",
+            "guilt",
             "Drama",
             "Crime"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_20871",
@@ -403484,49 +403577,69 @@
             "Crime"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_58704",
         "tags": [
+            "tales of my mother goose",
             "Animation",
+            "Comedy",
             "Action",
-            "Adventure",
             "Family",
-            "Comedy"
+            "anime",
+            "perrault",
+            "Adventure"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_11503",
         "tags": [
+            "nightmare",
+            "Horror",
+            "superstition",
+            "cemetery",
+            "boston, massachusetts",
+            "voodoo",
+            "based on novel or book",
             "Thriller",
-            "Horror"
+            "poison"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_30368",
         "tags": [
-            "Thriller",
-            "Drama",
+            "post war japan",
             "Mystery",
+            "tokyo, japan",
+            "detective",
+            "Thriller",
+            "gun",
+            "Drama",
+            "film noir",
+            "black and white",
+            "heatwave",
             "Crime"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_48844",
         "tags": [
-            "Adventure",
+            "Fantasy",
+            "christmas",
+            "santa claus",
+            "dog",
             "Family",
-            "Fantasy"
+            "Adventure"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1858642",
@@ -403534,26 +403647,29 @@
             "Fantasy"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1355228",
         "tags": [
-            "Thriller",
             "Action",
-            "Drama"
+            "Drama",
+            "hindi",
+            "Thriller"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_425072",
         "tags": [
+            "rape revenge",
+            "Horror",
             "Drama",
-            "Horror"
+            "gore"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1257147",
@@ -403561,89 +403677,101 @@
             "Comedy"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1499546",
         "tags": [
-            "Romance",
+            "based on short story",
+            "Comedy",
+            "family",
+            "love",
+            "relationships",
             "Drama",
-            "Comedy"
+            "Romance"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_572164",
         "tags": [
+            "birthday party",
+            "survival",
+            "Comedy",
             "Action",
-            "Comedy"
+            "disaster",
+            "escape",
+            "poison gas"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1167561",
         "tags": [
-            "Drama"
+            "love",
+            "Drama",
+            "relationship",
+            "sao paulo, brazil"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_136994",
         "tags": [
-            "Romance",
+            "Heterosexual",
+            "Slice of Life",
             "Fake Relationship",
             "Hikikomori",
+            "Drama",
+            "Psychological",
             "Male Protagonist",
             "Primarily Adult Cast",
-            "Drama",
-            "Heterosexual",
-            "Psychological",
-            "Slice of Life"
+            "Romance"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_208411",
         "tags": [
-            "Romance",
-            "Maids",
-            "Long Strip",
-            "Royal Affairs",
             "Fantasy",
             "Comedy",
-            "Full Color"
+            "Full Color",
+            "Royal Affairs",
+            "Maids",
+            "Long Strip",
+            "Romance"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_213443",
         "tags": [
             "Supernatural",
-            "Economics",
-            "Long Strip",
             "Super Power",
-            "Male Protagonist",
+            "Full Color",
             "Drama",
-            "Full Color"
+            "Male Protagonist",
+            "Long Strip",
+            "Economics"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_186688",
         "tags": [
-            "Parenthood",
             "Fantasy",
-            "Drama",
+            "Slice of Life",
+            "Parenthood",
             "Full Color",
-            "Slice of Life"
+            "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     }
 ]
