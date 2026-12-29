@@ -405125,94 +405125,142 @@
     {
         "id": "tmdb_1477319",
         "tags": [
+            "sequel",
+            "Romance",
             "Drama",
-            "Romance"
+            "based on novel or book"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_567598",
         "tags": [
+            "wealthy",
             "Comedy",
+            "greece",
+            "monaco",
+            "money",
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1244953",
         "tags": [
+            "Horror",
+            "celebrity pressure",
+            "pregnant",
             "Thriller",
-            "Horror"
+            "trapped in a house"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1020969",
         "tags": [
-            "Adventure",
+            "teddy bear",
             "Fantasy",
-            "Family"
+            "christmas",
+            "Family",
+            "woman director",
+            "Adventure"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_11185",
         "tags": [
+            "witness",
+            "suspicion of murder",
+            "slapstick comedy",
+            "Crime",
             "Comedy",
-            "Crime"
+            "blindness and impaired vision",
+            "villainess",
+            "friendship",
+            "deaf"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1433330",
         "tags": [
+            "anniversary",
             "Comedy",
             "Music"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_9443",
         "tags": [
+            "underdog",
+            "missionary",
+            "olympic games",
+            "patriotism",
+            "sports",
+            "jewry",
             "History",
-            "Drama"
+            "Drama",
+            "scotland"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_421467",
         "tags": [
-            "Science Fiction",
+            "cold war",
+            "brother",
+            "Action",
+            "giant monster",
             "Horror",
-            "Action"
+            "Science Fiction",
+            "pop music",
+            "reporter",
+            "cover-up",
+            "soviet union"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1813386",
         "tags": [
+            "family",
             "Comedy",
+            "internet culture",
+            "mother",
+            "dark comedy",
+            "social media",
+            "kid",
+            "thought provoking",
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_617882",
         "tags": [
-            "Drama",
-            "Romance"
+            "remake",
+            "female friendship",
+            "childhood friends",
+            "difficult childhood",
+            "Romance",
+            "friendship",
+            "soulmates",
+            "romance",
+            "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1727033",
@@ -405220,85 +405268,120 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_316152",
         "tags": [
-            "History",
-            "Drama",
+            "ku klux klan",
+            "revolt",
             "Action",
-            "War"
+            "period drama",
+            "confederate",
+            "History",
+            "War",
+            "slavery",
+            "resistance fighter",
+            "based on true story",
+            "Drama"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_45380",
         "tags": [
-            "Comedy",
-            "Action"
+            "Action",
+            "Comedy"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_384680",
         "tags": [
+            "assignment",
+            "new mexico",
+            "widow",
+            "native american",
+            "chief",
             "History",
-            "Drama",
+            "montana",
+            "grief",
+            "Western",
             "Adventure",
-            "Western"
+            "Drama"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_749274",
         "tags": [
-            "Drama",
-            "Western"
+            "neo-western",
+            "animal whisperer",
+            "apathetic",
+            "1970s",
+            "mexico",
+            "based on novel or book",
+            "Western",
+            "kidnapping",
+            "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1599181",
         "tags": [
+            "time machine",
+            "time travel",
+            "library",
+            "reading",
+            "Mystery",
             "Science Fiction",
-            "Mystery"
+            "obsession",
+            "new york city",
+            "research"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_438679",
         "tags": [
-            "Role-playing (RPG)",
             "Simulator",
-            "Indie"
+            "housing",
+            "guild",
+            "street fighting",
+            "Role-playing (RPG)",
+            "minigame",
+            "fishing",
+            "Indie",
+            "dungeons",
+            "free-to-play"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_1471",
         "tags": [
-            "Primarily Adult Cast",
-            "Cars",
-            "Assassins",
-            "Shounen",
-            "Slapstick",
             "Crime",
-            "Police",
-            "Guns",
-            "Mystery",
-            "Mafia",
             "Comedy",
-            "Episodic"
+            "Cars",
+            "Primarily Adult Cast",
+            "Police",
+            "Episodic",
+            "Shounen",
+            "Mystery",
+            "Assassins",
+            "Slapstick",
+            "Guns",
+            "Mafia"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_169978",
@@ -405307,62 +405390,62 @@
             "Female Protagonist",
             "Romance",
             "Femdom",
-            "Psychological",
-            "Male Protagonist",
-            "Seinen",
             "Heterosexual",
-            "Urban"
+            "Male Protagonist",
+            "Psychological",
+            "Urban",
+            "Seinen"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_203425",
         "tags": [
+            "Revenge",
+            "Royal Affairs",
             "Fantasy",
+            "Full Color",
+            "Long Strip",
             "Female Protagonist",
             "Romance",
-            "Revenge",
-            "Full Color",
-            "Royal Affairs",
-            "Heterosexual",
-            "Long Strip"
+            "Heterosexual"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_219549",
         "tags": [
-            "Fantasy",
-            "Dystopian",
-            "Cyborg",
-            "Cyberpunk",
-            "Sci-Fi",
             "Revenge",
-            "Full Color",
-            "Male Protagonist",
-            "Survival",
+            "Fantasy",
+            "Cyborg",
             "Swordplay",
+            "Full Color",
+            "Long Strip",
             "Action",
-            "Long Strip"
+            "Sci-Fi",
+            "Male Protagonist",
+            "Dystopian",
+            "Survival",
+            "Cyberpunk"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_155462",
         "tags": [
             "Fantasy",
-            "Drama",
+            "Time Manipulation",
+            "Full Color",
             "Female Protagonist",
             "Romance",
-            "Full Color",
             "Disability",
             "Heterosexual",
-            "Time Manipulation"
+            "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     }
 ]
