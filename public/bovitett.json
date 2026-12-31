@@ -406559,46 +406559,75 @@
     {
         "id": "tmdb_15417",
         "tags": [
+            "martial arts",
+            "bare knuckle boxing",
+            "Comedy",
+            "fishing",
+            "fight",
             "Action",
+            "camping",
             "Adventure",
-            "Comedy"
+            "overweight",
+            "waitress"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1142889",
         "tags": [
-            "Thriller"
+            "Thriller",
+            "south african",
+            "social thriller",
+            "thriller"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_44754",
         "tags": [
-            "Drama"
+            "Drama",
+            "investigation",
+            "witness",
+            "opera",
+            "police",
+            "new york city",
+            "bus",
+            "truth"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1419053",
         "tags": [
+            "futuristic society",
             "Romance",
+            "love story",
+            "interspecies romance",
+            "mermaid",
+            "Fantasy",
+            "marriage proposal",
             "Animation",
-            "Fantasy"
+            "princess",
+            "anime"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1322147",
         "tags": [
-            "Documentary"
+            "mountaineering",
+            "Documentary",
+            "mountains",
+            "climbing pioneers",
+            "climbing history",
+            "climbing"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1318933",
@@ -406607,17 +406636,18 @@
             "Documentary"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_91655",
         "tags": [
+            "Crime",
             "Drama",
             "Action",
-            "Crime"
+            "police chase"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_319808",
@@ -406625,59 +406655,91 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_983",
         "tags": [
             "Drama",
-            "Adventure"
+            "gold",
+            "robbery",
+            "treasure",
+            "freemason",
+            "cheating",
+            "Adventure",
+            "journalist",
+            "coronation"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_12487",
         "tags": [
             "Crime",
-            "Thriller",
-            "Horror",
+            "Drama",
+            "mission of murder",
+            "nightmare",
+            "yakuza",
             "Comedy",
+            "Horror",
+            "anarchic comedy",
+            "gangster",
+            "gokudo",
             "Mystery",
-            "Drama"
+            "Thriller",
+            "disappearance"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_85311",
         "tags": [
-            "Action",
-            "Adventure",
+            "mecha",
+            "super robot",
             "Science Fiction",
-            "Animation"
+            "Action",
+            "Animation",
+            "anime",
+            "Adventure",
+            "mazinger"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_11657",
         "tags": [
-            "Drama",
+            "paris, france",
             "Crime",
-            "Thriller"
+            "Drama",
+            "corruption",
+            "police",
+            "pimp",
+            "prison",
+            "Thriller",
+            "escape",
+            "ex-cop"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_11770",
         "tags": [
-            "Action",
+            "martial arts",
+            "kung fu",
             "Comedy",
-            "Fantasy"
+            "shaolin",
+            "Fantasy",
+            "sports",
+            "champion",
+            "Action",
+            "stadium",
+            "steel helmet"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     }
 ]
