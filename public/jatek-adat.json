@@ -83180,5 +83180,39 @@
         "score": 95.08996133005687,
         "age_rating": "16+",
         "cover_nsfw": false
+    },
+    {
+        "id": "igdb_284920",
+        "title_en": "Resident Evil 4: Gold Edition",
+        "title_hu": "",
+        "type": "jatek",
+        "genres": [
+            "Shooter",
+            "Puzzle",
+            "Adventure"
+        ],
+        "description": "The Gold Edition includes the main game, the additional story mode Separate Ways, as well as the Extra DLC Pack, and is available February 9, 2024!",
+        "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocveq.jpg",
+        "date": "2024-02-09",
+        "score": 88.72021586015936,
+        "age_rating": "16+",
+        "cover_nsfw": false
+    },
+    {
+        "id": "igdb_68284",
+        "title_en": "Zone of The Enders: The 2nd Runner Mars",
+        "title_hu": "",
+        "type": "jatek",
+        "genres": [
+            "Shooter",
+            "Simulator",
+            "Hack and slash/Beat 'em up"
+        ],
+        "description": "Relive the experience Zone of The Enders: The 2nd Runner M∀RS as a full-length remaster of the classic fast-paced 3D robot action game, recreated in VR, native 4K and in full surround sound. Enter Jehuty’s cockpit and fly through martian skies!",
+        "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3od1.jpg",
+        "date": "2018-09-04",
+        "score": 80.95230897319811,
+        "age_rating": "16+",
+        "cover_nsfw": false
     }
 ]
