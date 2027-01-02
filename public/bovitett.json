@@ -175345,45 +175345,66 @@
         "id": "tmdb_669444",
         "tags": [],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_520663",
         "tags": [
+            "based on novel or book",
+            "Crime",
+            "new york city",
             "Mystery",
-            "Thriller",
-            "Crime"
+            "murder",
+            "neighbor",
+            "car accident",
+            "wine",
+            "agoraphobia",
+            "Thriller"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_67748",
         "tags": [
             "Drama",
-            "Crime"
+            "Crime",
+            "family relationships",
+            "suspicion",
+            "serial killer",
+            "rural area",
+            "vandalism",
+            "pot smoking",
+            "brother"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_864101",
         "tags": [
-            "Science Fiction",
             "Drama",
-            "Adventure"
+            "Adventure",
+            "Science Fiction"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_783675",
         "tags": [
             "Drama",
-            "Animation"
+            "basketball",
+            "rivalry",
+            "high school sports",
+            "romance",
+            "competition",
+            "Animation",
+            "high school",
+            "tournament"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_212259",
@@ -175391,142 +175412,213 @@
             "Documentary"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_399173",
         "tags": [
             "Action",
-            "Thriller",
-            "Crime"
+            "Crime",
+            "revenge",
+            "assassin",
+            "sex change",
+            "gangster",
+            "mad surgeon",
+            "Thriller"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1021848",
         "tags": [
-            "Drama"
+            "Drama",
+            "autonomy",
+            "dementia",
+            "consent"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_465136",
         "tags": [
-            "Romance",
-            "Fantasy"
+            "based on novel or book",
+            "body switch",
+            "based on young adult novel",
+            "Fantasy",
+            "transformation",
+            "Romance"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_642538",
         "tags": [
-            "Animation",
-            "Fantasy",
             "Drama",
+            "based on novel or book",
+            "period drama",
             "History",
-            "Music"
+            "classic cartoon",
+            "Music",
+            "musical",
+            "Fantasy",
+            "Animation",
+            "anime",
+            "historical",
+            "japan"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_14215",
         "tags": [
             "Drama",
-            "Thriller"
+            "lie",
+            "australia",
+            "chase",
+            "shotgun",
+            "hostage",
+            "robbery",
+            "Thriller",
+            "seduction"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_162095",
         "tags": [
-            "Animation",
+            "Family",
             "Adventure",
-            "Science Fiction",
             "Fantasy",
-            "Family"
+            "Science Fiction",
+            "Animation",
+            "anime"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1088602",
         "tags": [
             "Romance",
-            "Drama"
+            "Drama",
+            "b-grade"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_32015",
         "tags": [
-            "Drama"
+            "Drama",
+            "cuba",
+            "propaganda",
+            "police",
+            "peace",
+            "rebellion",
+            "peasant",
+            "surrealism"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1559980",
         "tags": [
-            "Music",
             "Drama",
-            "Family"
+            "holiday",
+            "community",
+            "Family",
+            "faith",
+            "Music",
+            "hope",
+            "tradition",
+            "redemption",
+            "miracle"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_146724",
         "tags": [
-            "Romance",
+            "paramedic",
             "Drama",
-            "Comedy"
+            "rescue mission",
+            "brain tumor",
+            "trauma",
+            "doctor",
+            "Comedy",
+            "widower",
+            "Romance",
+            "firefighter"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_3115",
         "tags": [
-            "Science Fiction",
+            "terrorism",
             "Action",
-            "Fantasy"
+            "secret organization",
+            "moth",
+            "Fantasy",
+            "Science Fiction",
+            "explosion",
+            "sequel",
+            "giant monster",
+            "nuclear missile"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_346646",
         "tags": [
             "Action",
-            "Thriller",
             "Crime",
-            "Comedy"
+            "police",
+            "police chase",
+            "truck driver",
+            "police corruption",
+            "Comedy",
+            "buddy cop",
+            "corruption",
+            "buddy comedy",
+            "Thriller"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_403364",
         "tags": [
             "Romance",
+            "pink film",
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1827031",
         "tags": [
-            "Documentary"
+            "bridge",
+            "mountain",
+            "1920s",
+            "silent film",
+            "black and white",
+            "Documentary",
+            "reflection",
+            "village"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1733573",
@@ -175534,23 +175626,30 @@
             "Documentary"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_43877",
         "tags": [
-            "Drama"
+            "Drama",
+            "mistress",
+            "embezzlement"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_37513",
         "tags": [
-            "Drama"
+            "Drama",
+            "syphilis",
+            "nurse",
+            "field hospital",
+            "doctor",
+            "surgeon"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_64304",
@@ -175558,7 +175657,7 @@
             "Action"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_687885",
@@ -175567,60 +175666,68 @@
             "Thriller"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_654739",
         "tags": [
             "Action",
             "Drama",
-            "Thriller",
-            "Crime"
+            "Crime",
+            "car bomb",
+            "remake",
+            "busan, south korea",
+            "Thriller"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_689580",
         "tags": [
+            "Action",
             "Adventure",
-            "Comedy",
-            "Fantasy",
             "Music",
-            "Action"
+            "Comedy",
+            "Fantasy"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_42842",
         "tags": [
             "Action",
-            "Thriller",
-            "Crime"
+            "Crime",
+            "Thriller"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_55188",
         "tags": [
-            "Science Fiction",
             "Drama",
-            "Adventure"
+            "gold cradle",
+            "Adventure",
+            "Science Fiction",
+            "healer",
+            "carriage of light"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_52980",
         "tags": [
             "Action",
             "Drama",
-            "Crime"
+            "Crime",
+            "shōwa era (1926-89)",
+            "yakuza"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1819753",
@@ -175628,37 +175735,47 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_534708",
         "tags": [
             "Romance",
+            "TV Movie",
             "Drama",
-            "History",
-            "TV Movie"
+            "History"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_28152",
         "tags": [
-            "Fantasy",
             "Animation",
-            "Comedy"
+            "isekai",
+            "forced marriage",
+            "Comedy",
+            "Fantasy",
+            "virtual world",
+            "magic mushroom",
+            "based on video game"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_85020",
         "tags": [
             "Action",
-            "Drama"
+            "Drama",
+            "san francisco, california",
+            "policeman",
+            "martial arts",
+            "criminal gang",
+            "chinese american"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_32520",
@@ -175667,27 +175784,35 @@
             "Drama"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1357305",
         "tags": [
-            "Mystery",
             "Action",
-            "Comedy"
+            "action comedy",
+            "san francisco, california",
+            "murder",
+            "Comedy",
+            "buddy comedy",
+            "prequel",
+            "Mystery",
+            "1900s",
+            "chinatown"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_45384",
         "tags": [
             "Horror",
+            "Action",
             "Fantasy",
-            "Action"
+            "based on play or musical"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_36215",
@@ -175697,65 +175822,90 @@
             "Thriller"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_83706",
         "tags": [
-            "Mystery",
-            "Thriller",
             "Drama",
             "Action",
-            "Crime"
+            "Crime",
+            "Mystery",
+            "Thriller"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_528085",
         "tags": [
-            "Science Fiction"
+            "climate change",
+            "nuclear explosion",
+            "time paradox",
+            "deforestation",
+            "oxygen depletion",
+            "time machine",
+            "Science Fiction",
+            "time travel"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_58457",
         "tags": [
             "Action",
-            "Fantasy",
-            "Adventure"
+            "Adventure",
+            "Fantasy"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1458248",
         "tags": [
-            "Comedy"
+            "lgbt",
+            "short film",
+            "mockumentary",
+            "Comedy",
+            "comedy"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_45706",
         "tags": [
             "Action",
+            "Crime",
+            "revenge",
+            "tokyo, japan",
+            "1960s",
+            "betrayal",
+            "hitman",
+            "japanese noir",
             "Thriller",
-            "Crime"
+            "yakuza"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_166",
         "tags": [
-            "Romance",
             "Drama",
-            "Comedy"
+            "puberty",
+            "parent child relationship",
+            "daughter",
+            "dancing",
+            "adultery",
+            "date",
+            "Comedy",
+            "paris, france",
+            "Romance"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_863",
@@ -241655,21 +241805,23 @@
         "id": "igdb_284920",
         "tags": [
             "Shooter",
-            "Puzzle",
-            "Adventure"
+            "Adventure",
+            "Puzzle"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "igdb_68284",
         "tags": [
-            "Simulator",
+            "Hack and slash/Beat 'em up",
             "Shooter",
-            "Hack and slash/Beat 'em up"
+            "Simulator",
+            "4k",
+            "mecha"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "ol_OL8193478W",
@@ -361237,190 +361389,190 @@
     {
         "id": "anilist_188733",
         "tags": [
-            "Coming of Age",
-            "Found Family",
-            "Work",
-            "School",
-            "Iyashikei",
             "Drama",
+            "Work",
             "Shounen",
             "Primarily Teen Cast",
-            "Male Protagonist",
+            "Found Family",
+            "Family Life",
             "Coastal",
-            "Family Life"
+            "Male Protagonist",
+            "Iyashikei",
+            "Coming of Age",
+            "School"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_110944",
         "tags": [
-            "Romance",
-            "Adventure",
-            "Primarily Female Cast",
-            "Female Protagonist",
-            "Inn",
-            "Seinen",
-            "Comedy",
-            "Nudity",
-            "Isekai",
-            "Fantasy",
             "Drama",
+            "Action",
+            "Primarily Female Cast",
             "Female Harem",
+            "Nudity",
+            "Adventure",
+            "Inn",
+            "Isekai",
+            "Female Protagonist",
             "Kemonomimi",
             "Male Protagonist",
-            "Action"
+            "Comedy",
+            "Fantasy",
+            "Romance",
+            "Seinen"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_128846",
         "tags": [
-            "Romance",
-            "Heterosexual",
-            "Seinen",
-            "Slice of Life",
-            "Iyashikei",
-            "Drawing",
             "Drama",
-            "Age Gap"
+            "Heterosexual",
+            "Drawing",
+            "Age Gap",
+            "Seinen",
+            "Iyashikei",
+            "Romance",
+            "Slice of Life"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_140527",
         "tags": [
-            "Adventure",
-            "Female Protagonist",
-            "Magic",
-            "Reincarnation",
-            "Nudity",
-            "Demons",
-            "Isekai",
-            "Fantasy",
-            "Drawing",
-            "Elf",
+            "Action",
             "Female Harem",
+            "Nudity",
+            "Reincarnation",
+            "Adventure",
+            "Isekai",
+            "Female Protagonist",
+            "Demons",
+            "Drawing",
             "Male Protagonist",
-            "Action"
+            "Fantasy",
+            "Magic",
+            "Elf"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_143658",
         "tags": [
-            "Romance",
-            "Dungeon",
+            "Monster Girl",
+            "Nudity",
             "Adventure",
             "Dragons",
             "Female Protagonist",
-            "Magic",
-            "Monster Girl",
-            "Seinen",
+            "Male Protagonist",
             "Shapeshifting",
             "Comedy",
-            "Nudity",
-            "Swordplay",
             "Fantasy",
-            "Male Protagonist"
+            "Dungeon",
+            "Romance",
+            "Swordplay",
+            "Seinen",
+            "Magic"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_132332",
         "tags": [
-            "Romance",
-            "Heterosexual",
-            "Female Protagonist",
-            "Slice of Life",
             "Cohabitation",
-            "Age Gap"
+            "Heterosexual",
+            "Age Gap",
+            "Female Protagonist",
+            "Romance",
+            "Slice of Life"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_119518",
         "tags": [
-            "Anthropomorphism",
-            "Magic",
-            "Seinen",
             "Goblin",
-            "Fantasy",
+            "Anthropomorphism",
             "Drama",
             "Male Protagonist",
-            "Kingdom Management",
-            "Lost Civilization"
+            "Fantasy",
+            "Lost Civilization",
+            "Magic",
+            "Seinen",
+            "Kingdom Management"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_110941",
         "tags": [
-            "Romance",
-            "Dungeon",
-            "Adventure",
-            "Magic",
-            "Isekai",
-            "Fantasy",
-            "Male Protagonist",
+            "Alchemy",
             "Action",
-            "Alchemy"
+            "Adventure",
+            "Isekai",
+            "Dungeon",
+            "Male Protagonist",
+            "Fantasy",
+            "Magic",
+            "Romance"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_144155",
         "tags": [
-            "Romance",
-            "Heterosexual",
-            "Thriller",
-            "POV",
             "Yandere",
-            "Comedy"
+            "Heterosexual",
+            "POV",
+            "Comedy",
+            "Romance",
+            "Thriller"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_135378",
         "tags": [
-            "Primarily Adult Cast",
-            "Adventure",
-            "Magic",
-            "Time Skip",
-            "Reincarnation",
-            "Adoption",
-            "Slice of Life",
-            "Elf",
-            "Fantasy",
-            "Isekai",
             "Slavery",
+            "Primarily Adult Cast",
+            "Reincarnation",
+            "Adventure",
+            "Time Skip",
+            "Adoption",
+            "Isekai",
+            "Male Protagonist",
             "Medieval",
-            "Male Protagonist"
+            "Fantasy",
+            "Magic",
+            "Elf",
+            "Slice of Life"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_115106",
         "tags": [
-            "Adventure",
+            "Action",
             "Witch",
-            "Magic",
-            "Fantasy",
             "Shounen",
+            "Adventure",
             "Male Protagonist",
-            "Action"
+            "Fantasy",
+            "Magic"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_109861",
@@ -407701,82 +407853,87 @@
     {
         "id": "anilist_216885",
         "tags": [
-            "Romance",
             "Heterosexual",
-            "Long Strip",
             "Full Color",
-            "Fantasy",
+            "Long Strip",
+            "Foreign",
             "Age Gap",
-            "Foreign"
+            "Fantasy",
+            "Romance"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_198569",
         "tags": [
-            "Reincarnation",
-            "Long Strip",
-            "Full Color",
-            "Fantasy",
             "Drama",
+            "Full Color",
+            "Long Strip",
+            "Reincarnation",
             "Acting",
-            "Male Protagonist"
+            "Male Protagonist",
+            "Fantasy"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_205480",
         "tags": [
-            "Romance",
             "Heterosexual",
-            "Female Protagonist",
-            "Long Strip",
             "Full Color",
-            "Fantasy"
+            "Long Strip",
+            "Female Protagonist",
+            "Fantasy",
+            "Romance"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_220523",
         "tags": [
+            "Action",
             "Food",
-            "Long Strip",
             "Full Color",
-            "Fantasy",
+            "Long Strip",
             "Male Protagonist",
-            "Action"
+            "Fantasy"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_437108",
         "tags": [
             "Horror",
+            "busan, south korea",
             "Thriller"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_474412",
         "tags": [
             "Romance",
-            "Drama"
+            "Drama",
+            "softcore"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_25142",
         "tags": [
-            "Drama"
+            "religion",
+            "Drama",
+            "based on novel or book",
+            "family"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_941567",
@@ -407784,29 +407941,43 @@
             "Drama"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1675781",
         "tags": [
-            "Romance",
             "Drama",
-            "Comedy"
+            "based on novel or book",
+            "office",
+            "worker",
+            "romcom",
+            "coming of age",
+            "Comedy",
+            "love",
+            "Romance",
+            "friendship"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_36214",
         "tags": [
-            "Adventure",
-            "Science Fiction",
-            "Fantasy",
             "Action",
-            "Family"
+            "self sacrifice",
+            "kaiju",
+            "Family",
+            "Adventure",
+            "deforestation",
+            "mothra",
+            "ghidora",
+            "Fantasy",
+            "Science Fiction",
+            "giant egg",
+            "king ghidorah"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_546110",
@@ -407816,7 +407987,7 @@
             "Adventure"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_33840",
@@ -407826,117 +407997,185 @@
             "Comedy"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1806820",
         "tags": [
             "Drama",
-            "Adventure"
+            "mountain",
+            "mountaineer",
+            "Adventure",
+            "rope",
+            "man",
+            "spain",
+            "failure",
+            "europe"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_11584",
         "tags": [
-            "Romance",
-            "Comedy"
+            "inferiority complex",
+            "rivalry",
+            "nose",
+            "astronomer",
+            "falling in love",
+            "Comedy",
+            "based on play or musical",
+            "love letter",
+            "Romance"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_68837",
         "tags": [
-            "Drama"
+            "Drama",
+            "winter",
+            "railroad station",
+            "japanese train",
+            "japan"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1578760",
         "tags": [
             "Drama",
-            "Comedy"
+            "Comedy",
+            "job interview",
+            "gangster",
+            "multiple perspectives"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_6309",
         "tags": [
             "Action",
             "Drama",
+            "disaster movie",
+            "hurricane",
+            "flood",
+            "tornado",
+            "flooding",
+            "tidal wave",
             "Thriller"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_351802",
         "tags": [
+            "original video animation (ova)",
+            "short film",
+            "Family",
+            "Adventure",
             "Fantasy",
             "Animation",
-            "Family",
-            "Adventure"
+            "anime"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_482150",
         "tags": [
-            "Music",
             "Drama",
-            "Animation"
+            "based on novel or book",
+            "spin off",
+            "brass band",
+            "fairy tale",
+            "Music",
+            "Animation",
+            "female friendship",
+            "one-sided love",
+            "japan"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_1805641",
         "tags": [
-            "Documentary"
+            "mountain",
+            "sports",
+            "mountaineer",
+            "winter",
+            "army",
+            "europe",
+            "Documentary",
+            "switzerland"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_37032",
         "tags": [
+            "shaolin monk",
             "Action",
-            "Comedy"
+            "kung fu",
+            "martial arts",
+            "Comedy",
+            "shaolin",
+            "shaolin kung fu"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_66977",
         "tags": [
-            "Action"
+            "Action",
+            "intrigue",
+            "murder",
+            "female martial artist",
+            "kung fu",
+            "martial arts",
+            "sword fight"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_14451",
         "tags": [
             "Horror",
-            "Comedy"
+            "nazi",
+            "undead",
+            "Comedy",
+            "norway",
+            "campy",
+            "zombie",
+            "wintry"
         ],
         "pacing": "Közepes",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_42041",
         "tags": [
             "Horror",
             "Drama",
+            "identity",
+            "website",
+            "internet",
+            "tokyo, japan",
+            "cult",
+            "runaway",
+            "suicide",
             "Thriller"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_98344",
@@ -407946,15 +408185,22 @@
             "History"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_38047",
         "tags": [
-            "Drama"
+            "Drama",
+            "sibling relationship",
+            "bus driver",
+            "hijacking",
+            "bus",
+            "road trip",
+            "loss of loved one",
+            "japan"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_62439",
@@ -407964,34 +408210,41 @@
             "Comedy"
         ],
         "pacing": "Lassú",
-        "done": false
+        "done": true
     },
     {
         "id": "tmdb_431693",
         "tags": [
-            "Animation",
-            "Adventure",
-            "Comedy",
+            "aftercreditsstinger",
             "Action",
-            "Family"
+            "inventor",
+            "Family",
+            "aggressive",
+            "Adventure",
+            "pigeon",
+            "agent",
+            "spy",
+            "Comedy",
+            "Animation",
+            "villain"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     },
     {
         "id": "anilist_156669",
         "tags": [
-            "Sci-Fi",
-            "Body Horror",
+            "Horror",
             "Drama",
+            "Action",
             "Shounen",
+            "Sci-Fi",
             "Foreign",
             "Anti-Hero",
-            "Male Protagonist",
-            "Horror",
-            "Action"
+            "Body Horror",
+            "Male Protagonist"
         ],
         "pacing": "Gyors",
-        "done": false
+        "done": true
     }
 ]
