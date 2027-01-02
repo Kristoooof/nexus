@@ -175350,8 +175350,8 @@
     {
         "id": "tmdb_520663",
         "tags": [
-            "Thriller",
             "Mystery",
+            "Thriller",
             "Crime"
         ],
         "pacing": "Közepes",
@@ -175396,8 +175396,8 @@
     {
         "id": "tmdb_399173",
         "tags": [
-            "Thriller",
             "Action",
+            "Thriller",
             "Crime"
         ],
         "pacing": "Gyors",
@@ -175424,10 +175424,10 @@
         "id": "tmdb_642538",
         "tags": [
             "Animation",
+            "Fantasy",
             "Drama",
             "History",
-            "Music",
-            "Fantasy"
+            "Music"
         ],
         "pacing": "Lassú",
         "done": false
@@ -175435,8 +175435,8 @@
     {
         "id": "tmdb_14215",
         "tags": [
-            "Thriller",
-            "Drama"
+            "Drama",
+            "Thriller"
         ],
         "pacing": "Lassú",
         "done": false
@@ -175444,11 +175444,11 @@
     {
         "id": "tmdb_162095",
         "tags": [
-            "Science Fiction",
             "Animation",
-            "Family",
+            "Adventure",
+            "Science Fiction",
             "Fantasy",
-            "Adventure"
+            "Family"
         ],
         "pacing": "Gyors",
         "done": false
@@ -175456,8 +175456,8 @@
     {
         "id": "tmdb_1088602",
         "tags": [
-            "Drama",
-            "Romance"
+            "Romance",
+            "Drama"
         ],
         "pacing": "Lassú",
         "done": false
@@ -175473,9 +175473,9 @@
     {
         "id": "tmdb_1559980",
         "tags": [
+            "Music",
             "Drama",
-            "Family",
-            "Music"
+            "Family"
         ],
         "pacing": "Lassú",
         "done": false
@@ -175483,9 +175483,9 @@
     {
         "id": "tmdb_146724",
         "tags": [
+            "Romance",
             "Drama",
-            "Comedy",
-            "Romance"
+            "Comedy"
         ],
         "pacing": "Lassú",
         "done": false
@@ -175503,12 +175503,258 @@
     {
         "id": "tmdb_346646",
         "tags": [
-            "Thriller",
             "Action",
-            "Comedy",
+            "Thriller",
+            "Crime",
+            "Comedy"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_403364",
+        "tags": [
+            "Romance",
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1827031",
+        "tags": [
+            "Documentary"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_1733573",
+        "tags": [
+            "Documentary"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_43877",
+        "tags": [
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_37513",
+        "tags": [
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_64304",
+        "tags": [
+            "Action"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_687885",
+        "tags": [
+            "Drama",
+            "Thriller"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_654739",
+        "tags": [
+            "Action",
+            "Drama",
+            "Thriller",
             "Crime"
         ],
         "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_689580",
+        "tags": [
+            "Adventure",
+            "Comedy",
+            "Fantasy",
+            "Music",
+            "Action"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_42842",
+        "tags": [
+            "Action",
+            "Thriller",
+            "Crime"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_55188",
+        "tags": [
+            "Science Fiction",
+            "Drama",
+            "Adventure"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_52980",
+        "tags": [
+            "Action",
+            "Drama",
+            "Crime"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_1819753",
+        "tags": [
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_534708",
+        "tags": [
+            "Romance",
+            "Drama",
+            "History",
+            "TV Movie"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_28152",
+        "tags": [
+            "Fantasy",
+            "Animation",
+            "Comedy"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_85020",
+        "tags": [
+            "Action",
+            "Drama"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_32520",
+        "tags": [
+            "Action",
+            "Drama"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_1357305",
+        "tags": [
+            "Mystery",
+            "Action",
+            "Comedy"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_45384",
+        "tags": [
+            "Horror",
+            "Fantasy",
+            "Action"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_36215",
+        "tags": [
+            "Romance",
+            "Drama",
+            "Thriller"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_83706",
+        "tags": [
+            "Mystery",
+            "Thriller",
+            "Drama",
+            "Action",
+            "Crime"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_528085",
+        "tags": [
+            "Science Fiction"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_58457",
+        "tags": [
+            "Action",
+            "Fantasy",
+            "Adventure"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_1458248",
+        "tags": [
+            "Comedy"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_45706",
+        "tags": [
+            "Action",
+            "Thriller",
+            "Crime"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_166",
+        "tags": [
+            "Romance",
+            "Drama",
+            "Comedy"
+        ],
+        "pacing": "Lassú",
         "done": false
     },
     {
@@ -241408,8 +241654,8 @@
     {
         "id": "igdb_284920",
         "tags": [
-            "Puzzle",
             "Shooter",
+            "Puzzle",
             "Adventure"
         ],
         "pacing": "Gyors",
@@ -241418,9 +241664,9 @@
     {
         "id": "igdb_68284",
         "tags": [
-            "Hack and slash/Beat 'em up",
             "Simulator",
-            "Shooter"
+            "Shooter",
+            "Hack and slash/Beat 'em up"
         ],
         "pacing": "Közepes",
         "done": false
@@ -360991,17 +361237,17 @@
     {
         "id": "anilist_188733",
         "tags": [
-            "Work",
             "Coming of Age",
             "Found Family",
-            "Coastal",
-            "Primarily Teen Cast",
-            "Drama",
-            "Family Life",
-            "Shounen",
-            "Iyashikei",
+            "Work",
             "School",
-            "Male Protagonist"
+            "Iyashikei",
+            "Drama",
+            "Shounen",
+            "Primarily Teen Cast",
+            "Male Protagonist",
+            "Coastal",
+            "Family Life"
         ],
         "pacing": "Gyors",
         "done": false
@@ -361009,21 +361255,21 @@
     {
         "id": "anilist_110944",
         "tags": [
+            "Romance",
+            "Adventure",
+            "Primarily Female Cast",
             "Female Protagonist",
             "Inn",
             "Seinen",
+            "Comedy",
+            "Nudity",
+            "Isekai",
+            "Fantasy",
+            "Drama",
             "Female Harem",
             "Kemonomimi",
-            "Isekai",
-            "Drama",
-            "Primarily Female Cast",
-            "Comedy",
-            "Romance",
-            "Nudity",
-            "Action",
-            "Adventure",
-            "Fantasy",
-            "Male Protagonist"
+            "Male Protagonist",
+            "Action"
         ],
         "pacing": "Gyors",
         "done": false
@@ -361031,14 +361277,14 @@
     {
         "id": "anilist_128846",
         "tags": [
+            "Romance",
+            "Heterosexual",
             "Seinen",
+            "Slice of Life",
+            "Iyashikei",
             "Drawing",
             "Drama",
-            "Romance",
-            "Age Gap",
-            "Iyashikei",
-            "Slice of Life",
-            "Heterosexual"
+            "Age Gap"
         ],
         "pacing": "Lassú",
         "done": false
@@ -361046,19 +361292,19 @@
     {
         "id": "anilist_140527",
         "tags": [
+            "Adventure",
+            "Female Protagonist",
             "Magic",
             "Reincarnation",
-            "Female Protagonist",
-            "Female Harem",
-            "Drawing",
-            "Isekai",
             "Nudity",
-            "Action",
             "Demons",
+            "Isekai",
             "Fantasy",
-            "Adventure",
+            "Drawing",
             "Elf",
-            "Male Protagonist"
+            "Female Harem",
+            "Male Protagonist",
+            "Action"
         ],
         "pacing": "Gyors",
         "done": false
@@ -361066,19 +361312,19 @@
     {
         "id": "anilist_143658",
         "tags": [
-            "Magic",
-            "Female Protagonist",
-            "Seinen",
-            "Dragons",
-            "Comedy",
             "Romance",
-            "Monster Girl",
-            "Nudity",
             "Dungeon",
-            "Shapeshifting",
-            "Fantasy",
             "Adventure",
+            "Dragons",
+            "Female Protagonist",
+            "Magic",
+            "Monster Girl",
+            "Seinen",
+            "Shapeshifting",
+            "Comedy",
+            "Nudity",
             "Swordplay",
+            "Fantasy",
             "Male Protagonist"
         ],
         "pacing": "Gyors",
@@ -361087,12 +361333,12 @@
     {
         "id": "anilist_132332",
         "tags": [
-            "Female Protagonist",
-            "Cohabitation",
             "Romance",
-            "Age Gap",
+            "Heterosexual",
+            "Female Protagonist",
             "Slice of Life",
-            "Heterosexual"
+            "Cohabitation",
+            "Age Gap"
         ],
         "pacing": "Lassú",
         "done": false
@@ -361100,15 +361346,15 @@
     {
         "id": "anilist_119518",
         "tags": [
+            "Anthropomorphism",
             "Magic",
             "Seinen",
-            "Lost Civilization",
-            "Drama",
-            "Anthropomorphism",
-            "Fantasy",
             "Goblin",
+            "Fantasy",
+            "Drama",
+            "Male Protagonist",
             "Kingdom Management",
-            "Male Protagonist"
+            "Lost Civilization"
         ],
         "pacing": "Lassú",
         "done": false
@@ -361116,15 +361362,15 @@
     {
         "id": "anilist_110941",
         "tags": [
-            "Magic",
-            "Isekai",
             "Romance",
             "Dungeon",
-            "Action",
-            "Fantasy",
             "Adventure",
-            "Alchemy",
-            "Male Protagonist"
+            "Magic",
+            "Isekai",
+            "Fantasy",
+            "Male Protagonist",
+            "Action",
+            "Alchemy"
         ],
         "pacing": "Gyors",
         "done": false
@@ -361132,12 +361378,12 @@
     {
         "id": "anilist_144155",
         "tags": [
+            "Romance",
+            "Heterosexual",
+            "Thriller",
             "POV",
             "Yandere",
-            "Comedy",
-            "Romance",
-            "Thriller",
-            "Heterosexual"
+            "Comedy"
         ],
         "pacing": "Lassú",
         "done": false
@@ -361145,19 +361391,33 @@
     {
         "id": "anilist_135378",
         "tags": [
-            "Magic",
-            "Reincarnation",
-            "Isekai",
-            "Medieval",
-            "Slavery",
-            "Fantasy",
-            "Adventure",
-            "Slice of Life",
-            "Adoption",
-            "Time Skip",
-            "Elf",
             "Primarily Adult Cast",
+            "Adventure",
+            "Magic",
+            "Time Skip",
+            "Reincarnation",
+            "Adoption",
+            "Slice of Life",
+            "Elf",
+            "Fantasy",
+            "Isekai",
+            "Slavery",
+            "Medieval",
             "Male Protagonist"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "anilist_115106",
+        "tags": [
+            "Adventure",
+            "Witch",
+            "Magic",
+            "Fantasy",
+            "Shounen",
+            "Male Protagonist",
+            "Action"
         ],
         "pacing": "Gyors",
         "done": false
@@ -407439,275 +407699,15 @@
         "done": true
     },
     {
-        "id": "tmdb_403364",
-        "tags": [
-            "Drama",
-            "Romance"
-        ],
-        "pacing": "Lassú",
-        "done": false
-    },
-    {
-        "id": "tmdb_1827031",
-        "tags": [
-            "Documentary"
-        ],
-        "pacing": "Közepes",
-        "done": false
-    },
-    {
-        "id": "tmdb_1733573",
-        "tags": [
-            "Documentary"
-        ],
-        "pacing": "Közepes",
-        "done": false
-    },
-    {
-        "id": "tmdb_43877",
-        "tags": [
-            "Drama"
-        ],
-        "pacing": "Lassú",
-        "done": false
-    },
-    {
-        "id": "tmdb_37513",
-        "tags": [
-            "Drama"
-        ],
-        "pacing": "Lassú",
-        "done": false
-    },
-    {
-        "id": "tmdb_64304",
-        "tags": [
-            "Action"
-        ],
-        "pacing": "Gyors",
-        "done": false
-    },
-    {
-        "id": "tmdb_687885",
-        "tags": [
-            "Thriller",
-            "Drama"
-        ],
-        "pacing": "Lassú",
-        "done": false
-    },
-    {
-        "id": "tmdb_654739",
-        "tags": [
-            "Thriller",
-            "Action",
-            "Drama",
-            "Crime"
-        ],
-        "pacing": "Gyors",
-        "done": false
-    },
-    {
-        "id": "tmdb_689580",
-        "tags": [
-            "Comedy",
-            "Music",
-            "Action",
-            "Fantasy",
-            "Adventure"
-        ],
-        "pacing": "Gyors",
-        "done": false
-    },
-    {
-        "id": "tmdb_42842",
-        "tags": [
-            "Thriller",
-            "Action",
-            "Crime"
-        ],
-        "pacing": "Gyors",
-        "done": false
-    },
-    {
-        "id": "tmdb_55188",
-        "tags": [
-            "Science Fiction",
-            "Drama",
-            "Adventure"
-        ],
-        "pacing": "Gyors",
-        "done": false
-    },
-    {
-        "id": "tmdb_52980",
-        "tags": [
-            "Action",
-            "Drama",
-            "Crime"
-        ],
-        "pacing": "Gyors",
-        "done": false
-    },
-    {
-        "id": "tmdb_1819753",
-        "tags": [
-            "Drama"
-        ],
-        "pacing": "Lassú",
-        "done": false
-    },
-    {
-        "id": "tmdb_534708",
-        "tags": [
-            "Drama",
-            "History",
-            "Romance",
-            "TV Movie"
-        ],
-        "pacing": "Lassú",
-        "done": false
-    },
-    {
-        "id": "tmdb_28152",
-        "tags": [
-            "Comedy",
-            "Animation",
-            "Fantasy"
-        ],
-        "pacing": "Közepes",
-        "done": false
-    },
-    {
-        "id": "tmdb_85020",
-        "tags": [
-            "Action",
-            "Drama"
-        ],
-        "pacing": "Gyors",
-        "done": false
-    },
-    {
-        "id": "tmdb_32520",
-        "tags": [
-            "Action",
-            "Drama"
-        ],
-        "pacing": "Gyors",
-        "done": false
-    },
-    {
-        "id": "tmdb_1357305",
-        "tags": [
-            "Action",
-            "Comedy",
-            "Mystery"
-        ],
-        "pacing": "Gyors",
-        "done": false
-    },
-    {
-        "id": "tmdb_45384",
-        "tags": [
-            "Action",
-            "Horror",
-            "Fantasy"
-        ],
-        "pacing": "Gyors",
-        "done": false
-    },
-    {
-        "id": "tmdb_36215",
-        "tags": [
-            "Thriller",
-            "Drama",
-            "Romance"
-        ],
-        "pacing": "Lassú",
-        "done": false
-    },
-    {
-        "id": "tmdb_83706",
-        "tags": [
-            "Drama",
-            "Action",
-            "Crime",
-            "Thriller",
-            "Mystery"
-        ],
-        "pacing": "Gyors",
-        "done": false
-    },
-    {
-        "id": "tmdb_528085",
-        "tags": [
-            "Science Fiction"
-        ],
-        "pacing": "Közepes",
-        "done": false
-    },
-    {
-        "id": "tmdb_58457",
-        "tags": [
-            "Action",
-            "Adventure",
-            "Fantasy"
-        ],
-        "pacing": "Gyors",
-        "done": false
-    },
-    {
-        "id": "tmdb_1458248",
-        "tags": [
-            "Comedy"
-        ],
-        "pacing": "Közepes",
-        "done": false
-    },
-    {
-        "id": "tmdb_45706",
-        "tags": [
-            "Thriller",
-            "Action",
-            "Crime"
-        ],
-        "pacing": "Gyors",
-        "done": false
-    },
-    {
-        "id": "tmdb_166",
-        "tags": [
-            "Drama",
-            "Comedy",
-            "Romance"
-        ],
-        "pacing": "Lassú",
-        "done": false
-    },
-    {
-        "id": "anilist_115106",
-        "tags": [
-            "Magic",
-            "Witch",
-            "Action",
-            "Shounen",
-            "Fantasy",
-            "Adventure",
-            "Male Protagonist"
-        ],
-        "pacing": "Gyors",
-        "done": false
-    },
-    {
         "id": "anilist_216885",
         "tags": [
-            "Long Strip",
-            "Foreign",
             "Romance",
-            "Age Gap",
+            "Heterosexual",
+            "Long Strip",
             "Full Color",
             "Fantasy",
-            "Heterosexual"
+            "Age Gap",
+            "Foreign"
         ],
         "pacing": "Lassú",
         "done": false
@@ -407717,10 +407717,10 @@
         "tags": [
             "Reincarnation",
             "Long Strip",
-            "Drama",
             "Full Color",
-            "Acting",
             "Fantasy",
+            "Drama",
+            "Acting",
             "Male Protagonist"
         ],
         "pacing": "Lassú",
@@ -407729,12 +407729,12 @@
     {
         "id": "anilist_205480",
         "tags": [
+            "Romance",
+            "Heterosexual",
             "Female Protagonist",
             "Long Strip",
-            "Romance",
             "Full Color",
-            "Fantasy",
-            "Heterosexual"
+            "Fantasy"
         ],
         "pacing": "Lassú",
         "done": false
@@ -407742,12 +407742,254 @@
     {
         "id": "anilist_220523",
         "tags": [
+            "Food",
             "Long Strip",
             "Full Color",
-            "Action",
             "Fantasy",
-            "Food",
-            "Male Protagonist"
+            "Male Protagonist",
+            "Action"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_437108",
+        "tags": [
+            "Horror",
+            "Thriller"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_474412",
+        "tags": [
+            "Romance",
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_25142",
+        "tags": [
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_941567",
+        "tags": [
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1675781",
+        "tags": [
+            "Romance",
+            "Drama",
+            "Comedy"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_36214",
+        "tags": [
+            "Adventure",
+            "Science Fiction",
+            "Fantasy",
+            "Action",
+            "Family"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_546110",
+        "tags": [
+            "Action",
+            "Comedy",
+            "Adventure"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_33840",
+        "tags": [
+            "Romance",
+            "Crime",
+            "Comedy"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1806820",
+        "tags": [
+            "Drama",
+            "Adventure"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_11584",
+        "tags": [
+            "Romance",
+            "Comedy"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_68837",
+        "tags": [
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1578760",
+        "tags": [
+            "Drama",
+            "Comedy"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_6309",
+        "tags": [
+            "Action",
+            "Drama",
+            "Thriller"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_351802",
+        "tags": [
+            "Fantasy",
+            "Animation",
+            "Family",
+            "Adventure"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_482150",
+        "tags": [
+            "Music",
+            "Drama",
+            "Animation"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_1805641",
+        "tags": [
+            "Documentary"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_37032",
+        "tags": [
+            "Action",
+            "Comedy"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_66977",
+        "tags": [
+            "Action"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_14451",
+        "tags": [
+            "Horror",
+            "Comedy"
+        ],
+        "pacing": "Közepes",
+        "done": false
+    },
+    {
+        "id": "tmdb_42041",
+        "tags": [
+            "Horror",
+            "Drama",
+            "Thriller"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_98344",
+        "tags": [
+            "Action",
+            "Drama",
+            "History"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "tmdb_38047",
+        "tags": [
+            "Drama"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_62439",
+        "tags": [
+            "Drama",
+            "Family",
+            "Comedy"
+        ],
+        "pacing": "Lassú",
+        "done": false
+    },
+    {
+        "id": "tmdb_431693",
+        "tags": [
+            "Animation",
+            "Adventure",
+            "Comedy",
+            "Action",
+            "Family"
+        ],
+        "pacing": "Gyors",
+        "done": false
+    },
+    {
+        "id": "anilist_156669",
+        "tags": [
+            "Sci-Fi",
+            "Body Horror",
+            "Drama",
+            "Shounen",
+            "Foreign",
+            "Anti-Hero",
+            "Male Protagonist",
+            "Horror",
+            "Action"
         ],
         "pacing": "Gyors",
         "done": false
